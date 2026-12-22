@@ -1,0 +1,623 @@
+{
+  "name": "australia-shark-bites",
+  "title": "Shark Attacks and Bites in Australia",
+  "description": "About 1,300 shark bites and attempted bites recorded in Australia since 1791, with place, species, activity and outcome. Four in ten were fatal in the 1920s, against one in seven in the 2020s.",
+  "keywords": [
+    "shark attacks australia",
+    "shark bites australia",
+    "shark attack statistics",
+    "fatal shark attacks",
+    "shark attack data",
+    "great white shark attacks",
+    "bull shark",
+    "tiger shark",
+    "shark attacks by year"
+  ],
+  "licenses": [
+    {
+      "name": "CC-BY-4.0",
+      "title": "Creative Commons Attribution 4.0 International",
+      "path": "https://creativecommons.org/licenses/by/4.0/"
+    }
+  ],
+  "sources": [
+    {
+      "title": "Australian Shark-Incident Database (Phoebe Meagher, Taronga Conservation Society Australia, with Flinders University and NSW Department of Primary Industries)",
+      "path": "https://doi.org/10.5281/zenodo.5612259"
+    },
+    {
+      "title": "Australian Bureau of Statistics, Historical population",
+      "path": "https://www.abs.gov.au/statistics/people/population/historical-population/latest-release"
+    },
+    {
+      "title": "Australian Bureau of Statistics, quarterly estimated resident population",
+      "path": "https://www.abs.gov.au/statistics/people/population/national-state-and-territory-population/latest-release"
+    }
+  ],
+  "upkeep": {
+    "mode": "living",
+    "refresh": "monthly",
+    "workflow": ".github/workflows/update.yml",
+    "maxLagDays": 540,
+    "gate": {
+      "minRows": 1300,
+      "key": "id",
+      "maxKeyLoss": 5,
+      "dateField": "month",
+      "resources": {
+        "data/by-year.csv": {
+          "minRows": 236,
+          "key": "year",
+          "dateField": "year"
+        },
+        "data/by-decade.csv": {
+          "minRows": 24,
+          "key": "decade",
+          "dateField": "decade"
+        }
+      }
+    }
+  },
+  "status": "monitored",
+  "resources": [
+    {
+      "path": "data/incidents.csv",
+      "name": "incidents",
+      "title": "Shark bites and attempted bites, one row per person",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "id"
+        ],
+        "fields": [
+          {
+            "name": "id",
+            "type": "integer",
+            "description": "The source's incident number (UIN)."
+          },
+          {
+            "name": "month",
+            "type": "yearmonth",
+            "description": "Month of the incident (YYYY-MM). The source does not publish the day."
+          },
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Year of the incident."
+          },
+          {
+            "name": "state",
+            "type": "string",
+            "description": "State or territory: NSW, QLD, WA, SA, VIC, TAS or NT.",
+            "constraints": {
+              "enum": [
+                "NSW",
+                "QLD",
+                "WA",
+                "SA",
+                "VIC",
+                "TAS",
+                "NT"
+              ]
+            }
+          },
+          {
+            "name": "location",
+            "type": "string",
+            "description": "Nearest town or beach."
+          },
+          {
+            "name": "latitude",
+            "type": "number",
+            "description": "Latitude, decimal degrees. Blank where the source's position is outside the state."
+          },
+          {
+            "name": "longitude",
+            "type": "number",
+            "description": "Longitude, decimal degrees. Blank where the source's position is outside the state."
+          },
+          {
+            "name": "site",
+            "type": "string",
+            "description": "Kind of place: coast, island or offshore reef, estuary or harbour, river, open ocean, or other."
+          },
+          {
+            "name": "shark",
+            "type": "string",
+            "description": "Common name of the shark or shark group; often inferred, blank if unknown."
+          },
+          {
+            "name": "shark_scientific_name",
+            "type": "string",
+            "description": "Scientific name of the species or family; blank if unknown."
+          },
+          {
+            "name": "shark_length_m",
+            "type": "number",
+            "description": "Estimated length of the shark, metres; the midpoint where the source gives a range.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "activity",
+            "type": "string",
+            "description": "What the person was doing, grouped from the source's categories; blank if unknown."
+          },
+          {
+            "name": "provoked",
+            "type": "string",
+            "description": "provoked or unprovoked, as the source classes it; blank if not classed.",
+            "constraints": {
+              "enum": [
+                "provoked",
+                "unprovoked"
+              ]
+            }
+          },
+          {
+            "name": "injury",
+            "type": "string",
+            "description": "Outcome: fatal, injured or uninjured; blank if unknown.",
+            "constraints": {
+              "enum": [
+                "fatal",
+                "injured",
+                "uninjured"
+              ]
+            }
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/by-year.csv",
+      "name": "by-year",
+      "title": "Shark bites and deaths, one row per year",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "year"
+        ],
+        "fields": [
+          {
+            "name": "year",
+            "type": "year",
+            "description": "Calendar year."
+          },
+          {
+            "name": "bites",
+            "type": "integer",
+            "description": "Incidents recorded: bites and attempted bites, provoked or not.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "deaths",
+            "type": "integer",
+            "description": "Incidents in which the person died.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "injured",
+            "type": "integer",
+            "description": "Incidents in which the person was hurt and survived.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "uninjured",
+            "type": "integer",
+            "description": "Incidents with no injury, for example a bite on a surfboard.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "unprovoked_bites",
+            "type": "integer",
+            "description": "Incidents the source classes as unprovoked.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "unprovoked_deaths",
+            "type": "integer",
+            "description": "Deaths in unprovoked incidents.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "population",
+            "type": "integer",
+            "description": "People in Australia at 31 December (latest quarter for the current year). Excludes Aboriginal and Torres Strait Islander people before 1961.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "full_year",
+            "type": "boolean",
+            "description": "false if the database was published before the year ended."
+          }
+        ]
+      }
+    },
+    {
+      "path": "data/by-decade.csv",
+      "name": "by-decade",
+      "title": "Shark bites and deaths, one row per decade",
+      "mediatype": "text/csv",
+      "format": "csv",
+      "encoding": "utf-8",
+      "schema": {
+        "primaryKey": [
+          "decade"
+        ],
+        "fields": [
+          {
+            "name": "decade",
+            "type": "integer",
+            "description": "First year of the decade, for example 1990."
+          },
+          {
+            "name": "years",
+            "type": "string",
+            "description": "Years covered; the first and latest decades are incomplete."
+          },
+          {
+            "name": "bites",
+            "type": "integer",
+            "description": "Incidents recorded: bites and attempted bites, provoked or not.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "deaths",
+            "type": "integer",
+            "description": "Incidents in which the person died.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "injured",
+            "type": "integer",
+            "description": "Incidents in which the person was hurt and survived.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "uninjured",
+            "type": "integer",
+            "description": "Incidents with no injury, for example a bite on a surfboard.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "unprovoked_bites",
+            "type": "integer",
+            "description": "Incidents the source classes as unprovoked.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "unprovoked_deaths",
+            "type": "integer",
+            "description": "Deaths in unprovoked incidents.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "death_share",
+            "type": "number",
+            "description": "Deaths as a share of all bites recorded, %.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "unprovoked_death_share",
+            "type": "number",
+            "description": "Deaths as a share of unprovoked bites, %.",
+            "constraints": {
+              "minimum": 0,
+              "maximum": 100
+            }
+          },
+          {
+            "name": "bites_per_million_a_year",
+            "type": "number",
+            "description": "Bites per million people per year; blank before 1900.",
+            "constraints": {
+              "minimum": 0
+            }
+          },
+          {
+            "name": "deaths_per_million_a_year",
+            "type": "number",
+            "description": "Deaths per million people per year; blank before 1900.",
+            "constraints": {
+              "minimum": 0
+            }
+          }
+        ]
+      }
+    }
+  ],
+  "views": [
+    {
+      "name": "bites-by-decade",
+      "title": "Recorded shark bites in Australia nearly tripled from the 1990s to the 2010s",
+      "description": "Shark bites and attempted bites recorded in each decade: about 80 in the 1990s, 230 in the 2010s and 200 so far in the 2020s. There are more people now and more bites get reported. Per head, bites are still rarer than in the 1920s and 1930s, though more than twice as common as in the 1990s.",
+      "resources": [
+        "by-decade"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 380,
+        "transform": [
+          {
+            "filter": "toNumber(datum.decade) >= 1900"
+          },
+          {
+            "calculate": "slice(datum.years, -1) === '9' ? datum.decade + 's' : [datum.decade + 's', 'to ' + slice(datum.years, -4)]",
+            "as": "lab"
+          },
+          {
+            "calculate": "toNumber(datum.deaths)",
+            "as": "Died"
+          },
+          {
+            "calculate": "toNumber(datum.bites) - toNumber(datum.deaths)",
+            "as": "Survived"
+          },
+          {
+            "calculate": "toNumber(datum.bites)",
+            "as": "total"
+          },
+          {
+            "calculate": "datum.total * 1.06",
+            "as": "room"
+          },
+          {
+            "fold": [
+              "Died",
+              "Survived"
+            ],
+            "as": [
+              "outcome",
+              "n"
+            ]
+          },
+          {
+            "calculate": "datum.outcome === 'Died' ? 0 : 1",
+            "as": "o"
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "lab",
+            "type": "ordinal",
+            "title": null,
+            "sort": {
+              "field": "decade"
+            },
+            "axis": {
+              "labelAngle": 0,
+              "grid": false,
+              "labelFontSize": 11
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar"
+            },
+            "encoding": {
+              "y": {
+                "field": "n",
+                "type": "quantitative",
+                "title": "Bites recorded in the decade",
+                "axis": {
+                  "tickCount": 5
+                }
+              },
+              "order": {
+                "field": "o",
+                "type": "quantitative"
+              },
+              "color": {
+                "field": "outcome",
+                "type": "nominal",
+                "scale": {
+                  "domain": [
+                    "Died",
+                    "Survived"
+                  ],
+                  "range": [
+                    "#111827",
+                    "#b6bcc6"
+                  ]
+                },
+                "legend": {
+                  "title": null,
+                  "orient": "top-left",
+                  "labelFontSize": 13
+                }
+              },
+              "tooltip": [
+                {
+                  "field": "years",
+                  "title": "Years"
+                },
+                {
+                  "field": "total",
+                  "title": "Bites"
+                },
+                {
+                  "field": "deaths",
+                  "title": "Deaths"
+                }
+              ]
+            }
+          },
+          {
+            "transform": [
+              {
+                "filter": "datum.outcome === 'Died'"
+              }
+            ],
+            "mark": {
+              "type": "text",
+              "dy": -8,
+              "fontSize": 12,
+              "color": "#111827"
+            },
+            "encoding": {
+              "y": {
+                "field": "total",
+                "type": "quantitative"
+              },
+              "text": {
+                "field": "total"
+              }
+            }
+          },
+          {
+            "mark": {
+              "type": "point",
+              "opacity": 0,
+              "tooltip": null
+            },
+            "encoding": {
+              "y": {
+                "field": "room",
+                "type": "quantitative"
+              }
+            }
+          }
+        ]
+      }
+    },
+    {
+      "name": "share-that-killed",
+      "title": "One in seven shark bites killed in the 2020s, down from four in ten in the 1920s",
+      "description": "Deaths as a share of all shark bites recorded in each decade, including those that caused no injury. The share fell from 40% in the 1920s to about 9% in the 2000s and 2010s. It is 14% so far in the 2020s, with 28 deaths. Early records may miss minor bites, which would make the old shares look too high.",
+      "resources": [
+        "by-decade"
+      ],
+      "specType": "vega-lite",
+      "spec": {
+        "width": "container",
+        "height": 360,
+        "transform": [
+          {
+            "filter": "toNumber(datum.decade) >= 1900"
+          },
+          {
+            "calculate": "slice(datum.years, -1) === '9' ? datum.decade + 's' : [datum.decade + 's', 'to ' + slice(datum.years, -4)]",
+            "as": "lab"
+          },
+          {
+            "calculate": "toNumber(datum.death_share)",
+            "as": "v"
+          },
+          {
+            "calculate": "format(datum.v, '.0f') + '%'",
+            "as": "txt"
+          }
+        ],
+        "encoding": {
+          "x": {
+            "field": "lab",
+            "type": "ordinal",
+            "title": null,
+            "sort": {
+              "field": "decade"
+            },
+            "axis": {
+              "labelAngle": 0,
+              "grid": false,
+              "labelFontSize": 11
+            }
+          },
+          "y": {
+            "field": "v",
+            "type": "quantitative",
+            "title": "Bites that killed (%)",
+            "scale": {
+              "domain": [
+                0,
+                45
+              ]
+            },
+            "axis": {
+              "tickCount": 5
+            }
+          }
+        },
+        "layer": [
+          {
+            "mark": {
+              "type": "bar",
+              "color": "#111827"
+            },
+            "encoding": {
+              "tooltip": [
+                {
+                  "field": "years",
+                  "title": "Years"
+                },
+                {
+                  "field": "v",
+                  "title": "Bites that killed (%)",
+                  "format": ".1f"
+                },
+                {
+                  "field": "deaths",
+                  "title": "Deaths"
+                },
+                {
+                  "field": "bites",
+                  "title": "Bites"
+                }
+              ]
+            }
+          },
+          {
+            "mark": {
+              "type": "text",
+              "dy": -9,
+              "fontSize": 13,
+              "color": "#111827"
+            },
+            "encoding": {
+              "text": {
+                "field": "txt"
+              }
+            }
+          }
+        ]
+      }
+    }
+  ]
+}

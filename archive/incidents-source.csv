@@ -1,0 +1,1327 @@
+UIN,Incident.month,Incident.year,Victim.injury,State,Location,Latitude,Longitude,Site.category,Shark.common.name,Shark.scientific.name,Shark.length.m,Provoked.unprovoked,Victim.activity
+1,January,1791,fatal,NSW,sydney (near),-33.86000,151.20000,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+2,March,1803,injured,WA,"shark bay, faure island",-25.88260,113.92260,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+3,January,1807,injured,NSW,"sydney harbour, cockle bay",-33.86610,151.20100,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+4,January,1820,fatal,TAS,"sweetwater point, pitt water",-42.80250,147.48680,estuary/harbour,Unknown,Unknown,,provoked,swimming
+5,January,1825,injured,NSW,"sydney harbour, kirribili point",-33.85270,151.21880,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+6,January,1830,injured,TAS,bruny island,-43.34570,147.32280,island open ocean,White,Carcharodon carcharias,,unprovoked,swimming
+7,January,1832,injured,NSW,"sydney harbour, blackwattle bay",-33.87320,151.18670,estuary/harbour,Bull,Carcharhinus leucas,,provoked,swimming
+8,June,1832,injured,NSW,"sydney harbour, south head",-33.83310,151.27940,coastal,White,Carcharodon carcharias,,provoked,fishing
+9,January,1836,injured,SA,"adelaide, holdfast bay",-34.99960,138.50980,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+10,August,1836,fatal,QLD,fraser island to inskip point,-25.79890,153.04760,coastal,Whaler,Carcharhinidae,,unprovoked,swimming
+11,August,1836,fatal,QLD,fraser island to inskip point,-25.79890,153.04760,coastal,Whaler,Carcharhinidae,,unprovoked,swimming
+12,January,1837,fatal,NSW,macleay river,-31.00880,152.71220,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+13,August,1839,fatal,VIC,"wilsons promontory, sealers cove",-39.01850,146.43750,coastal,White,Carcharodon carcharias,,provoked,swimming
+14,December,1840,fatal,NSW,"sydney harbour, woolloomooloo bay",-33.86450,151.22150,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+15,April,1841,fatal,NSW,"sydney harbour, cockatoo island",-33.84600,151.17190,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+16,March,1847,injured,QLD,moreton bay,-27.25000,153.25000,coastal,Bull,Carcharhinus leucas,,unprovoked,swimming
+17,November,1847,injured,QLD,brisbane river,-27.44540,153.08470,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+18,January,1849,fatal,WA,"dunsborough, castle rock, quindalup",-33.59290,115.10350,ocean/pelagic,White,Carcharodon carcharias,,provoked,swimming
+19,December,1849,injured,VIC,portland,-38.34640,141.61110,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+20,December,1849,fatal,NSW,"sydney harbour, woolloomooloo bay",-33.86520,151.22090,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+21,January,1850,fatal,QLD,moreton bay,-27.28330,153.21670,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+22,March,1850,injured,NSW,"yamba, clarence head",-29.42160,153.36540,coastal,Whaler,Carcharhinidae,,unprovoked,swimming
+23,November,1853,injured,NSW,sydney harbour,-33.85000,151.22000,estuary/harbour,Wobbegong,Orectolobidae,1.0,provoked,swimming
+24,January,1855,injured,QLD,mary river,-25.49250,152.81890,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+25,January,1855,uninjured,NSW,"sydney harbour, woolloomooloo bay",-33.86430,151.22610,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+26,July,1855,fatal,QLD,"torres strait, keriri (hammond island)",-10.55450,142.21970,island open ocean,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+27,November,1855,fatal,NSW,"sydney harbour, millers point",-33.85560,151.20020,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+28,February,1856,injured,VIC,"port phillip bay, point henry",-38.12910,144.44190,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+29,May,1856,injured,SA,"port elliot, horseshoe bay",-35.53450,138.68460,coastal,Wobbegong,Orectolobidae,,unprovoked,unknown
+30,March,1858,fatal,VIC,"port phillip bay, williamstown, hobsons bay",-37.86130,144.90490,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+31,January,1860,injured,SA,"victor harbour, encounter bay",-35.56410,138.61290,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+32,January,1861,injured,QLD,"moreton bay, cleveland",-27.51410,153.28810,coastal,Wobbegong,Orectolobidae,,unprovoked,swimming
+33,February,1862,injured,VIC,"port phillip bay, geelong, huttons wharf",-38.12590,144.35870,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+34,December,1862,fatal,QLD,"brisbane river, brisbane",-27.47110,153.05290,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+35,January,1863,fatal,NSW,manning river,-31.92810,152.44820,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+36,January,1863,fatal,QLD,"moreton bay, victoria point",-27.58960,153.31630,coastal,Tiger,Galeocerdo cuvier,,provoked,swimming
+37,March,1863,injured,VIC,"port phillip bay, brighton bay",-37.90360,144.98330,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+38,April,1863,fatal,QLD,"sunshine coast, caloundra heads",-26.79730,153.14950,coastal,Tiger,Galeocerdo cuvier,,unprovoked,unknown
+39,November,1865,fatal,VIC,"port phillip bay, williamstown",-37.87020,144.90860,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+40,January,1868,injured,QLD,"yeppoon, nth keppel",-23.08590,150.86340,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+41,January,1869,injured,QLD,"brisbane river, milton reach",-27.46940,153.01060,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+42,March,1869,injured,SA," port hughes, cape elizabeth",-34.13310,137.45260,coastal,Broadnose Sevengill,Notorynchus cepedianus,2.2,provoked,fishing
+43,January,1870,injured,QLD,"brisbane river, north quay",-27.46950,153.01910,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+44,May,1870,injured,QLD,moreton island,-27.18220,153.37090,coastal,Whaler,Carcharhinidae,,provoked,spearfishing
+45,January,1872,injured,QLD,"fraser island, off white cliffs",-25.37890,153.03350,coastal,Unknown,Unknown,,unprovoked,swimming
+46,February,1873,uninjured,SA,"adelaide, semaphore beach",-34.83930,138.47370,coastal,White,Carcharodon carcharias,,unprovoked,unmotorised boating
+47,January,1874,injured,NSW,"sydney harbour, darling harbour ",-33.86440,151.20210,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+48,November,1874,injured,QLD,"mary river, maryborough",-25.54280,152.71420,river,Bull,Carcharhinus leucas,3.0,unprovoked,swimming
+49,November,1874,injured,NSW,"newcastle, redhead beach",-33.01470,151.71980,coastal,Wobbegong,Orectolobidae,2.0,provoked,swimming
+50,July,1875,injured,NSW,"yamba, clarence river",-29.43070,153.35730,river,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+51,October,1875,fatal,QLD,"torres strait, unknown pearl beds",-10.45000,142.39000,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+52,November,1875,injured,NSW,"yamba, clarence river heads, lluka beach",-29.42160,153.36540,coastal,White,Carcharodon carcharias,,provoked,swimming
+53,December,1875,injured,NSW,"yamba, clarence river, grafton",-29.69790,152.94420,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+54,January,1876,injured,WA,port walcott & de grey river,-20.70000,117.25000,river,Bull,Carcharhinus leucas,,provoked,snorkelling
+55,January,1876,injured,VIC,"port phillip bay, st kilda beach",-37.86620,144.97170,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+56,February,1876,fatal,QLD,"torres strait, unknown pearl beds",-10.45000,142.39000,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+57,February,1876,fatal,VIC,"port phillip bay, albert park pier",-37.85050,144.94990,coastal,White,Carcharodon carcharias,4.0,unprovoked,swimming
+58,July,1876,uninjured,NSW,"sydney harbour, dawse point battery",-33.85370,151.20880,estuary/harbour,Whaler,Carcharhinidae,4.3,provoked,diving
+59,December,1876,injured,NSW,"newcastle, paterson river",-32.71740,151.64410,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+60,January,1877,fatal,VIC,"port phillip bay, emerald hill, south melbourne",-37.85150,144.95180,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+61,January,1877,injured,VIC,"port fairy, boarding school bay",-38.39310,142.23040,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+62,March,1877,injured,VIC,"port phillip bay, portarlington",-38.11240,144.65050,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+63,December,1877,injured,NSW,"sydney harbour, balmain",-33.85320,151.17390,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+64,December,1877,injured,VIC,"melbourne, st kilda beach, red bluff",-37.96170,145.01020,coastal,Wobbegong,Orectolobidae,1.2,provoked,swimming
+65,January,1878,injured,QLD,"torres strait, saibai island",-9.38090,142.61810,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+66,March,1878,injured,VIC,"warrnambool, hopkins river",-38.39320,142.51010,river,Whaler,Carcharhinidae,3.2,unprovoked,swimming
+67,July,1878,injured,QLD,fraser island to inskip point,-25.80510,153.05290,coastal,Bull,Carcharhinus leucas,,provoked,fishing
+68,November,1878,injured,NSW,"sydney harbour, iron cove",-33.86070,151.16290,estuary/harbour,Wobbegong,Orectolobidae,,unprovoked,swimming
+69,June,1879,fatal,NSW,"sydney harbour, darling harbour ",-33.86440,151.20210,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+70,November,1879,injured,NSW,"yamba, clarence river heads, lluka beach",-29.42160,153.36540,estuary/harbour,White,Carcharodon carcharias,,unprovoked,swimming
+71,January,1880,fatal,QLD,"cairns, fitzroy island",-16.93040,145.98780,island open ocean,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+72,January,1880,injured,NSW,"lake macquarie, dora creek",-33.08630,151.50210,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+73,January,1880,injured,QLD,"brisbane river, bremmer river, ipswich",-27.61040,152.76830,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+74,November,1880,fatal,QLD,"brisbane river, kangaroo point",-27.46450,153.03530,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+75,January,1881,uninjured,NSW,"lake macquarie, pelican flat",-33.07190,151.64110,estuary/harbour,Bull,Carcharhinus leucas,3.5,unprovoked,swimming
+76,January,1881,injured,QLD,"hervey bay, wide bay",-25.28190,152.85280,coastal,Tiger,Galeocerdo cuvier,,unprovoked,unknown
+77,August,1881,injured,QLD,north queensland (unknown location),-19.17650,146.70150,coastal,Tiger,Galeocerdo cuvier,,provoked,spearfishing
+78,November,1881,fatal,NSW,"sydney harbour, rushcutters bay",-33.87420,151.23090,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+79,December,1881,injured,QLD,"kolan river, bundaberg",-24.73170,152.16880,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+80,January,1882,injured,WA,broome (area),-18.01380,122.28420,coastal,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+81,April,1882,fatal,NSW,lake macquarie heads,-33.08640,151.66420,estuary/harbour,White,Carcharodon carcharias,,unprovoked,unknown
+82,May,1882,injured,NSW,"sydney harbour, millers point",-33.85670,151.20010,coastal,Wobbegong,Orectolobidae,,unprovoked,swimming
+83,May,1882,fatal,WA,broome area (ninety mile beach),-19.52490,121.13070,coastal,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+84,December,1882,fatal,WA,broome (area),-18.01380,122.28420,coastal,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+85,January,1883,fatal,NSW,"sydney harbour, iron cove",-33.86030,151.16260,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+86,December,1883,fatal,NSW,"sydney harbour, blackwall, parramatta river",-33.84560,151.14190,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+87,December,1883,uninjured,NSW,"sydney harbour, store beach, manly",-33.81230,151.28950,estuary/harbour,Bull,Carcharhinus leucas,2.8,provoked,swimming
+88,January,1884,fatal,SA,port pirie,-33.11750,137.97660,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+89,October,1885,uninjured,NSW,"sydney harbour, parramatta river",-33.82220,151.04780,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+90,November,1885,injured,WA,bunbury,-33.31520,115.63830,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+91,January,1886,uninjured,QLD,maryborough harbour,-25.53920,152.70710,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+92,April,1886,injured,QLD,"fitzroy river, rotheway bay",-23.38860,150.56390,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+93,February,1887,uninjured,NSW,"sydney harbour, manly wharf",-33.79930,151.28320,estuary/harbour,Whaler,Carcharhinidae,,unprovoked,unmotorised boating
+94,December,1887,fatal,NSW,"sydney harbour, ryde, parramatta river",-33.82230,151.09530,river,Bull,Carcharhinus leucas,4.0,unprovoked,swimming
+95,September,1888,injured,QLD,cooktown (gbr),-15.43430,145.42730,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+96,December,1888,fatal,NSW,"sydney harbour, iron cove bridge",-33.86080,151.16270,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+97,July,1889,fatal,VIC,port phillip bay heads,-38.30330,144.61550,ocean/pelagic,White,Carcharodon carcharias,,unprovoked,swimming
+98,January,1890,injured,TAS,"bridgewater, derwent river",-42.73830,147.22160,river,Broadnose Sevengill,Notorynchus cepedianus,3.0,unprovoked,swimming
+99,April,1891,uninjured,NSW,tathra wharf,-36.72520,149.98890,coastal,Wobbegong,Orectolobidae,,provoked,diving
+100,June,1891,injured,VIC,"torquay, point danger",-38.34090,144.33080,coastal,Wobbegong,Orectolobidae,2.1,provoked,snorkelling
+101,January,1892,fatal,QLD,"torres strait, badu island",-10.16920,142.16860,island open ocean,Tiger,Galeocerdo cuvier,,provoked,diving
+102,March,1892,injured,QLD,"rockhampton, fitzroy river",-23.38640,150.52230,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+103,November,1892,injured,QLD,"moreton bay, wellington point",-27.46520,153.24320,coastal,Whaler,Carcharhinidae,,unprovoked,swimming
+104,December,1892,injured,QLD,brisbane river,-27.44530,153.08370,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+105,January,1893,uninjured,WA,geraldton,-28.77740,114.58070,coastal,Wobbegong,Orectolobidae,,provoked,fishing
+106,January,1893,fatal,QLD,claremont isles national park,-13.94420,143.74290,ocean/pelagic,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+107,April,1893,injured,QLD,"torres strait, muquar (cap islet)",-9.83590,142.71310,island open ocean,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+108,November,1894,injured,NSW,newcastle beach,-32.93160,151.78480,coastal,White,Carcharodon carcharias,2.0,unprovoked,swimming
+109,January,1895,uninjured,QLD,brisbane river,-27.47320,153.02130,river,Bull,Carcharhinus leucas,,unprovoked,unmotorised boating
+110,February,1895,fatal,NSW,"sydney harbour, leichhardt",-33.87150,151.14980,estuary/harbour,Bull,Carcharhinus leucas,3.5,unprovoked,swimming
+111,March,1895,injured,QLD,"burnett river, sharon",-24.89880,152.23630,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+112,June,1895,fatal,WA,barrow island,-20.78330,115.53330,island open ocean,Tiger,Galeocerdo cuvier,,provoked,diving
+113,November,1895,fatal,NSW,"jervis bay, governors head",-35.12440,150.76470,coastal,Whaler,Carcharhinidae,,provoked,swimming
+114,December,1895,uninjured,QLD,"torres strait, deliverance island ",-9.52150,141.57570,island open ocean,Tiger,Galeocerdo cuvier,,provoked,diving
+115,December,1895,fatal,NSW,"sydney harbour, iron cove bridge",-33.86090,151.16260,estuary/harbour,Bull,Carcharhinus leucas,4.0,unprovoked,swimming
+116,January,1896,fatal,NSW,"sydney harbour, pyrmont baths",-33.86350,151.19180,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+117,November,1896,fatal,WA,esperance,-33.86840,121.90410,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+118,January,1897,injured,NSW,"macleay river, kempsey",-31.08260,152.84190,river,Bull,Carcharhinus leucas,1.8,unprovoked,swimming
+119,December,1897,injured,QLD,"torres strait, mabuiag island ",-9.95510,142.19410,island open ocean,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+120,September,1898,injured,NSW,"port stephens, nelson bay",-32.71840,152.13730,estuary/harbour,Bull,Carcharhinus leucas,,provoked,fishing
+121,December,1898,injured,QLD,"moreton bay, wellington point",-27.47810,153.23390,coastal,Whaler,Carcharhinidae,1.2,provoked,fishing
+122,February,1899,injured,NSW,"sydney harbour, sugarloaf bay",-33.79480,151.23020,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+123,December,1899,injured,QLD,"moreton bay, tingalpa creek, near wynnum",-27.48530,153.18680,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+124,January,1900,injured,NSW,"sydney harbour, iron cove bridge",-33.85980,151.16370,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+125,January,1900,injured,NT,melville island,-11.60000,130.95000,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+126,September,1900,injured,QLD,townsville harbour,-19.25470,146.82250,estuary/harbour,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+127,November,1900,fatal,QLD,"torres strait, unknown pearl beds",-10.45000,142.39000,island open ocean,Unknown,Unknown,,provoked,snorkelling
+128,December,1900,fatal,NSW,"sydney harbour, folly point",-33.81850,151.22580,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+129,January,1901,injured,NT,melville island,-11.60000,130.95000,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+130,January,1901,fatal,QLD,"brisbane river, rowing club",-27.46860,153.01230,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+131,February,1901,injured,QLD,"cairns, barron river mouth",-16.86240,145.76210,river,Wobbegong,Orectolobidae,,provoked,swimming
+132,April,1901,injured,QLD,"torres strait, unknown pearl beds",-10.45000,142.39000,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+133,April,1901,injured,QLD,"torres strait, unknown pearl beds",-10.45000,142.39000,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+134,December,1901,injured,QLD,"brisbane river, south brisbane cemetery",-27.49850,153.02260,river,Bull,Carcharhinus leucas,2.0,unprovoked,swimming
+135,January,1902,injured,QLD,"brisbane river, highgate hill",-27.49230,153.01720,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+136,January,1902,injured,QLD,"moreton bay, wynnum south",-27.44470,153.18720,coastal,Whaler,Carcharhinidae,,provoked,swimming
+137,January,1903,fatal,NSW,"sydney harbour, lane cove river",-33.80150,151.14350,river,Bull,Carcharhinus leucas,3.0,unprovoked,swimming
+138,February,1903,uninjured,NSW,"tanja, middle lagoon",-36.65260,150.00580,estuary/harbour,Bull,Carcharhinus leucas,1.8,provoked,fishing
+139,March,1903,fatal,QLD,logan river,-27.69620,153.19370,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+140,May,1903,uninjured,NSW,kiama,-34.67670,150.85450,coastal,Whaler,Carcharhinidae,3.0,provoked,diving
+141,March,1904,injured,QLD,"brisbane river, pinkenba",-27.43310,153.11590,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+142,March,1905,injured,NSW,lismore - wilsons river,-28.80240,153.28190,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+143,December,1905,fatal,QLD,"torres strait, badu island",-10.16920,142.16860,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+144,January,1906,fatal,NSW,"sydney, the moons, georges river",-33.99280,151.03440,river,Bull,Carcharhinus leucas,2.0,unprovoked,swimming
+145,April,1906,fatal,QLD,lizard island,-14.66210,145.43090,island open ocean,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+146,August,1906,fatal,QLD,"torres strait, mabuiag island ",-9.95510,142.19410,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+147,December,1906,uninjured,NSW,batemans bay,-35.70610,150.17890,coastal,Wobbegong,Orectolobidae,,unprovoked,motorised boating
+148,February,1907,fatal,QLD,"townsville, ross creek",-19.26070,146.81830,estuary/harbour,Bull,Carcharhinus leucas,3.2,unprovoked,swimming
+149,August,1907,injured,WA,"houtman abrolhos, murray island ",-28.89770,113.90020,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+150,October,1907,injured,NSW,"newcastle, merewether beach",-32.94680,151.75960,coastal,White,Carcharodon carcharias,1.8,unprovoked,swimming
+151,December,1907,fatal,NSW,"sydney harbour, sugarloaf bay",-33.79490,151.23030,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+152,January,1909,injured,NSW,"central coast, woy woy, brisbane waters",-33.48350,151.32550,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+153,January,1910,fatal,NSW,newcastle harbour,-32.92480,151.77010,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+154,February,1910,injured,WA,bunbury ,-33.32790,115.62930,coastal,White,Carcharodon carcharias,1.8,unprovoked,swimming
+155,March,1910,uninjured,WA,"cape leeuwin, off",-34.40190,115.19720,ocean/pelagic,Unknown,Unknown,,unprovoked,swimming
+156,November,1910,injured,QLD,mackay (9 miles away),-21.02870,149.21620,river,Unknown,Unknown,3.0,unprovoked,swimming
+157,February,1911,uninjured,WA,"legendre island, off",-20.23980,116.61420,ocean/pelagic,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+158,March,1911,fatal,QLD,"torres strait, thursday island ",-10.58560,142.22210,island open ocean,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+159,October,1911,injured,QLD,cooktown (gbr),-15.48330,145.40410,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+160,January,1912,injured,NSW,sydney (near),-33.83000,151.16000,coastal,Dusky,Carcharhinus obscurus,,unprovoked,swimming
+161,January,1912,fatal,NSW,"sydney harbour, lane cove river, figtree",-33.82770,151.14590,river,Bull,Carcharhinus leucas,3.0,unprovoked,swimming
+162,January,1912,fatal,QLD,"townsville, ross creek",-19.26070,146.81830,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+163,February,1912,uninjured,WA,bunbury harbour,-33.31210,115.64280,coastal,Wobbegong,Orectolobidae,,provoked,diving
+164,February,1912,injured,SA,carpenters rocks,-37.91190,140.39360,coastal,White,Carcharodon carcharias,2.4,provoked,fishing
+165,February,1912,injured,NSW,"sydney, coogee beach",-33.92060,151.25810,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+166,November,1912,injured,QLD,"moreton bay, sandgate, shorncliffe pier",-27.32380,153.08590,coastal,Tiger,Galeocerdo cuvier,2.7,unprovoked,swimming
+167,March,1913,injured,QLD,"torres strait, masig (yorke) island",-9.75140,143.44060,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+168,May,1913,injured,NSW,"yamba, clarence river",-29.43070,153.35730,river,Bull,Carcharhinus leucas,,provoked,fishing
+169,June,1913,injured,QLD,"torres strait, badu island",-10.16920,142.16860,island open ocean,Unknown,Unknown,,provoked,swimming
+170,November,1913,injured,QLD,"moreton bay, sandgate, shorncliffe pier",-27.32120,153.07920,coastal,Tiger,Galeocerdo cuvier,2.5,unprovoked,swimming
+171,December,1913,injured,SA,"adelaide, port noarlunga",-35.15070,138.46780,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+172,January,1914,uninjured,NSW,"sydney harbour, five dock bay",-33.84860,151.14380,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,unmotorised boating
+173,January,1914,injured,QLD,"moreton bay, sandgate, shorncliffe pier",-27.32380,153.08590,coastal,Wobbegong,Orectolobidae,1.7,unprovoked,swimming
+174,February,1914,injured,NSW,"sydney harbour, ryde, parramatta river",-33.82240,151.09330,river,Bull,Carcharhinus leucas,,unprovoked,unmotorised boating
+175,February,1914,injured,SA,"yorke peninsula, marion bay",-35.24570,136.98050,coastal,Wobbegong,Orectolobidae,,provoked,spearfishing
+176,April,1914,injured,NSW,"maclean river, lawrence",-29.43330,153.18330,river,Bull,Carcharhinus leucas,,provoked,fishing
+177,June,1914,fatal,VIC,"port phillip bay, sandringham beach",-37.95090,145.00040,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+178,December,1914,injured,QLD,"magnetic island, picnic bay wharf",-19.18080,146.83770,coastal,Unknown,Unknown,,unprovoked,swimming
+179,December,1914,injured,WA,"perth, cottesloe beach",-31.99470,115.75050,coastal,Wobbegong,Orectolobidae,0.8,provoked,unknown
+180,January,1915,fatal,NSW,"sydney harbour, sirius cove",-33.84010,151.23620,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+181,February,1915,injured,QLD,moreton bay,-27.31430,153.10150,coastal,Wobbegong,Orectolobidae,,unprovoked,unmotorised boating
+182,November,1915,injured,NSW,"sydney, manly, north steyne",-33.79160,151.28810,coastal,Whaler,Carcharhinidae,,unprovoked,swimming
+183,November,1915,injured,QLD,"moreton bay, cabbage tree creek",-27.33070,153.08350,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+184,February,1916,uninjured,TAS,burnie,-41.04880,145.90950,coastal,Wobbegong,Orectolobidae,1.5,provoked,diving
+185,March,1916,injured,NSW,"sydney, curl curl beach",-33.77080,151.29560,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+186,November,1916,fatal,QLD,"townsville, kissing point",-19.23860,146.80570,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+187,November,1916,fatal,QLD,"townsville, strand beach",-19.24590,146.81160,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+188,November,1916,injured,WA,"port headland, condon creek",-20.00200,119.37970,coastal,Tiger,Galeocerdo cuvier,3.7,provoked,snorkelling
+189,November,1916,fatal,WA,"port headland, condon creek",-20.00200,119.37970,coastal,Tiger,Galeocerdo cuvier,3.7,provoked,snorkelling
+190,December,1916,fatal,NSW,"sydney harbour, sugarloaf point",-33.79470,151.22990,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,standing in water
+191,December,1916,fatal,QLD,yeppoon (mens beach),-23.13110,150.75050,coastal,Tiger,Galeocerdo cuvier,3.0,unprovoked,swimming
+192,June,1917,injured,QLD,moreton bay,-27.27920,153.17440,coastal,Whaler,Carcharhinidae,,provoked,fishing
+193,December,1917,injured,WA,port headland,-20.30670,118.60930,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+194,January,1918,injured,NSW,"port stephens, tea gardens",-32.67770,152.15330,coastal,Wobbegong,Orectolobidae,,provoked,fishing
+195,March,1918,injured,NSW,newcastle beach,-32.93160,151.78480,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+196,March,1918,injured,QLD,"gold coast, kirra beach",-28.16660,153.53220,coastal,Wobbegong,Orectolobidae,,provoked,swimming
+197,March,1918,injured,NSW,tweed heads,-28.16710,153.55220,Coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+198,April,1918,uninjured,NSW,bermagui,-36.42420,150.07540,coastal,Wobbegong,Orectolobidae,,provoked,diving
+199,April,1918,uninjured,NSW,"sydney harbour, berrys point, parramatta river",-33.84510,151.19030,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+200,September,1918,fatal,QLD,"townsville, strand beach",-19.24590,146.81160,coastal,Tiger,Galeocerdo cuvier,2.2,unprovoked,swimming
+201,November,1918,fatal,QLD,"arlington reef, green island",-16.70610,146.05150,ocean/pelagic,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+202,January,1919,injured,NSW,newcastle beach,-32.93160,151.78480,coastal,White,Carcharodon carcharias,3.7,unprovoked,swimming
+203,January,1919,fatal,NSW,"sydney harbour, sirius cove",-33.83970,151.23740,estuary/harbour,Bull,Carcharhinus leucas,3.5,unprovoked,swimming
+204,January,1919,fatal,QLD,"townsville, ross creek",-19.26070,146.81830,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+205,December,1919,injured,QLD,bribie island,-27.06850,153.14720,coastal,Wobbegong,Orectolobidae,,provoked,swimming
+206,December,1919,fatal,NSW,"macleay river, pelican island",-30.92440,153.01810,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+207,January,1920,fatal,NSW,"newcastle, throsby creek",-32.91610,151.75960,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+208,February,1920,uninjured,NSW,"central coast, the entrance",-33.34820,151.50330,estuary/harbour,Wobbegong,Orectolobidae,,provoked,spearfishing
+209,March,1920,injured,QLD,"townsville, bay rock, cleveland bay",-19.13890,146.76390,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+210,July,1920,injured,QLD,mackay (320km east),-21.03270,152.31650,ocean/pelagic,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+211,November,1920,injured,NSW,"forster, cape hawke",-32.21590,152.57090,coastal,Wobbegong,Orectolobidae,,provoked,snorkelling
+212,November,1920,injured,WA,"denmark, ocean beach",-35.02450,117.33670,coastal,Wobbegong,Orectolobidae,1.2,unprovoked,standing in water
+213,November,1920,injured,WA,"perth, cottesloe beach",-31.99470,115.75050,coastal,Wobbegong,Orectolobidae,,unprovoked,standing in water
+214,December,1920,injured,QLD,howick island,-14.50960,144.96750,island open ocean,Unknown,Unknown,,provoked,fishing
+215,December,1920,injured,NSW,lismore - wilsons river,-28.80240,153.28190,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+216,October,1921,injured,QLD,hinchinbrook island,-18.23330,146.65010,coastal,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+217,October,1921,fatal,QLD,"cairns, elford reef (26 miles east)",-16.95480,146.15390,ocean/pelagic,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+218,November,1921,fatal,QLD,"brisbane river, bulimba beach ",-27.45340,153.05310,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+219,November,1921,injured,QLD,"brisbane river, bulimba beach ",-27.45340,153.05310,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+220,December,1921,injured,QLD,"rockhampton, fitzroy river",-23.37770,150.51550,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+221,January,1922,injured,NSW,"newcastle, stockton beach",-32.88110,151.84320,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+222,January,1922,fatal,QLD,"townsville, ross creek",-19.26070,146.81830,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+223,February,1922,fatal,NSW,"sydney, coogee beach",-33.92060,151.25810,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+224,March,1922,fatal,NSW,"sydney, coogee beach",-33.92060,151.25810,coastal,White,Carcharodon carcharias,2.5,unprovoked,swimming
+225,December,1922,fatal,QLD,"hervey bay, pialba",-25.28090,152.84760,coastal,Tiger,Galeocerdo cuvier,3.0,unprovoked,swimming
+226,January,1923,fatal,WA,"perth, swan river, claremont",-31.99640,115.77240,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+227,January,1923,uninjured,NSW,"newcaste, merewether beach",-32.94680,151.75960,coastal,White,Carcharodon carcharias,3.2,provoked,swimming
+228,March,1923,injured,QLD,"townsville, ross creek",-19.26070,146.81830,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+229,May,1923,fatal,QLD,townsville area (gbr),-18.36460,146.85620,ocean/pelagic,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+230,May,1923,injured,WA,"geraldton, southgate",-28.82950,114.62760,coastal,Wobbegong,Orectolobidae,,provoked,fishing
+231,June,1923,injured,QLD,townsville area (gbr),-18.41770,147.45240,ocean/pelagic,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+232,June,1923,fatal,NSW,"wollongong, bellambi ",-34.36520,150.92320,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+233,October,1923,injured,QLD,"torres strait, unknown location",-10.57280,142.24810,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+234,November,1923,fatal,WA,"port headland, condon creek",-20.00200,119.37970,coastal,Tiger,Galeocerdo cuvier,,provoked,unknown
+235,November,1923,fatal,WA,"port headland, condon creek",-20.00200,119.37970,coastal,Tiger,Galeocerdo cuvier,,provoked,unknown
+236,December,1923,injured,NSW,"tweed river, murwillumbah",-28.31760,153.42640,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+237,January,1924,fatal,NSW,"sydney harbour, parramatta river, camellia",-33.81860,151.03050,river,Bull,Carcharhinus leucas,3.2,unprovoked,swimming
+238,February,1924,injured,WA,bunbury,-33.31520,115.63830,coastal,Wobbegong,Orectolobidae,0.9,unprovoked,swimming
+239,February,1924,injured,NSW,"sydney, bronte beach",-33.90330,151.26850,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+240,April,1924,fatal,NSW,"kiama, blowhole",-34.67070,150.86360,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+241,October,1924,injured,VIC,"port philip bay, port melbourne, town pier",-37.84440,144.93680,coastal,White,Carcharodon carcharias,3.0,unprovoked,swimming
+242,March,1925,injured,NSW,"sydney, coogee beach",-33.92060,151.25810,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+243,March,1925,fatal,NSW,newcastle beach,-32.93160,151.78480,coastal,White,Carcharodon carcharias,3.0,unprovoked,swimming
+244,November,1925,fatal,WA,"perth, cottesloe beach",-31.99470,115.75050,coastal,Tiger,Galeocerdo cuvier,4.0,unprovoked,swimming
+245,March,1926,fatal,SA,"adelaide, brighton pier",-35.01760,138.51220,coastal,White,Carcharodon carcharias,4.0,unprovoked,swimming
+246,October,1926,injured,NSW,"yamba, clarence river, maclean",-29.45760,153.19610,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+247,November,1926,injured,QLD,"torres strait, unknown location",-10.57280,142.24810,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+248,December,1926,fatal,QLD,palm island,-18.71670,146.56510,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+249,January,1927,injured,QLD,"torres strait, thursday island ",-10.58610,142.22080,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+250,January,1927,fatal,NSW,"sydney, grays point, port hacking",-34.05690,151.08670,river,Tiger,Galeocerdo cuvier,4.0,unprovoked,swimming
+251,February,1927,uninjured,QLD,brisbane river,-27.46490,153.03450,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+252,March,1927,injured,NSW,"newcaste, merewether beach",-32.94680,151.75960,coastal,White,Carcharodon carcharias,3.0,unprovoked,swimming
+253,April,1927,injured,QLD,"torres strait, unknown location",-10.57280,142.24810,island open ocean,Tiger,Galeocerdo cuvier,1.8,provoked,unknown
+254,April,1927,injured,QLD,"torres strait, unknown location",-10.57280,142.24810,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+255,May,1927,fatal,QLD,cairns (near),-16.99870,145.89740,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+256,July,1927,uninjured,WA,broome (area),-18.01380,122.28420,coastal,Tiger,Galeocerdo cuvier,,provoked,diving
+257,January,1928,fatal,QLD,"torres strait, deliverance island",-9.52480,141.57290,island open ocean,Tiger,Galeocerdo cuvier,,provoked,unknown
+258,February,1928,fatal,QLD,"barrow point, 100km north of cooktown",-14.34090,144.64630,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+259,March,1928,injured,QLD,bowen (gbr),-19.80010,149.05010,coastal,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+260,April,1928,injured,QLD,"brisbane river, graceville",-27.52210,152.96930,river,Bull,Carcharhinus leucas,1.2,unprovoked,swimming
+261,April,1928,injured,NSW,"sydney, north bondi beach ",-33.89250,151.27790,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+262,April,1928,fatal,NSW,"newcastle, bar beach ",-32.94150,151.76860,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+263,July,1928,injured,QLD,"torres strait, unknown location",-10.57280,142.24810,island open ocean,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+264,December,1928,injured,QLD,"torres strait, unknown location",-10.57280,142.24810,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+265,January,1929,fatal,QLD,"magnetic island, alma bay",-19.14860,146.86940,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+266,January,1929,injured,SA,ardrossan beach,-34.42430,137.92210,coastal,Wobbegong,Orectolobidae,,provoked,fishing
+267,January,1929,fatal,NSW,"sydney, bondi beach",-33.89210,151.27750,coastal,White,Carcharodon carcharias,4.9,unprovoked,swimming
+268,February,1929,injured,NSW,jervis bay,-35.04800,150.67960,coastal,Wobbegong,Orectolobidae,,provoked,snorkelling
+269,February,1929,fatal,NSW,"sydney, maroubra beach",-33.95090,151.25780,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+270,February,1929,fatal,NSW,"sydney, bondi beach",-33.89170,151.27790,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+271,February,1929,uninjured,SA,"adelaide, glenelg beach",-34.98040,138.51310,coastal,White,Carcharodon carcharias,3.6,unprovoked,unmotorised boating
+272,March,1929,injured,QLD,bowen (gbr),-19.51670,148.83330,island open ocean,Unknown,Unknown,,provoked,snorkelling
+273,March,1929,injured,SA,ardrossan beach,-34.42430,137.92210,coastal,Wobbegong,Orectolobidae,,unprovoked,unmotorised boating
+274,March,1929,injured,SA,ardrossan beach,-34.42430,137.92210,coastal,Wobbegong,Orectolobidae,,unprovoked,unmotorised boating
+275,March,1929,fatal,QLD,"torres strait, dauan island",-9.42020,142.53450,island open ocean,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+276,April,1929,injured,QLD,mackay,-21.00880,149.89210,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+277,April,1929,injured,QLD,"bribie passage, pumicestone channel",-27.03290,153.10290,coastal,Bull,Carcharhinus leucas,1.5,provoked,fishing
+278,April,1929,fatal,QLD,"torres strait, badu island",-10.16920,142.16860,island open ocean,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+279,May,1929,injured,QLD,"torres strait, poruma (coconut) island",-10.04860,143.06210,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+280,September,1929,injured,QLD,"torres strait, unknown location",-10.57280,142.24810,island open ocean,Tiger,Galeocerdo cuvier,,provoked,spearfishing
+281,September,1929,fatal,QLD,"townsville, ross creek",-19.26070,146.81830,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+282,October,1929,injured,QLD,"torres strait, badu island",-10.16920,142.16860,island open ocean,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+283,December,1929,fatal,QLD,"townsville, ross creek",-19.26070,146.81830,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+284,December,1929,injured,NSW,"sydney, collaroy beach",-33.73240,151.30310,coastal,Wobbegong,Orectolobidae,,unprovoked,swimming
+285,December,1929,fatal,NSW,"sydney harbour, bald rock wharf, white bay",-33.86450,151.18110,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+286,December,1929,injured,QLD,"torres strait, unknown location",-10.57280,142.24810,island open ocean,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+287,December,1929,uninjured,QLD,"gold coast, currumbin",-28.12950,153.48880,coastal,Unknown,Unknown,,unprovoked,swimming
+288,January,1930,injured,QLD,"torres strait, moa island",-10.19450,142.33830,island open ocean,Tiger,Galeocerdo cuvier,,provoked,spearfishing
+289,February,1930,fatal,VIC,"port philip bay, middle brighton pier",-37.90770,144.98010,coastal,White,Carcharodon carcharias,5.0,unprovoked,swimming
+290,February,1930,injured,QLD,"torres strait, unknown location",-10.57280,142.24810,island open ocean,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+291,June,1930,fatal,QLD,"torres strait, mabuiag island",-9.95510,142.19410,island open ocean,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+292,July,1930,fatal,QLD,"torres strait, badu island",-10.16920,142.16860,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+293,August,1930,injured,WA,"geraldton, point moore",-28.78320,114.54810,coastal,Wobbegong,Orectolobidae,0.6,provoked,fishing
+294,December,1930,injured,NSW,"sydney harbour, powells creek, parramatta river",-33.85490,151.08310,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+295,January,1931,injured,NSW,"sydney harbour, spit bridge",-33.80860,151.24890,estuary/harbour,Wobbegong,Orectolobidae,,provoked,fishing
+296,January,1931,injured,QLD,yeppoon,-23.13370,150.75230,coastal,Tiger,Galeocerdo cuvier,1.5,unprovoked,swimming
+297,January,1931,injured,QLD,"torres strait, unknown location",-10.57280,142.24810,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+298,January,1931,injured,QLD,"torres strait, unknown location ",-10.57280,142.24810,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+299,March,1931,fatal,QLD,"townsville, ross creek",-19.26070,146.81830,estuary/harbour,Bull,Carcharhinus leucas,,provoked,swimming
+300,November,1931,injured,QLD,innisfail (gbr),-17.52440,146.36440,coastal,Tiger,Galeocerdo cuvier,4.0,provoked,snorkelling
+301,January,1932,injured,QLD,"brisbane river, bremer river",-27.60150,152.76630,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+302,February,1932,injured,QLD,calliope river,-23.86040,151.20270,river,Bull,Carcharhinus leucas,,provoked,fishing
+303,February,1932,injured,NSW,"wollongong, bellambi jetty",-34.36760,150.92820,coastal,Wobbegong,Orectolobidae,,provoked,fishing
+304,May,1932,injured,QLD,cairns,-16.91670,145.76670,coastal,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+305,May,1932,fatal,QLD,"torres strait, warrior island reef",-9.63570,143.09390,island open ocean,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+306,August,1932,injured,QLD,"torres strait, unknown location ",-10.57280,142.24810,island open ocean,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+307,October,1932,injured,NSW,"newcastle, redhead beach",-33.01470,151.71980,coastal,White,Carcharodon carcharias,4.0,unprovoked,swimming
+308,December,1932,injured,NT,arnhem land (coastal area),-11.93333,132.61667,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+309,January,1933,fatal,QLD,"townsville, strand beach",-19.24590,146.81160,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+310,February,1933,uninjured,WA,"perth, swan river, pelican rock",-31.98730,115.82770,river,Bull,Carcharhinus leucas,2.1,provoked,fishing
+311,February,1933,injured,QLD,"barrow point, 100km north of cooktown",-14.33580,144.64620,island open ocean,Tiger,Galeocerdo cuvier,4.2,provoked,snorkelling
+312,March,1933,injured,QLD,mackay (50 miles off - gbr),-20.92640,150.03290,ocean/pelagic,Tiger,Galeocerdo cuvier,2.1,provoked,snorkelling
+313,June,1933,uninjured,NT,"darwin, fanny bay",-12.42810,130.83530,coastal,Unknown,Unknown,,provoked,fishing
+314,June,1933,injured,QLD,"gold coast, currumbin creek, currumbin",-28.13090,153.48170,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+315,July,1933,uninjured,WA,broome,-18.01380,122.28420,coastal,Tiger,Galeocerdo cuvier,,provoked,diving
+316,September,1933,fatal,QLD,boydong cays ,-11.46530,143.11630,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+317,October,1933,injured,QLD,off the bloomfield river,-14.91130,145.38110,coastal,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+318,October,1933,injured,NSW,evans head,-29.11210,153.43510,coastal,Wobbegong,Orectolobidae,,provoked,swimming
+319,January,1934,injured,NSW,"sydney, georges river, lambeth reserve",-33.97280,150.99640,river,Bull,Carcharhinus leucas,3.0,unprovoked,swimming
+320,January,1934,injured,NSW,"sydney, manly, queenscliff ",-33.78810,151.28910,coastal,White,Carcharodon carcharias,4.0,unprovoked,swimming
+321,January,1934,uninjured,QLD,"bowen, gloucester island",-20.05150,148.45080,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+322,February,1934,injured,QLD,"torres strait, adolphus channel ",-10.70210,142.60260,island open ocean,Tiger,Galeocerdo cuvier,2.8,provoked,spearfishing
+323,March,1934,fatal,NSW,"sydney, dee why beach",-33.75280,151.29830,coastal,White,Carcharodon carcharias,4.0,unprovoked,swimming
+324,April,1934,injured,QLD,"gold coast, elephant rock, currumbin beach",-28.13160,153.49040,coastal,Tiger,Galeocerdo cuvier,2.0,unprovoked,swimming
+325,April,1934,fatal,NSW,"sydney, manly, north steyne",-33.79150,151.28790,coastal,White,Carcharodon carcharias,3.5,unprovoked,swimming
+326,August,1934,fatal,QLD,"cardwell, off eva island",-18.23333,146.31667,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+327,October,1934,fatal,QLD,"torres strait, warrior island reef",-9.69640,143.03960,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+328,October,1934,fatal,NT,"cobourg peninsula, red cliff (smith point?)",-11.12270,132.13650,coastal,Tiger,Galeocerdo cuvier,4.5,unprovoked,swimming
+329,December,1934,injured,NSW,"sydney, georges river, kentucky reserve, milpera",-33.91680,150.97420,river,Bull,Carcharhinus leucas,3.6,unprovoked,swimming
+330,December,1934,fatal,NSW,"sydney, georges river, milperra bridge",-33.92970,150.97910,river,Bull,Carcharhinus leucas,3.6,unprovoked,swimming
+331,December,1934,fatal,NSW,"central coast, horsefield bay, brisbane waters",-33.49290,151.30470,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+332,December,1934,injured,NSW,"central coast, horsefield bay, brisbane waters",-33.49290,151.30470,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+333,January,1935,fatal,QLD,"torres strait, unknown pearl beds",-10.45000,142.39000,island open ocean,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+334,February,1935,injured,NSW,"wollongong, austinmer beach",-34.30640,150.93590,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+335,March,1935,fatal,NSW,"sydney, maroubra beach",-33.95160,151.25760,coastal,White,Carcharodon carcharias,4.2,unprovoked,swimming
+336,March,1935,injured,QLD,mackay (100 miles off),-19.76140,149.57470,ocean/pelagic,Whaler,Carcharhinidae,,unprovoked,snorkelling
+337,March,1935,injured,QLD,lizard island,-14.70050,145.39190,island open ocean,Tiger,Galeocerdo cuvier,3.2,provoked,snorkelling
+338,March,1935,fatal,NSW,"sydney, north narrabeen beach",-33.70520,151.30740,coastal,White,Carcharodon carcharias,4.2,unprovoked,swimming
+339,May,1935,injured,QLD,"torres strait, warrior island reef",-9.80150,142.96990,island open ocean,Whaler,Carcharhinidae,,provoked,snorkelling
+340,August,1935,fatal,QLD,"torres strait, yule entrance",-10.25110,143.80240,ocean/pelagic,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+341,November,1935,injured,QLD,innisfail (near),-17.52210,146.37270,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+342,January,1936,uninjured,NSW,"sydney, north bondi beach ",-33.89450,151.28150,coastal,White,Carcharodon carcharias,3.5,provoked,surfing
+343,January,1936,injured,WA,"dampier, depuch island, cossack",-20.65140,117.74610,coastal,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+344,January,1936,fatal,SA,"adelaide, west beach",-34.94140,138.49870,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+345,February,1936,fatal,NSW,"sydney, manly, south steyne",-33.79910,151.29080,coastal,White,Carcharodon carcharias,6.0,unprovoked,swimming
+346,February,1936,uninjured,QLD,brisbane river,-27.47160,153.03140,river,Bull,Carcharhinus leucas,3.1,unprovoked,unmotorised boating
+347,March,1936,injured,QLD,cape direction,-12.73460,143.58050,ocean/pelagic,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+348,March,1936,injured,QLD,forbes island,-12.29290,4034.00000,island open ocean,Whaler,Carcharhinidae,,unprovoked,swimming
+349,April,1936,injured,QLD,"arlington reef, green island",-16.70610,146.05150,Ocean/pelagic,Tiger,Galeocerdo cuvier,4.0,provoked,snorkelling
+350,May,1936,injured,QLD,mackay (reef area),-19.80580,149.61250,ocean/pelagic,Unknown,Unknown,,provoked,snorkelling
+351,June,1936,fatal,QLD,"torres strait, nepean island ",-9.56750,143.65310,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+352,July,1936,injured,QLD,mackay (reef area),-19.81150,149.64350,ocean/pelagic,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+353,August,1936,injured,QLD,"torres strait, mabuiag island",-9.95510,142.19410,island open ocean,Whaler,Carcharhinidae,,provoked,snorkelling
+354,November,1936,injured,WA,rottnest island,-31.98900,115.53600,island open ocean,Wobbegong,Orectolobidae,,provoked,swimming
+355,November,1936,injured,NSW,"sydney, botany bay, brighton-le-sands",-33.96110,151.15710,coastal,Wobbegong,Orectolobidae,1.2,unprovoked,swimming
+356,December,1936,fatal,NSW,"newcastle, throsby creek",-32.91610,151.75960,estuary/harbour,Bull,Carcharhinus leucas,3.0,unprovoked,swimming
+357,January,1937,injured,QLD,"torres strait, unknown location ",-10.57280,142.24810,island open ocean,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+358,February,1937,fatal,NSW,"newcastle, bar beach",-32.94150,151.76860,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+359,February,1937,injured,NSW,smoky cape lighthouse,-30.92420,153.08890,coastal,Wobbegong,Orectolobidae,,unprovoked,swimming
+360,May,1937,fatal,QLD,"townsville, ross creek",-19.26070,146.81830,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+361,August,1937,injured,QLD,"torres strait, mabuiag island",-9.95510,142.19410,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+362,October,1937,injured,NSW,byron bay beach,-28.64170,153.61960,coastal,White,Carcharodon carcharias,3.0,unprovoked,swimming
+363,October,1937,fatal,QLD,"gold coast, kirra beach",-28.16340,153.52870,coastal,Tiger,Galeocerdo cuvier,4.6,unprovoked,swimming
+364,October,1937,fatal,QLD,"gold coast, kirra beach",-28.16340,153.52870,coastal,Tiger,Galeocerdo cuvier,4.6,unprovoked,swimming
+365,November,1937,injured,QLD,"rockhampton, fitzroy river",-23.31840,150.47740,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+366,November,1937,injured,QLD,otter reef,-18.10670,146.50450,ocean/pelagic,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+367,January,1938,injured,QLD,"townsville, brook island",-18.14640,146.28450,island open ocean,Tiger,Galeocerdo cuvier,2.7,provoked,fishing
+368,January,1938,injured,NSW,"sydney harbour, lady martins beach",-33.86490,151.25350,estuary/harbour,Bull,Carcharhinus leucas,1.7,provoked,swimming
+369,January,1938,uninjured,NSW,"sydney, cronulla beach",-34.05130,151.15650,coastal,White,Carcharodon carcharias,3.6,unprovoked,surf ski
+370,March,1938,injured,NT,liverpool river,-12.06130,134.19490,estuary/harbour,Whaler,Carcharhinidae,,unprovoked,unmotorised boating
+371,June,1938,fatal,QLD,"torres strait, unknown location ",-10.57280,142.24810,island open ocean,Unknown,Unknown,,provoked,diving
+372,July,1938,fatal,NT,bathurst island,-11.66020,129.55340,island open ocean,Whaler,Carcharhinidae,,provoked,diving
+373,October,1938,injured,QLD,"moreton bay, wynnum",-27.41080,153.19590,coastal,Tiger,Galeocerdo cuvier,1.8,provoked,fishing
+374,November,1938,injured,QLD,"brisbane, cribb island",-27.34820,153.11240,coastal,Wobbegong,Orectolobidae,1.2,provoked,swimming
+375,January,1939,uninjured,NSW,"yamba, clarence river",-29.43070,153.35730,river,Bull,Carcharhinus leucas,2.1,provoked,fishing
+376,September,1939,injured,QLD,"torres strait, mabuiag island",-9.95510,142.19410,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+377,October,1939,injured,QLD,"cairns, double island beach",-16.72770,145.67880,island open ocean,Unknown,Unknown,,unprovoked,swimming
+378,October,1939,injured,QLD,"restoration rock, portland road",-12.62030,143.46240,island open ocean,Tiger,Galeocerdo cuvier,4.3,provoked,snorkelling
+379,December,1939,injured,NSW,"sydney, cabramatta creek, warwick farm, georges river",-33.90510,150.94340,river,Bull,Carcharhinus leucas,1.8,unprovoked,swimming
+380,December,1939,fatal,QLD,"mackay, rubbish dump creek, pioneer river",-21.13730,149.18430,river,Bull,Carcharhinus leucas,2.6,unprovoked,swimming
+381,January,1940,injured,QLD,"torres strait, thursday island ",-10.55260,142.25070,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+382,January,1940,injured,QLD,"brisbane river, dutton park",-27.49630,153.02150,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+383,January,1940,injured,QLD,"gold coast, southport, surfers paradise",-27.97620,153.42990,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+384,January,1940,fatal,NSW,"sydney, botany bay, brighton-le-sands",-33.96110,151.15710,estuary/harbour,Tiger,Galeocerdo cuvier,3.1,unprovoked,swimming
+385,February,1940,fatal,NSW,"sydney, botany bay, brighton-le-sands",-33.96110,151.15710,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+386,March,1940,injured,NSW,"kiama, gerringong",-34.75120,150.83280,coastal,Wobbegong,Orectolobidae,,provoked,snorkelling
+387,May,1940,injured,QLD,mackay (offshore),-21.39890,150.53330,ocean/pelagic,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+388,December,1940,fatal,NSW,"newcastle, stockton beach",-32.88110,151.84320,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+389,October,1941,injured,QLD,"torres strait, thursday island ",-10.58520,142.22420,island open ocean,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+390,October,1941,fatal,QLD,"torres strait, badu island",-10.16920,142.16860,island open ocean,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+391,November,1941,injured,WA,"carnarvon, off ",-26.46667,110.26667,ocean/pelagic,Unknown,Unknown,,unprovoked,swimming
+392,December,1941,injured,WA,"carnarvon, the facine",-24.88510,113.65510,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+393,January,1942,fatal,NSW,"sydney harbour, bantry bay",-33.77570,151.20990,estuary/harbour,Bull,Carcharhinus leucas,4.0,unprovoked,swimming
+394,January,1942,uninjured,NSW,"sydney, manly, fairy bower",-33.80080,151.29420,coastal,White,Carcharodon carcharias,3.0,provoked,surf ski
+395,May,1942,injured,QLD,cairns (reef 160km south),-17.95980,146.79910,coastal,Tiger,Galeocerdo cuvier,2.1,provoked,snorkelling
+396,August,1942,injured,QLD,"whitsunday islands, hook island",-20.08480,148.89990,island open ocean,Unknown,Unknown,,provoked,snorkelling
+397,September,1942,injured,QLD,"cairns, trinity beach",-16.78280,145.69910,coastal,Tiger,Galeocerdo cuvier,3.0,unprovoked,swimming
+398,December,1942,fatal,NSW,"sydney harbour, bantry bay",-33.77580,151.20890,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+399,January,1943,injured,NT,darwin,-12.45090,130.82360,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+400,January,1944,injured,NSW,"forster, first beach",-32.17570,152.51080,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+401,February,1945,injured,NSW,"sydney, malabar bay",-33.96420,151.25220,coastal,Wobbegong,Orectolobidae,1.3,provoked,fishing
+402,June,1945,fatal,QLD,"cairns, trinity beach",-16.78440,145.69950,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+403,January,1946,injured,QLD,townsville,-19.25750,146.83580,coastal,Unknown,Unknown,,unprovoked,swimming
+404,January,1946,fatal,NSW,"sydney, georges river, oatley bay",-33.98740,151.08390,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+405,February,1946,injured,WA,"perth, city beach",-31.93470,115.75370,coastal,White,Carcharodon carcharias,4.2,unprovoked,swimming
+406,April,1946,fatal,QLD,"cairns, trinity beach",-16.78530,145.70020,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+407,August,1946,fatal,QLD,"cairns, ellis beach",-16.72340,145.64540,coastal,Tiger,Galeocerdo cuvier,4.8,unprovoked,swimming
+408,October,1946,injured,NSW,"lake macquarie, marks point",-33.05470,151.63940,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+409,November,1946,fatal,QLD,"torres strait, thursday island ",-10.58220,142.88630,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+410,December,1946,injured,SA,"adelaide, glenelg jetty",-34.98060,138.50810,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+411,July,1947,uninjured,NT,darwin harbour,-12.45090,130.82360,estuary/harbour,Tiger,Galeocerdo cuvier,,provoked,diving
+412,October,1947,injured,QLD,mornington island,-16.66770,139.17099,island open ocean,Tiger,Galeocerdo cuvier,,unprovoked,standing in water
+413,November,1947,fatal,NSW,"port macquarie, wilson river",-31.32150,152.77720,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+414,November,1947,injured,NSW,"port macquarie, wilson river",-31.32150,152.77720,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+415,December,1947,injured,NSW,"port macquarie, watson taylor lake, laurieton",-31.69310,152.76610,estuary/harbour,Bull,Carcharhinus leucas,2.0,provoked,fishing
+416,January,1948,injured,WA,rottnest island,-31.98900,115.53600,island open ocean,Wobbegong,Orectolobidae,0.8,provoked,swimming
+417,February,1948,fatal,NSW,"newcastle, stockton beach",-32.88110,151.84320,coastal,Tiger,Galeocerdo cuvier,4.0,unprovoked,swimming
+418,November,1948,injured,QLD,"torres strait, saibai island",-9.42760,142.60870,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+419,December,1948,fatal,QLD,"sunshine coast, caloundra, kings beach",-26.80540,153.14210,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+420,December,1948,uninjured,NSW,"sydney harbour, nielson park",-33.85050,151.26670,estuary/harbour,Tiger,Galeocerdo cuvier,2.0,provoked,spearfishing
+421,January,1949,uninjured,NSW,"sydney, ben buckler",-33.89380,151.28240,coastal,Whaler,Carcharhinidae,,provoked,surfing
+422,January,1949,injured,NSW,evans head,-29.11210,153.43510,coastal,Wobbegong,Orectolobidae,,provoked,unknown
+423,January,1949,uninjured,NSW,"sydney, mona vale beach",-33.67990,151.31670,coastal,White,Carcharodon carcharias,3.0,unprovoked,surfing
+424,January,1949,fatal,NSW,"newcastle, bar beach",-32.94150,151.76860,coastal,White,Carcharodon carcharias,4.0,unprovoked,swimming
+425,February,1949,uninjured,NSW,"sydney, newport beach",-33.65280,151.32430,coastal,White,Carcharodon carcharias,3.6,unprovoked,surf ski
+426,April,1949,fatal,QLD,"cairns, ellis beach",-16.72460,145.64580,coastal,Tiger,Galeocerdo cuvier,3.6,unprovoked,swimming
+427,May,1949,injured,WA,"broome, gantheaume point",-17.97390,122.17640,coastal,Bull,Carcharhinus leucas,2.7,unprovoked,swimming
+428,August,1949,injured,TAS,flinders island,-39.75950,147.88390,island open ocean,White,Carcharodon carcharias,,unprovoked,swimming
+429,August,1949,injured,QLD,"cairns, yorkey knob beach",-16.80590,145.72590,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+430,August,1949,fatal,QLD,"cairns, yorkey knob beach",-16.80590,145.72590,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+431,November,1949,injured,NSW,"sydney, botany bay, kurnell",-34.00690,151.21460,coastal,Wobbegong,Orectolobidae,2.0,provoked,swimming
+432,January,1950,injured,VIC,"port phillip bay, south beach, werribee",-37.97550,144.69410,coastal,Wobbegong,Orectolobidae,,provoked,swimming
+433,April,1950,fatal,QLD,"cairns, king beach",-16.90790,145.94410,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+434,November,1950,injured,QLD,"gold coast, burleigh heads",-28.08310,153.45140,coastal,Bull,Carcharhinus leucas,3.6,unprovoked,swimming
+435,November,1950,uninjured,QLD,yeppoon,-23.13720,150.75560,coastal,Tiger,Galeocerdo cuvier,,unprovoked,unmotorised boating
+436,December,1950,fatal,QLD,"gold coast, palm beach",-28.10940,153.46870,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+437,February,1951,injured,NSW,"wollongong, windang, lake illawarra",-34.53360,150.86580,estuary/harbour,Bull,Carcharhinus leucas,,provoked,spearfishing
+438,February,1951,injured,NSW,"sydney, bondi beach",-33.89210,151.27620,coastal,Wobbegong,Orectolobidae,1.2,unprovoked,swimming
+439,March,1951,injured,NSW,"sydney, avalon beach",-33.63490,151.33380,coastal,Wobbegong,Orectolobidae,1.8,provoked,surfing
+440,September,1951,fatal,QLD,"rockhampton, fitzroy river",-23.39010,150.52570,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+441,October,1951,fatal,QLD,"townsville, kissing point",-19.23860,146.80570,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+442,December,1951,fatal,NSW,"newcastle, merewether beach",-32.94680,151.75960,coastal,White,Carcharodon carcharias,2.4,unprovoked,swimming
+443,December,1951,uninjured,NSW,"central coast, terrigal",-33.44820,151.44640,coastal,White,Carcharodon carcharias,3.7,unprovoked,surf ski
+444,January,1952,injured,NSW,evans head,-29.11210,153.43510,coastal,Wobbegong,Orectolobidae,2.4,unprovoked,surfing
+445,February,1952,uninjured,QLD,"townsville, ross creek",-19.26070,146.81830,estuary/harbour,Bull,Carcharhinus leucas,,provoked,unknown
+446,May,1952,injured,WA,boyup brook (unknown south west beach),-34.31590,115.21480,coastal,Wobbegong,Orectolobidae,,provoked,fishing
+447,November,1952,injured,VIC,"westernport, somers beach",-38.39520,145.16010,coastal,White,Carcharodon carcharias,1.8,unprovoked,swimming
+448,December,1952,injured,SA,cape douglas,-38.02740,140.58550,coastal,White,Carcharodon carcharias,2.5,provoked,fishing
+449,February,1953,injured,NSW,sydney,-33.87000,151.20000,coastal,Wobbegong,Orectolobidae,,provoked,spearfishing
+450,February,1953,injured,NSW,"wollongong, shellharbour ",-34.58250,150.87380,coastal,Wobbegong,Orectolobidae,1.8,provoked,spearfishing
+451,February,1953,injured,NSW,"sydney, collaroy beach",-33.73290,151.30410,coastal,Wobbegong,Orectolobidae,,provoked,spearfishing
+452,March,1953,injured,NSW,"sydney, long reef",-33.74430,151.31480,coastal,Tiger,Galeocerdo cuvier,4.0,provoked,spearfishing
+453,December,1953,uninjured,NSW,"sydney, maroubra beach",-33.95110,151.25830,coastal,White,Carcharodon carcharias,3.7,unprovoked,swimming
+454,December,1953,injured,NSW,"sydney, maroubra beach",-33.95160,151.25810,coastal,White,Carcharodon carcharias,3.7,unprovoked,swimming
+455,December,1953,injured,QLD,"gold coast, palm beach",-28.11860,153.47350,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+456,January,1954,injured,SA,port macdonnell,-38.05910,140.69350,coastal,Wobbegong,Orectolobidae,,provoked,unknown
+457,January,1954,injured,QLD,"torres strait, nagheer (mount ernest) island",-10.25630,142.47620,island open ocean,Tiger,Galeocerdo cuvier,1.6,provoked,spearfishing
+458,January,1954,injured,NSW,"central coast, avoca beach",-33.46920,151.43590,coastal,Whaler,Carcharhinidae,,unprovoked,swimming
+459,February,1954,fatal,NSW,"central coast, the entrance",-33.34820,151.50330,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+460,June,1954,injured,QLD,"cairns, fitzroy island",-16.92150,145.99390,island open ocean,Tiger,Galeocerdo cuvier,2.4,provoked,snorkelling
+461,September,1954,fatal,QLD,"torres strait, erub (darnley) island",-9.59320,143.78360,island open ocean,Tiger,Galeocerdo cuvier,,provoked,spearfishing
+462,January,1955,fatal,NSW,"sydney harbour, wyargine point",-33.81560,151.25190,estuary/harbour,Bull,Carcharhinus leucas,4.0,provoked,spearfishing
+463,February,1955,fatal,NSW,"sydney harbour, sugarloaf bay",-33.79420,151.22620,estuary/harbour,Bull,Carcharhinus leucas,3.6,unprovoked,swimming
+464,March,1955,fatal,NSW,"central coast, wamberal beach",-33.42450,151.45420,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+465,October,1955,injured,QLD,tully (5 miles off),-18.01620,146.15280,island open ocean,Wobbegong,Orectolobidae,1.8,provoked,spearfishing
+466,January,1956,injured,QLD,innisfail (off shore reef),-18.07270,146.43440,island open ocean,Tiger,Galeocerdo cuvier,5.0,provoked,snorkelling
+467,February,1956,fatal,QLD,"mackay, rocklea reach, pioneer river",-21.14040,149.19230,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+468,February,1956,injured,VIC,"phillip island, cowes jetty",-38.44710,145.23760,coastal,Wobbegong,Orectolobidae,0.9,unprovoked,swimming
+469,February,1956,uninjured,VIC,"port phillip bay, black rock beach",-37.97560,145.01390,coastal,Bronze Whaler,Carcharhinus brachyurus,3.6,provoked,spearfishing
+470,March,1956,uninjured,WA,"perth, woodmans point",-32.12420,115.75810,coastal,Whaler,Carcharhinidae,,unprovoked,diving
+471,March,1956,fatal,VIC,portsea beach,-38.33730,144.70290,coastal,White,Carcharodon carcharias,4.0,unprovoked,swimming
+472,May,1956,injured,QLD,"torres strait, unknown location",-10.57280,142.24810,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+473,August,1956,injured,QLD,"gold coast, southport, surfers paradise",-27.96330,153.43710,coastal,Wobbegong,Orectolobidae,1.2,provoked,diving
+474,January,1957,uninjured,NSW,"byron bay, sharkey's beach ",-28.64170,153.61960,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+475,February,1957,fatal,WA,cape leveque,-16.38050,122.92590,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+476,April,1957,injured,NSW,"newcastle, merewether beach",-32.94680,151.75960,coastal,Wobbegong,Orectolobidae,,unprovoked,swimming
+477,April,1957,injured,QLD,harvey island,-11.96970,143.26190,island open ocean,Tiger,Galeocerdo cuvier,,provoked,swimming
+478,May,1957,injured,NSW,"port stephens, mount yacaaba head",-32.69450,152.19650,coastal,White,Carcharodon carcharias,,provoked,spearfishing
+479,July,1957,injured,QLD,torres strait,-10.12380,143.75990,island open ocean,Tiger,Galeocerdo cuvier,3.0,provoked,snorkelling
+480,January,1958,injured,NSW,brunswick heads,-28.54290,153.55820,coastal,Wobbegong,Orectolobidae,,unprovoked,swimming
+481,January,1958,injured,NSW,"jervis bay, swan lake, sussex inlet",-35.19170,150.56580,coastal,White,Carcharodon carcharias,3.0,provoked,spearfishing
+482,February,1958,uninjured,NSW,"lake macquarie, speers point",-32.96410,151.61890,estuary/harbour,Bull,Carcharhinus leucas,3.1,provoked,fishing
+483,March,1958,fatal,QLD,"torres strait, masig (yorke) island",-9.75140,143.44060,island open ocean,Tiger,Galeocerdo cuvier,,provoked,spearfishing
+484,March,1958,uninjured,VIC,"port phillip bay, mornington, marina cove",-38.23240,145.02620,coastal,Bronze Whaler,Carcharhinus brachyurus,2.2,provoked,spearfishing
+485,September,1958,injured,NSW,"port stephens, shoal bay",-32.71950,152.17140,coastal,Wobbegong,Orectolobidae,1.8,provoked,spearfishing
+486,November,1958,fatal,QLD,"gold coast, surfers paradise",-28.00280,153.43350,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+487,January,1959,injured,WA,"perth, swan river, south perth",-31.97130,115.85390,river,Bull,Carcharhinus leucas,1.5,provoked,fishing
+488,January,1959,injured,QLD,"sunshine coast, alexandra headland",-26.66940,153.11050,coastal,Wobbegong,Orectolobidae,1.8,unprovoked,swimming
+489,January,1959,fatal,TAS,"port arthur, safety cove",-43.17710,147.85770,coastal,White,Carcharodon carcharias,,provoked,swimming
+490,January,1959,injured,TAS,"king island, whale bay",-40.06750,144.05310,island open ocean,White,Carcharodon carcharias,,unprovoked,unmotorised boating
+491,April,1959,uninjured,NSW,"wollongong, thirroul",-34.31690,150.92790,coastal,Whaler,Carcharhinidae,,provoked,spearfishing
+492,April,1959,injured,QLD,"torres strait, poruma (coconut) island",-10.04860,143.06210,island open ocean,Tiger,Galeocerdo cuvier,1.8,provoked,unknown
+493,April,1959,unknown,NSW,"sydney, maroubra beach",-33.95160,151.25720,coastal,Unknown,Unknown,,,unknown
+494,November,1959,injured,QLD,"gold coast, northcliffe beach",-28.01040,153.43570,coastal,Tiger,Galeocerdo cuvier,4.5,provoked,swimming
+495,November,1959,injured,VIC,"lorne, fairhaven beach",-38.47190,144.07870,coastal,White,Carcharodon carcharias,4.0,unprovoked,swimming
+496,December,1959,fatal,QLD,"moreton bay, wynnum",-27.43520,153.18580,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+497,December,1959,uninjured,QLD,"moreton bay, scott's point beach, redcliff",-27.25290,153.11160,coastal,Tiger,Galeocerdo cuvier,3.6,provoked,surf ski
+498,January,1960,injured,VIC,"port phillip bay, ricketts point, parkdale",-37.99790,145.03530,coastal,Bronze Whaler,Carcharhinus brachyurus,2.5,provoked,spearfishing
+499,January,1960,fatal,NSW,"sydney harbour, roseville bridge",-33.77710,151.20770,estuary/harbour,Bull,Carcharhinus leucas,3.3,unprovoked,snorkelling
+500,April,1960,injured,VIC,"port phillip bay, canadian bay, mount eliza",-38.16930,145.08430,coastal,Bronze Whaler,Carcharhinus brachyurus,1.5,provoked,spearfishing
+501,April,1960,injured,NSW,"southwest rocks, horseshoe bay",-30.88310,153.04020,coastal,White,Carcharodon carcharias,3.7,unprovoked,swimming
+502,April,1960,uninjured,NSW,"port stephens, broughton island",-32.62570,152.30760,coastal,Bronze Whaler,Carcharhinus brachyurus,3.6,provoked,spearfishing
+503,November,1960,injured,QLD,"mackay, blacks beach",-21.05150,149.19390,coastal,Whaler,Carcharhinidae,0.9,unprovoked,swimming
+504,November,1960,injured,WA,hamelin bay,-34.22420,115.02520,coastal,Wobbegong,Orectolobidae,,provoked,spearfishing
+505,December,1960,injured,NSW,"sydney, manly, shelly beach",-33.80040,151.29740,coastal,Whaler,Carcharhinidae,3.0,unprovoked,swimming
+506,December,1960,injured,QLD,"brisbane river, colleges crossing",-27.55730,152.80430,river,Bull,Carcharhinus leucas,1.0,unprovoked,swimming
+507,January,1961,injured,NSW,nambucca heads,-30.64660,153.18330,ocean/pelagic,Dogfish,Squalidae,1.3,provoked,swimming
+508,February,1961,injured,VIC,"port phillip bay, mount martha beach",-38.27020,145.00670,coastal,Wobbegong,Orectolobidae,,unprovoked,swimming
+509,February,1961,uninjured,WA,"perth, carnac island",-32.11970,115.66520,island open ocean,Wobbegong,Orectolobidae,2.7,provoked,spearfishing
+510,March,1961,injured,SA,"adelaide, glenelg beach",-34.98040,138.51310,coastal,Bronze Whaler,Carcharhinus brachyurus,,provoked,spearfishing
+511,March,1961,injured,VIC,"warrnambool, lady bay beach",-38.40060,142.47980,coastal,White,Carcharodon carcharias,3.1,unprovoked,swimming
+512,March,1961,injured,SA,aldinga beach,-35.27180,138.43440,coastal,White,Carcharodon carcharias,3.6,provoked,spearfishing
+513,April,1961,uninjured,VIC,flinders beach,-38.48260,145.01420,coastal,Dusky,Carcharhinus obscurus,2.7,provoked,spearfishing
+514,December,1961,fatal,QLD,"sunshine coast, noosa heads, main beach",-26.38450,153.09280,coastal,Bull,Carcharhinus leucas,3.0,unprovoked,surfing
+515,December,1961,injured,QLD,"mackay, lamberts beach",-21.07170,149.22950,coastal,Tiger,Galeocerdo cuvier,3.0,unprovoked,swimming
+516,December,1961,fatal,QLD,"mackay, lamberts beach",-21.07170,149.22950,coastal,Tiger,Galeocerdo cuvier,3.0,unprovoked,swimming
+517,December,1961,injured,QLD,"torres strait, ngurupai (horn island)",-10.59110,142.24480,island open ocean,Tiger,Galeocerdo cuvier,2.0,unprovoked,swimming
+518,January,1962,injured,NSW,lennox head,-28.79040,153.59490,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+519,January,1962,uninjured,NSW,"sydney, long reef",-33.74530,151.30710,coastal,White,Carcharodon carcharias,2.0,unprovoked,surfing
+520,February,1962,injured,QLD,"gold coast, greenmount beach",-28.16440,153.54310,coastal,Wobbegong,Orectolobidae,0.6,provoked,swimming
+521,November,1962,uninjured,NSW,"sydney, long reef",-33.73950,151.32740,coastal,Whaler,Carcharhinidae,3.0,provoked,spearfishing
+522,December,1962,fatal,SA,carrickalinga head,-35.40780,138.32880,coastal,White,Carcharodon carcharias,3.6,provoked,spearfishing
+523,January,1963,fatal,NSW,"sydney harbour, middle harbour ",-33.79270,151.22640,estuary/harbour,Bull,Carcharhinus leucas,3.0,unprovoked,standing in water
+524,February,1963,injured,NSW,"wollongong, austinmer beach",-34.30640,150.93590,coastal,Bronze Whaler,Carcharhinus brachyurus,3.0,provoked,spearfishing
+525,April,1963,injured,WA,"yallingup, south perth",-33.63970,115.02630,coastal,White,Carcharodon carcharias,2.3,unprovoked,surfing
+526,December,1963,injured,SA,aldinga beach,-35.27180,138.43440,coastal,White,Carcharodon carcharias,5.0,provoked,spearfishing
+527,January,1964,uninjured,WA,off coast of western aust,-31.95000,115.85000,coastal,Whaler,Carcharhinidae,2.5,provoked,spearfishing
+528,January,1964,injured,WA,hamelin bay,-34.22420,115.02520,coastal,Wobbegong,Orectolobidae,,provoked,spearfishing
+529,March,1964,injured,SA,"paradise beach, nr victor harbour",-35.53330,138.61660,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+530,October,1964,injured,WA,mandurah,-32.51930,115.72450,coastal,Unknown,Unknown,,provoked,swimming
+531,November,1964,injured,VIC,lady julia percy island,-38.41110,142.00920,island open ocean,White,Carcharodon carcharias,4.0,provoked,snorkelling
+532,January,1965,injured,VIC,"port phillip bay, port melbourne",-37.84420,144.93550,coastal,Wobbegong,Orectolobidae,1.5,provoked,standing in water
+533,November,1965,injured,QLD,"cairns, oak beach",-16.59850,145.51780,coastal,Tiger,Galeocerdo cuvier,2.4,unprovoked,surfing
+534,December,1965,injured,WA,"rottnest island, bathurst reef",-31.98890,115.54370,island open ocean,Wobbegong,Orectolobidae,2.0,provoked,spearfishing
+535,February,1966,injured,NSW,"wollongong, coledale beach",-34.28890,150.94930,coastal,White,Carcharodon carcharias,2.5,unprovoked,swimming
+536,May,1966,fatal,NSW,jervis bay,-35.04800,150.67960,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+537,September,1966,uninjured,WA,rottnest island,-31.98900,115.53600,island open ocean,Shortfin Mako,Isurus oxyrinchus,2.0,provoked,spearfishing
+538,December,1966,injured,NSW,"sydney, coogee beach",-33.92060,151.25810,coastal,Wobbegong,Orectolobidae,1.8,provoked,spearfishing
+539,December,1966,injured,QLD,"heron island, broomfield reef",-23.25950,151.94670,island open ocean,Bronze Whaler,Carcharhinus brachyurus,2.1,provoked,spearfishing
+540,December,1966,injured,TAS,"bicheno, piccaninny point",-41.69190,148.29190,coastal,White,Carcharodon carcharias,1.8,provoked,swimming
+541,December,1966,injured,NSW,"south west rocks, trial bay",-30.88690,153.05470,coastal,Wobbegong,Orectolobidae,,provoked,spearfishing
+542,April,1967,injured,NSW,wollongong,-34.43050,150.90360,coastal,Bronze Whaler,Carcharhinus brachyurus,2.0,provoked,spearfishing
+543,August,1967,fatal,WA,jurien bay,-30.30240,115.02640,coastal,White,Carcharodon carcharias,4.0,provoked,spearfishing
+544,February,1968,injured,WA,"perth, swan river, belmont",-31.95040,115.91620,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+545,February,1968,uninjured,SA,cape jervis,-35.60680,138.09310,coastal,Bronze Whaler,Carcharhinus brachyurus,3.0,provoked,spearfishing
+546,September,1968,uninjured,SA,"port lincoln, thistle island",-35.00480,136.18770,island open ocean,White,Carcharodon carcharias,,provoked,diving
+547,January,1969,injured,NSW,"jervis bay, currarong beach",-35.01350,150.81290,coastal,Bronze Whaler,Carcharhinus brachyurus,2.4,provoked,snorkelling
+548,June,1969,injured,NSW,kiama,-34.67670,150.85450,coastal,Wobbegong,Orectolobidae,3.5,provoked,spearfishing
+549,November,1969,injured,WA,"perth, swan river, east perth",-31.94690,115.88140,river,Bull,Carcharhinus leucas,1.8,unprovoked,swimming
+550,January,1971,injured,TAS,east devonport beach,-41.17190,148.36980,coastal,School,Galeorhinus galeus,,unprovoked,swimming
+551,February,1971,injured,WA,esperance,-33.84430,121.90610,coastal,Whaler,Carcharhinidae,,provoked,spearfishing
+552,December,1971,fatal,QLD,"gladstone, cape capricorn",-23.39770,151.41480,open ocean,Tiger,Galeocerdo cuvier,3.6,unprovoked,swimming
+553,February,1972,injured,VIC,"wilsons promontory, sandy point",-38.83250,148.12090,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+554,April,1972,injured,QLD,"moreton bay, wellington point",-27.46670,153.23330,island open ocean,Unknown,Unknown,,unprovoked,swimming
+555,August,1972,injured,TAS,"tasman peninsula, tasman island ",-43.23150,148.00780,coastal,White,Carcharodon carcharias,3.6,provoked,diving
+556,October,1972,injured,NSW,tabourie beach,-35.44040,150.41010,coastal,White,Carcharodon carcharias,3.0,unprovoked,surfing
+557,October,1972,injured,QLD,"mackay, stevens reef (96km off mackay)",-20.57730,150.08610,ocean/pelagic,Whaler,Carcharhinidae,,provoked,spearfishing
+558,November,1972,uninjured,SA,"port lincoln, thistle island",-35.00480,136.18770,coastal,White,Carcharodon carcharias,,provoked,diving
+559,January,1973,injured,NSW,"central coast, umina beach",-33.52610,151.32130,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+560,March,1973,injured,QLD,"palm islands, havannah island",-18.83490,146.54510,island open ocean,Tiger,Galeocerdo cuvier,2.0,unprovoked,swimming
+561,August,1973,injured,QLD,"north stradbroke island, point lookout",-27.42410,153.53320,coastal,White,Carcharodon carcharias,4.1,unprovoked,surfing
+562,November,1973,injured,QLD,"gin arm creek, north qld",-17.48870,139.51520,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+563,January,1974,fatal,SA,"streaky bay, highcliff",-32.86470,134.10210,coastal,White,Carcharodon carcharias,3.2,provoked,diving
+564,September,1974,fatal,QLD,"south stradbroke island, jumpinpin ",-27.73330,153.68330,ocean/pelagic,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+565,December,1974,injured,WA,geographe bay,-33.64820,115.33250,coastal,Wobbegong,Orectolobidae,,unprovoked,diving
+566,January,1975,fatal,SA,"port lincoln, almonta beach",-34.68770,135.33780,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+567,February,1975,injured,VIC,"wilsons promontory, cotters lake beach",-38.93920,146.24190,coastal,White,Carcharodon carcharias,3.2,unprovoked,boarding
+568,February,1975,fatal,SA,"ceduna, cactus beach, point sinclair",-32.09740,132.98840,coastal,White,Carcharodon carcharias,3.0,provoked,snorkelling
+569,February,1975,injured,VIC,"anglesea, soapys point",-38.42030,144.18240,coastal,Wobbegong,Orectolobidae,2.4,provoked,snorkelling
+570,March,1975,injured,QLD,mornington island,-16.66770,139.17099,island open ocean,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+571,July,1975,injured,QLD,"sunshine coast, alexandra headland",-26.66850,153.10950,coastal,White,Carcharodon carcharias,3.0,unprovoked,surfing
+572,July,1975,fatal,TAS,"bruny island, fluted cape",-43.49900,147.36630,coastal,White,Carcharodon carcharias,,provoked,diving
+573,November,1975,injured,NSW,"sydney, manly, queenscliff ",-33.78810,151.28880,coastal,Wobbegong,Orectolobidae,2.0,provoked,spearfishing
+574,September,1976,injured,SA,point lowly,-32.99940,137.78690,coastal,White,Carcharodon carcharias,2.7,provoked,spearfishing
+575,February,1977,injured,NSW,kingscliff,-28.25410,153.58010,coastal,Tiger,Galeocerdo cuvier,4.0,unprovoked,surfing
+576,March,1977,fatal,QLD,moreton bay,-27.25670,153.25350,coastal,Tiger,Galeocerdo cuvier,4.0,unprovoked,swimming
+577,March,1977,fatal,QLD,moreton bay,-27.25660,153.25360,coastal,Tiger,Galeocerdo cuvier,4.0,unprovoked,swimming
+578,April,1977,injured,QLD,"gold coast, burleigh heads, tallebudgera creek",-28.08960,153.45810,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+579,August,1977,fatal,QLD,"sunshine coast, caloundra, buddina beach",-26.70020,153.13790,coastal,Tiger,Galeocerdo cuvier,,unprovoked,floating with device excluding board or paddling device
+580,August,1977,injured,SA,"ceduna, cactus beach",-32.08920,132.97960,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+581,August,1978,uninjured,WA,"perth, mullaoo beach, joondalup",-31.78310,115.73270,coastal,White,Carcharodon carcharias,2.0,unprovoked,boarding
+582,September,1978,uninjured,TAS,"tasman peninsula, munro bight",-43.21710,148.01280,coastal,White,Carcharodon carcharias,,provoked,diving
+583,December,1978,injured,QLD,"bribie island, pumicestone passage",-27.02890,153.09630,coastal,Bull,Carcharhinus leucas,,unprovoked,swimming
+584,January,1979,uninjured,QLD,"sunshine coast, mooloolaba",-26.67980,153.12210,coastal,Bronze Whaler,Carcharhinus brachyurus,2.4,provoked,swimming
+585,September,1979,injured,NSW,"byron bay, the pass",-28.63710,153.62810,coastal,Whaler,Carcharhinidae,2.0,unprovoked,swimming
+586,January,1980,injured,NSW,seal rocks,-32.43170,152.52320,coastal,Wobbegong,Orectolobidae,1.8,provoked,diving
+587,March,1980,injured,VIC,"westernport  bay, shoreham beach",-38.43440,145.05690,coastal,Bronze Whaler,Carcharhinus brachyurus,3.0,provoked,spearfishing
+588,March,1980,injured,QLD,"north stradbroke island, point lookout",-27.42410,153.53320,coastal,Whaler,Carcharhinidae,,unprovoked,surfing
+589,September,1980,uninjured,SA,"ceduna, cactus beach",-32.08920,132.97960,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+590,October,1980,injured,QLD,marian reef,-18.96040,152.26010,coastal,Grey Reef,Carcharhinus amblyrhynchos,2.0,provoked,diving
+591,November,1980,injured,WA,lancelin,-31.01780,115.32860,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+592,January,1981,uninjured,NSW,byron bay,-28.64170,153.61960,coastal,Tiger,Galeocerdo cuvier,2.5,unprovoked,surf ski
+593,February,1981,injured,WA,"rottnest island, parker point",-32.02170,115.52170,island open ocean,Wobbegong,Orectolobidae,1.5,unprovoked,swimming
+594,February,1981,injured,WA,"perth, leighton beach",-32.02530,115.74950,coastal,Wobbegong,Orectolobidae,1.0,unprovoked,standing in water
+595,December,1981,injured,QLD,green island,-16.75810,145.96880,island open ocean,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+596,February,1982,uninjured,TAS,"recherche bay, whale head, the strip",-43.63690,146.87540,coastal,White,Carcharodon carcharias,5.5,provoked,diving
+597,February,1982,fatal,TAS,south cape bay,-43.61090,146.82270,coastal,White,Carcharodon carcharias,6.0,provoked,spearfishing
+598,March,1982,fatal,NSW,"byron bay, tallow beach",-28.65470,153.62840,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+599,July,1983,uninjured,QLD,"townsville, lodestone reef",-18.73110,147.13730,ocean/pelagic,Tiger,Galeocerdo cuvier,4.0,unprovoked,swimming
+600,July,1983,fatal,QLD,"townsville, lodestone reef",-18.71930,147.10630,ocean/pelagic,Tiger,Galeocerdo cuvier,4.0,unprovoked,swimming
+601,July,1983,fatal,QLD,"townsville, lodestone reef",-18.72930,147.11430,ocean/pelagic,Tiger,Galeocerdo cuvier,4.0,unprovoked,swimming
+602,November,1983,injured,QLD,"gold coast, greenmount beach",-28.16410,153.54290,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+603,December,1983,injured,SA,south neptune island,-35.32620,136.11970,island open ocean,White,Carcharodon carcharias,4.0,provoked,diving
+604,February,1984,injured,QLD,"mackay, derwent island",-20.99120,149.78610,island open ocean,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+605,March,1984,injured,WA,coral bay,-23.14180,113.76990,coastal,Whaler,Carcharhinidae,,unprovoked,standing in water
+606,March,1984,injured,WA,"perth, watermans beach",-31.84860,115.75150,coastal,Wobbegong,Orectolobidae,0.3,unprovoked,standing in water
+607,June,1984,uninjured,TAS,cape raoul,-43.24650,147.80010,coastal,White,Carcharodon carcharias,6.0,provoked,diving
+608,September,1984,injured,NT,port keats,-14.21810,129.43790,coastal,Tiger,Galeocerdo cuvier,,unprovoked,standing in water
+609,October,1984,uninjured,NSW,"byron bay, suffolk park  beach",-28.69140,153.61470,coastal,White,Carcharodon carcharias,2.5,unprovoked,surfing
+610,October,1984,uninjured,TAS,"fortescue bay, the lanterns",-43.13710,148.02160,coastal,White,Carcharodon carcharias,6.0,provoked,diving
+611,November,1984,fatal,QLD,"mackay, blacks beach",-21.04240,149.19260,coastal,Tiger,Galeocerdo cuvier,4.0,unprovoked,swimming
+612,February,1985,uninjured,VIC,jan juc beach,-38.38690,144.31060,coastal,White,Carcharodon carcharias,2.0,unprovoked,surfing
+613,March,1985,injured,WA,"perth, watermans beach",-31.84860,115.75150,coastal,Wobbegong,Orectolobidae,0.7,provoked,diving
+614,March,1985,fatal,SA,"port lincoln, wisemans beach",-34.48230,136.03230,coastal,White,Carcharodon carcharias,6.0,unprovoked,snorkelling
+615,September,1985,injured,QLD,osprey reef,-13.91670,146.61670,coastal,Whitetip Reef,Triaenodon obesus,2.0,provoked,diving
+616,December,1985,injured,NSW,north solitary island,-29.91660,153.38330,island open ocean,Wobbegong,Orectolobidae,,provoked,diving
+617,January,1986,fatal,QLD,"torres strait, muralag (prince of wales) island",-10.59420,142.20290,island open ocean,Tiger,Galeocerdo cuvier,,provoked,spearfishing
+618,March,1986,injured,NT,"darwin, nightcliff beach",-12.37820,130.84680,coastal,Wobbegong,Orectolobidae,1.0,provoked,swimming
+619,April,1986,fatal,VIC,wilsons promontory ,-39.03680,146.28740,coastal,White,Carcharodon carcharias,,unprovoked,windsurfing
+620,May,1986,injured,NSW,"sydney harbour, north head",-33.82270,151.29410,coastal,Wobbegong,Orectolobidae,1.8,unprovoked,diving
+621,August,1986,injured,NSW,"sydney harbour, north head",-33.82310,151.29530,coastal,Wobbegong,Orectolobidae,1.8,unprovoked,diving
+622,October,1986,uninjured,WA,"cocos (keeling) islands, direction island",-12.09130,96.88440,island open ocean,Tiger,Galeocerdo cuvier,3.0,unprovoked,boarding
+623,January,1987,injured,QLD,lizard island,-14.66690,145.44590,island open ocean,Tiger,Galeocerdo cuvier,2.0,unprovoked,swimming
+624,January,1987,injured,QLD,"osprey reef, north horn",-13.81090,146.56140,island open ocean,Whitetip Reef,Triaenodon obesus,,provoked,diving
+625,February,1987,injured,NSW,"forster, pebbly beach",-32.17930,152.51840,ocean/pelagic,Wobbegong,Orectolobidae,1.0,provoked,diving
+626,March,1987,injured,WA,"esperance, between twilight & fourth beach",-33.88890,121.83170,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+627,April,1987,injured,WA,"albany, two peoples bay",-34.97160,118.17830,coastal,Wobbegong,Orectolobidae,,unprovoked,swimming
+628,September,1987,fatal,SA,"adelaide, marino rocks",-35.04460,138.50790,coastal,White,Carcharodon carcharias,4.5,unprovoked,diving
+629,October,1987,injured,NT,edith falls,-14.16667,132.18333,coastal,Bull,Carcharhinus leucas,,unprovoked,swimming
+630,December,1987,uninjured,QLD,"lizard island, the cod hole",-14.66970,145.64740,island open ocean,Hammerhead,Sphyrnidae,4.0,provoked,diving
+631,July,1988,injured,NSW,norah head,-33.27890,151.56830,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+632,October,1988,injured,SA,"adelaide, moana beach",-35.20760,138.47010,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+633,October,1988,uninjured,QLD,lady musgrave island,-23.90470,152.38270,island open ocean,Tiger,Galeocerdo cuvier,,provoked,spearfishing
+634,October,1988,injured,VIC,"phillip island, surfies point",-38.51020,145.28180,coastal,White,Carcharodon carcharias,1.2,unprovoked,surfing
+635,November,1988,fatal,QLD,"yeppoon, off nth keppel",-23.02820,150.90310,ocean/pelagic,Tiger,Galeocerdo cuvier,4.5,unprovoked,swimming
+636,November,1988,fatal,QLD,"yeppoon, off nth keppel",-23.02820,150.90310,ocean/pelagic,Tiger,Galeocerdo cuvier,4.5,unprovoked,swimming
+637,January,1989,injured,NSW,"sydney harbour, south head",-33.83290,151.27970,coastal,Wobbegong,Orectolobidae,2.0,provoked,diving
+638,January,1989,uninjured,VIC,"phillip island, surfies point",-38.51020,145.28180,coastal,White,Carcharodon carcharias,4.0,unprovoked,surfing
+639,January,1989,injured,WA,"rottnest island, parker point",-32.02170,115.52170,island open ocean,Wobbegong,Orectolobidae,1.2,unprovoked,snorkelling
+640,January,1989,injured,NSW,"evans head, half tide beach",-29.11610,153.44410,coastal,White,Carcharodon carcharias,3.0,unprovoked,surfing
+641,March,1989,uninjured,WA,"broome, roebuck bay",-17.96540,122.23790,coastal,Tiger,Galeocerdo cuvier,3.0,provoked,snorkelling
+642,March,1989,injured,QLD,"torres strait, badu island",-10.16920,142.16860,island open ocean,Whaler,Carcharhinidae,2.0,provoked,spearfishing
+643,March,1989,fatal,SA,"encounter bay, waitpinga beach",-35.63670,138.49980,coastal,White,Carcharodon carcharias,2.0,unprovoked,surfing
+644,August,1989,uninjured,NSW,lennox head,-28.79040,153.59490,coastal,White,Carcharodon carcharias,3.0,unprovoked,surfing
+645,October,1989,uninjured,TAS,"scamander, shelly point",-41.43380,148.27900,coastal,White,Carcharodon carcharias,2.1,unprovoked,surfing
+646,October,1989,injured,NT,edith falls,-14.16667,132.18333,coastal,Bull,Carcharhinus leucas,2.0,unprovoked,swimming
+647,November,1989,injured,VIC,kilcunda,-38.56320,145.49090,coastal,White,Carcharodon carcharias,4.5,unprovoked,surfing
+648,November,1989,injured,QLD,"gold coast, mermaid waters (canal)",-28.05210,153.43420,river,Bull,Carcharhinus leucas,2.0,unprovoked,swimming
+649,December,1989,injured,WA,"capes area, cape naturaliste to cape leeuwin",-34.20090,115.03360,coastal,Wobbegong,Orectolobidae,,unprovoked,diving
+650,December,1989,injured,NT,"gove peninsula, cape wirrawoi",-12.15860,136.78170,coastal,Tiger,Galeocerdo cuvier,2.0,provoked,swimming
+651,April,1990,uninjured,QLD,"gold coast, greenmount beach",-28.16340,153.54330,coastal,Tiger,Galeocerdo cuvier,4.0,unprovoked,surfing
+652,April,1990,uninjured,NSW,"tweed heads, fingal",-28.17260,153.55560,coastal,White,Carcharodon carcharias,3.0,unprovoked,surfing
+653,April,1990,fatal,QLD,"dingo reef, off townsville",-19.16670,148.38330,island open ocean,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+654,May,1990,injured,QLD,"port douglas, opal reef",-16.22410,145.88770,ocean/pelagic,Hammerhead,Sphyrnidae,3.0,provoked,snorkelling
+655,May,1990,injured,QLD,"port douglas, opal reef",-16.22410,145.88770,ocean/pelagic,Hammerhead,Sphyrnidae,3.0,provoked,snorkelling
+656,September,1990,injured,QLD,"gympie, rainbow beach",-25.89750,153.09090,coastal,Wobbegong,Orectolobidae,0.6,unprovoked,standing in water
+657,October,1990,injured,QLD,"gold coast, mermaid waters (canal)",-28.04860,153.43170,river,Bull,Carcharhinus leucas,1.8,unprovoked,swimming
+658,October,1990,injured,SA,"victor harbour, goolwa beach",-35.52550,138.77020,coastal,White,Carcharodon carcharias,1.1,unprovoked,surfing
+659,November,1990,injured,QLD,"gold coast, nerang river, isle of capri bridge",-28.00980,153.42730,river,Bull,Carcharhinus leucas,1.5,unprovoked,swimming
+660,January,1991,injured,QLD,gladstone harbour,-23.82260,151.25770,coastal,Unknown,Unknown,2.0,unprovoked,surfing
+661,January,1991,uninjured,VIC,"port phillip bay, queenscliff beach",-38.27020,144.66380,coastal,Bronze Whaler,Carcharhinus brachyurus,3.0,provoked,spearfishing
+662,January,1991,uninjured,NSW,"central coast, putty beach",-33.52920,151.36930,coastal,Dusky,Carcharhinus obscurus,1.2,unprovoked,snorkelling
+663,January,1991,injured,QLD,"gold coast, mermaid waters, lake wonderland (canal)",-28.05580,153.42270,river,Bull,Carcharhinus leucas,1.5,unprovoked,swimming
+664,March,1991,injured,NSW,"wollongong, bass point",-34.59450,150.90090,coastal,Grey Nurse,Carcharias taurus,2.0,provoked,diving
+665,September,1991,fatal,SA,aldinga beach,-35.27180,138.43440,coastal,White,Carcharodon carcharias,4.0,unprovoked,diving
+666,November,1991,injured,WA,"mandurah, halls head, backbeach ",-32.52980,115.69370,coastal,White,Carcharodon carcharias,1.0,unprovoked,surfing
+667,January,1992,injured,NSW,"tweed heads, duranbah beach",-28.16670,153.55220,coastal,White,Carcharodon carcharias,2.8,unprovoked,body boarding
+668,February,1992,uninjured,QLD,"bargara, nielson beach",-24.80320,152.45870,coastal,Tiger,Galeocerdo cuvier,3.0,unprovoked,boarding
+669,March,1992,uninjured,QLD,"gold coast, evandale channal,chevron is",-27.00170,153.41830,river,Bull,Carcharhinus leucas,2.5,provoked,unknown
+670,March,1992,injured,VIC,point lonsdale,-38.29090,144.60620,coastal,White,Carcharodon carcharias,2.7,unprovoked,surfing
+671,August,1992,injured,SA,"lipson cove, tumby bay",-34.26190,136.26420,coastal,White,Carcharodon carcharias,3.5,unprovoked,surfing
+672,October,1992,fatal,QLD,"moreton island, north point",-27.02140,153.45310,coastal,White,Carcharodon carcharias,4.2,unprovoked,surfing
+673,January,1993,injured,QLD,"line reef, 50k off hayman island",-19.69510,149.19370,island open ocean,Whitetip Reef,Triaenodon obesus,1.5,provoked,spearfishing
+674,April,1993,uninjured,TAS,"tenth island, georgetown",-40.93330,146.98330,island open ocean,White,Carcharodon carcharias,3.0,provoked,spearfishing
+675,April,1993,injured,SA,port clinton,-34.22410,138.02560,coastal,White,Carcharodon carcharias,,provoked,spearfishing
+676,June,1993,fatal,TAS,"tenth island, georgetown",-40.93330,146.98330,island open ocean,White,Carcharodon carcharias,4.0,unprovoked,diving
+677,June,1993,fatal,NSW,"byron bay, julian rocks",-28.61190,153.62890,coastal,White,Carcharodon carcharias,6.0,unprovoked,diving
+678,November,1993,fatal,WA,"broome, roebuck bay",-17.96540,122.23790,coastal,Tiger,Galeocerdo cuvier,4.0,provoked,diving
+679,December,1993,uninjured,QLD,"rockhampton, farnborough beach",-23.12180,150.75140,coastal,Whaler,Carcharhinidae,2.0,unprovoked,boarding
+680,January,1994,injured,QLD,"brisbane river, karana downs reach ",-27.54190,152.84150,river,Bull,Carcharhinus leucas,1.5,unprovoked,swimming
+681,January,1994,injured,QLD,"gold coast, nerang river buds beach (canal)",-27.99610,153.42460,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+682,February,1994,injured,SA,"stinky bay, nora creina",-37.33060,139.85280,coastal,Wobbegong,Orectolobidae,1.6,provoked,fishing
+683,April,1994,injured,QLD,"gold coast, broadbeach, surfers paradise",-28.02190,153.43540,coastal,Whaler,Carcharhinidae,,unprovoked,swimming
+684,November,1994,injured,VIC,"port phillip bay, mornington pier",-38.21140,145.03510,coastal,Wobbegong,Orectolobidae,3.0,provoked,diving
+685,February,1995,uninjured,VIC,"phillip island, the nobbies",-38.52180,145.11940,island open ocean,Broadnose Sevengill,Notorynchus cepedianus,2.6,provoked,diving
+686,February,1995,injured,SA,"port elliot, boomer beach ",-35.53650,138.67120,coastal,Wobbegong,Orectolobidae,,unprovoked,boarding
+687,March,1995,injured,SA,"ceduna, cactus beach",-32.08920,132.97960,coastal,White,Carcharodon carcharias,2.0,unprovoked,surfing
+688,March,1995,uninjured,NSW,"sydney harbour, clark island",-33.86310,151.24090,estuary/harbour,Bull,Carcharhinus leucas,2.5,unprovoked,surf ski
+689,April,1995,injured,NSW,eden,-37.07420,149.90590,coastal,Wobbegong,Orectolobidae,,unprovoked,diving
+690,May,1995,uninjured,WA,"shark bay, bernier island ",-24.85020,113.15370,island open ocean,Tiger,Galeocerdo cuvier,3.0,unprovoked,diving
+691,September,1995,fatal,WA,"hopetoun, starvation bay",-33.91110,120.63890,island open ocean,White,Carcharodon carcharias,3.0,unprovoked,diving
+692,October,1995,injured,QLD,"hervey bay, pialba",-25.27710,152.83650,coastal,Tiger,Galeocerdo cuvier,,unprovoked,standing in water
+693,November,1995,injured,NSW,"brooms head, lake arragan",-29.56730,153.33810,estuary/harbour,Bull,Carcharhinus leucas,1.0,provoked,unknown
+694,November,1995,injured,QLD,"great keppel island, fishermans beach",-23.18120,150.93470,island open ocean,Tiger,Galeocerdo cuvier,1.8,unprovoked,swimming
+695,December,1995,injured,NSW,"central coast, little patonga beach, hawkesbury river",-33.56320,151.26370,estuary/harbour,Bull,Carcharhinus leucas,2.6,unprovoked,swimming
+696,January,1996,injured,QLD,"gold coast, coomera river mouth, browns inlet",-27.86890,153.41990,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,standing in water
+697,January,1996,injured,WA,"albany, shelter (muttonbird) island",-35.04860,117.69310,island open ocean,Wobbegong,Orectolobidae,0.7,provoked,spearfishing
+698,February,1996,injured,NSW,"sydney harbour, charles st wharf, parramatta river",-33.81380,151.01050,coastal,Bull,Carcharhinus leucas,2.0,unprovoked,swimming
+699,February,1996,injured,NSW,"lord howe island, ned's beach",-31.51810,159.06490,coastal,Galapagos,Carcharhinus galapagensis,,provoked,standing in water
+700,March,1996,injured,QLD,heron island,-23.44040,151.91660,island open ocean,Whaler,Carcharhinidae,,unprovoked,swimming
+701,April,1996,injured,NSW,"sydney, mona vale beach",-33.67930,151.31490,coastal,Wobbegong,Orectolobidae,,unprovoked,swimming
+702,April,1996,injured,NSW,"sydney, mona vale beach",-33.67940,151.31480,coastal,Wobbegong,Orectolobidae,,unprovoked,swimming
+703,June,1996,uninjured,VIC,"point leo, suicide reef break",-38.42780,145.07690,coastal,White,Carcharodon carcharias,3.0,unprovoked,surfing
+704,September,1996,injured,WA,"rottnest island, parker point",-32.02170,115.52170,island open ocean,Wobbegong,Orectolobidae,,unprovoked,standing in water
+705,December,1996,injured,VIC,anglesea beach,-38.41510,144.18860,coastal,Wobbegong,Orectolobidae,,unprovoked,surfing
+706,December,1996,injured,QLD,"sunshine coast, coolum beach",-26.52390,153.09480,coastal,Wobbegong,Orectolobidae,,unprovoked,surfing
+707,January,1997,injured,QLD,"whitsunday islands, whitehaven beach",-20.28050,149.03970,coastal,Tiger,Galeocerdo cuvier,2.0,unprovoked,snorkelling
+708,January,1997,injured,QLD,"gold coast, rainbow bay",-28.16310,153.54760,coastal,Bull,Carcharhinus leucas,1.0,unprovoked,boarding
+709,January,1997,uninjured,VIC,"phillip island, the nobbies",-38.52080,145.10640,island open ocean,White,Carcharodon carcharias,3.0,unprovoked,unmotorised boating
+710,February,1997,injured,QLD,"whitsundays, ravens cove ",-20.16510,148.90480,coastal,Grey Reef,Carcharhinus amblyrhynchos,,unprovoked,diving
+711,February,1997,injured,QLD,"gold coast, nerang river, carrara",-28.01040,153.37260,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+712,February,1997,uninjured,NSW,"sydney harbour, iron cove",-33.86110,151.16270,estuary/harbour,Bull,Carcharhinus leucas,2.0,unprovoked,unmotorised boating
+713,July,1997,injured,QLD,"sunshine coast, maroochydore, pincushion",-26.64730,153.10460,coastal,Tiger,Galeocerdo cuvier,1.5,unprovoked,surfing
+714,October,1997,injured,WA,"perth, cottesloe beach",-31.99470,115.75050,coastal,White,Carcharodon carcharias,5.0,unprovoked,surf ski
+715,November,1997,uninjured,VIC,"barwon heads, 13th beach",-38.28920,144.48890,coastal,White,Carcharodon carcharias,2.0,unprovoked,boarding
+716,November,1997,injured,WA,albany,-35.05460,117.99270,coastal,White,Carcharodon carcharias,5.0,unprovoked,diving
+717,December,1997,injured,WA,"margaret river, gnarabup beach",-33.99030,114.99090,coastal,Wobbegong,Orectolobidae,,unprovoked,standing in water
+718,December,1997,injured,NSW,"evans head, shark bay",-29.11430,153.43760,coastal,Wobbegong,Orectolobidae,,unprovoked,swimming
+719,December,1997,injured,QLD,"whitsunday islands, hook island, luncheon bay",-20.06430,148.95060,coastal,Bull,Carcharhinus leucas,,unprovoked,swimming
+720,January,1998,injured,WA,hamelin bay,-34.22340,115.03010,bay to open ocean,Wobbegong,Orectolobidae,2.4,provoked,diving
+721,January,1998,uninjured,QLD,"orpheus island, juno bay",-18.66390,146.49840,island open ocean,Tiger,Galeocerdo cuvier,3.3,unprovoked,snorkelling
+722,January,1998,injured,SA,"victor harbour, middleton beach",-35.51670,138.71840,coastal,Wobbegong,Orectolobidae,,unprovoked,surfing
+723,June,1998,fatal,SA,south neptune island,-35.32620,136.11970,coastal,White,Carcharodon carcharias,4.0,unprovoked,snorkelling
+724,September,1998,injured,NSW,jervis bay,-35.04800,150.67960,coastal,Wobbegong,Orectolobidae,,unprovoked,diving
+725,October,1998,injured,QLD,sunshine coast,-26.67750,153.13410,coastal,Wobbegong,Orectolobidae,1.2,provoked,diving
+726,December,1998,injured,SA,"victor harbour, middleton beach",-35.51670,138.71840,coastal,Wobbegong,Orectolobidae,,unprovoked,surfing
+727,December,1998,injured,NSW,"sydney, botany bay",-33.98000,151.15000,estuary/harbour,Whaler,Carcharhinidae,,provoked,spearfishing
+728,February,1999,injured,NSW,scotts head beach ,-30.74250,152.99130,ocean/pelagic,White,Carcharodon carcharias,,unprovoked,surfing
+729,May,1999,fatal,SA,flahertys beach hardwicke bay,-34.92750,137.41810,coastal,White,Carcharodon carcharias,,unprovoked,windsurfing
+730,October,1999,injured,QLD,"north stradbroke island, amity point",-27.40210,153.43740,coastal,Wobbegong,Orectolobidae,,provoked,diving
+731,December,1999,uninjured,NSW,"forster, the pinnacle",-32.20310,152.57340,ocean/pelagic,Bronze Whaler,Carcharhinus brachyurus,2.9,unprovoked,diving
+732,December,1999,uninjured,WA,"perth, scarborough beach",-31.89210,115.72230,coastal,White,Carcharodon carcharias,6.0,provoked,diving
+733,February,2000,uninjured,NSW,"sydney, wanda beach",-34.04210,151.16390,coastal,White,Carcharodon carcharias,,unprovoked,surf ski
+734,February,2000,injured,SA,"ceduna, cactus beach, point sinclair",-32.09190,132.97680,coastal,White,Carcharodon carcharias,3.0,unprovoked,surfing
+735,February,2000,injured,WA,"perth, sorrento beach",-31.82860,115.74310,coastal,Wobbegong,Orectolobidae,1.2,unprovoked,swimming
+736,March,2000,injured,QLD,"gold coast, main beach",-27.98490,153.43120,coastal,White,Carcharodon carcharias,2.6,unprovoked,swimming
+737,March,2000,injured,WA,"margaret river, mainbreak",-33.97110,114.98490,coastal,White,Carcharodon carcharias,1.7,unprovoked,surfing
+738,March,2000,uninjured,NSW,"central coast, mcmasters beach",-33.49990,151.42550,coastal,White,Carcharodon carcharias,3.0,unprovoked,surfing
+739,March,2000,injured,NSW,"sydney harbour, athol bay, taronga wharf",-33.84620,151.23990,estuary/harbour,Bull,Carcharhinus leucas,0.8,unprovoked,swimming
+740,March,2000,uninjured,NSW,"sydney harbour, parramatta river",-33.85930,151.20010,river,Bull,Carcharhinus leucas,2.0,unprovoked,unmotorised boating
+741,April,2000,uninjured,NSW,"sydney, maroubra beach",-33.95170,151.25820,coastal,Whaler,Carcharhinidae,2.8,unprovoked,surf ski
+742,April,2000,injured,WA,"perth, north cottesloe beach",-31.98940,115.75120,coastal,Wobbegong,Orectolobidae,,provoked,standing in water
+743,September,2000,fatal,SA,"elliston, blacks",-33.66310,134.89670,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+744,September,2000,fatal,SA,"ceduna, cactus beach",-32.08940,132.97960,coastal,White,Carcharodon carcharias,4.5,unprovoked,surfing
+745,November,2000,uninjured,QLD,"orpheus island, juno bay",-18.66270,146.49920,island open ocean,Tiger,Galeocerdo cuvier,4.0,provoked,diving
+746,November,2000,injured,WA,"perth, north cottesloe beach",-31.98940,115.75120,coastal,White,Carcharodon carcharias,4.0,unprovoked,swimming
+747,November,2000,uninjured,NSW,"kiama, jones beach",-34.63760,150.85590,coastal,White,Carcharodon carcharias,2.9,unprovoked,swimming
+748,November,2000,uninjured,SA,venus bay,-33.24420,134.66270,coastal,White,Carcharodon carcharias,4.0,provoked,diving
+749,November,2000,fatal,WA,"perth, north cottesloe beach",-31.98940,115.75120,coastal,White,Carcharodon carcharias,4.0,unprovoked,swimming
+750,December,2000,injured,QLD,"heron island, sykes reef",-23.42660,152.03240,island open ocean,Whaler,Carcharhinidae,2.5,provoked,spearfishing
+751,December,2000,injured,QLD,"townsville, flinders cay ",-17.74330,148.41490,island open ocean,Wobbegong,Orectolobidae,,unprovoked,diving
+752,January,2001,uninjured,QLD,"sunshine coast, noosa heads, main beach",-26.38440,153.08880,coastal,Tiger,Galeocerdo cuvier,,unprovoked,surfing
+753,January,2001,uninjured,NSW,south west rocks,-30.88160,153.04390,coastal,White,Carcharodon carcharias,5.0,unprovoked,unmotorised boating
+754,February,2001,injured,NSW,brooms head ,-29.60670,153.33670,coastal,Tiger,Galeocerdo cuvier,2.5,unprovoked,surfing
+755,March,2001,injured,WA,"margaret river, prevelly",-33.98260,114.99360,coastal,Wobbegong,Orectolobidae,1.5,unprovoked,snorkelling
+756,April,2001,injured,NSW,nambucca river entrance,-30.64940,153.01580,estuary/harbour,Wobbegong,Orectolobidae,,unprovoked,surfing
+757,April,2001,injured,NSW,"sydney, bronte beach",-33.90330,151.26850,coastal,Wobbegong,Orectolobidae,1.0,provoked,snorkelling
+758,May,2001,injured,NSW,"central coast, lakes beach, budgewoi",-33.25190,151.56380,coastal,White,Carcharodon carcharias,3.0,unprovoked,surfing
+759,October,2001,uninjured,QLD,"moreton island, sovereign beach",-27.34680,153.43920,coastal,Tiger,Galeocerdo cuvier,4.0,unprovoked,unmotorised boating
+760,October,2001,injured,QLD,"east diamond islet, pyramid dive site, coral sea",-17.42310,151.07410,island open ocean,Silvertip,Carcharhinus albimarginatus,1.5,provoked,snorkelling
+761,November,2001,injured,NSW,"ballina, flat rock",-28.84420,153.60710,coastal,White,Carcharodon carcharias,2.0,unprovoked,surfing
+762,December,2001,injured,NSW,"yamba, main beach",-29.45520,153.36460,coastal,Wobbegong,Orectolobidae,,unprovoked,swimming
+763,December,2001,uninjured,WA,"yallingup, honeycombs",-33.63970,115.02630,coastal,White,Carcharodon carcharias,2.0,unprovoked,surfing
+764,December,2001,uninjured,WA,"yallingup, canal rocks",-33.67020,114.99510,coastal,White,Carcharodon carcharias,2.5,provoked,spearfishing
+765,January,2002,injured,WA,"bunbury, collie river",-33.29060,115.72110,river,Shortfin Mako,Isurus oxyrinchus,,unprovoked,swimming
+766,January,2002,injured,NSW,"port stephens, fingal spit",-32.73830,152.19040,island open ocean,Bull,Carcharhinus leucas,2.9,unprovoked,boarding
+767,February,2002,injured,QLD,"sunshine coast, noosa, sunrise beach",-26.41710,153.11230,coastal,Whaler,Carcharhinidae,1.5,unprovoked,surfing
+768,February,2002,uninjured,NSW,"sydney harbour, cabarita, parramatta river",-33.84190,151.11870,river,Bull,Carcharhinus leucas,2.0,unprovoked,unmotorised boating
+769,April,2002,uninjured,NSW,coffs harbour,-30.28300,153.13300,coastal,Bull,Carcharhinus leucas,1.8,provoked,spearfishing
+770,April,2002,fatal,SA,smoky bay,-32.37360,133.91990,coastal,White,Carcharodon carcharias,6.0,provoked,diving
+771,April,2002,injured,NSW,"newcastle, bar beach",-32.94150,151.76860,coastal,Wobbegong,Orectolobidae,,unprovoked,swimming
+772,August,2002,uninjured,WA,"perth, cove beach,sth of cottesloe beach",-31.99890,115.75070,coastal,White,Carcharodon carcharias,3.5,unprovoked,surfing
+773,December,2002,injured,QLD,"upolu cay, cairns",-16.66670,145.93330,island open ocean,Hammerhead,Sphyrnidae,,provoked,snorkelling
+774,December,2002,injured,NSW,"sydney, manly, shelly beach",-33.79830,151.29690,coastal,Wobbegong,Orectolobidae,0.5,unprovoked,diving
+775,December,2002,fatal,QLD,"gold coast, miami lake (canals)",-28.07790,153.43180,river,Bull,Carcharhinus leucas,2.0,unprovoked,swimming
+776,January,2003,injured,NSW,"sydney, coogee beach",-33.92060,151.25810,coastal,Wobbegong,Orectolobidae,,unprovoked,swimming
+777,January,2003,uninjured,SA,sheringa beach,-33.85190,135.20960,coastal,White,Carcharodon carcharias,2.5,unprovoked,surfing
+778,February,2003,injured,SA,"victor harbour, goolwa beach",-35.52550,138.77020,coastal,Wobbegong,Orectolobidae,,unprovoked,standing in water
+779,February,2003,fatal,QLD,"gold coast, burleigh lake (canal)",-28.08780,153.44080,river,Bull,Carcharhinus leucas,2.2,unprovoked,swimming
+780,March,2003,injured,NSW,"yamba, turners beach",-29.43060,153.36330,coastal,Whaler,Carcharhinidae,,unprovoked,surfing
+781,March,2003,injured,WA,mandurah,-32.51930,115.72450,coastal,Wobbegong,Orectolobidae,1.2,provoked,diving
+782,July,2003,uninjured,NT,"nhulunbuy, bremmer island",-12.16360,136.80110,island open ocean,Tiger,Galeocerdo cuvier,,unprovoked,unmotorised boating
+783,October,2003,injured,NSW,"coffs harbour, charlesworth beach",-30.26690,153.13970,coastal,Wobbegong,Orectolobidae,1.2,unprovoked,surfing
+784,October,2003,injured,NSW,"seal rocks, lighthouse beach",-32.44350,152.53510,coastal,Wobbegong,Orectolobidae,1.5,unprovoked,surfing
+785,November,2003,injured,WA,"margaret river, mainbreak",-33.97610,114.98440,coastal,Wobbegong,Orectolobidae,1.3,provoked,swimming
+786,November,2003,injured,WA,"margaret river, mainbreak",-33.97610,114.98440,coastal,Wobbegong,Orectolobidae,1.3,provoked,swimming
+787,December,2003,injured,WA,"margaret river, prevelly",-33.98260,114.98890,coastal,Wobbegong,Orectolobidae,0.7,provoked,spearfishing
+788,December,2003,uninjured,VIC,"ocean grove, collendina beach",-38.27460,144.55540,coastal,Whaler,Carcharhinidae,,unprovoked,swimming
+789,January,2004,injured,WA,"margaret river, gnarabup beach",-33.99030,114.99080,coastal,Wobbegong,Orectolobidae,1.0,unprovoked,swimming
+790,January,2004,uninjured,NSW,"wollongong, bass point",-34.59450,150.90090,coastal,Whaler,Carcharhinidae,3.0,unprovoked,diving
+791,January,2004,injured,NSW,scotts head beach,-30.74250,152.99130,coastal,Wobbegong,Orectolobidae,,unprovoked,swimming
+792,January,2004,injured,NSW,nambucca heads,-30.64770,153.01250,coastal,Wobbegong,Orectolobidae,,unprovoked,swimming
+793,January,2004,injured,WA,"bunbury, binningup beach",-32.94490,115.47230,ocean/pelagic,White,Carcharodon carcharias,4.5,provoked,spearfishing
+794,February,2004,uninjured,VIC,"portland, bridgewater bay",-38.34010,141.38120,coastal,White,Carcharodon carcharias,4.0,provoked,diving
+795,February,2004,injured,NSW,"central coast, caves beach",-33.10980,151.64770,coastal,Blind,Brachaelurus waddi,0.6,provoked,spearfishing
+796,February,2004,injured,WA,"perth, marmion beach ",-31.83890,115.74920,coastal,Wobbegong,Orectolobidae,0.4,unprovoked,snorkelling
+797,February,2004,injured,WA,"perth, marmion beach ",-31.83890,115.74920,coastal,Wobbegong,Orectolobidae,0.4,unprovoked,snorkelling
+798,March,2004,injured,WA,"jurien bay, cervantes, nr ",-30.52410,115.02040,coastal,Bronze Whaler,Carcharhinus brachyurus,1.5,provoked,spearfishing
+799,April,2004,injured,NSW,"forster, latitude reef",-32.21010,152.57090,coastal,Wobbegong,Orectolobidae,1.2,unprovoked,diving
+800,April,2004,injured,WA,"margaret river, prevelly",-33.98260,114.99360,coastal,Wobbegong,Orectolobidae,1.0,unprovoked,snorkelling
+801,June,2004,uninjured,WA,"perth, floreat beach",-31.92930,115.75460,coastal,White,Carcharodon carcharias,5.0,provoked,diving
+802,June,2004,injured,WA,bunbury back beach,-33.32470,115.62970,coastal,White,Carcharodon carcharias,3.0,unprovoked,body boarding
+803,July,2004,injured,WA,rottnest island,-32.02340,115.53250,island open ocean,Wobbegong,Orectolobidae,1.0,unprovoked,diving
+804,July,2004,fatal,WA,"gracetown, lefthanders",-33.87950,114.98290,coastal,White,Carcharodon carcharias,5.0,unprovoked,surfing
+805,August,2004,injured,NSW,"byron bay, tallow beach",-28.65470,153.62840,coastal,Grey Nurse,Carcharias taurus,2.4,provoked,spearfishing
+806,August,2004,uninjured,VIC,"mornington peninsula, flinders, gunnery surf break",-38.48360,145.03480,coastal,White,Carcharodon carcharias,2.0,unprovoked,surfing
+807,September,2004,uninjured,QLD,batt reef,-16.40370,145.76670,ocean/pelagic,Tiger,Galeocerdo cuvier,3.0,provoked,snorkelling
+808,October,2004,injured,NSW,"newcastle, stockton beach ",-32.88110,151.84320,coastal,White,Carcharodon carcharias,2.5,unprovoked,surfing
+809,November,2004,injured,NSW,"taree, saltwater beach",-32.00950,152.56640,coastal,Wobbegong,Orectolobidae,1.2,unprovoked,surfing
+810,December,2004,fatal,QLD,"port douglas, opal reef",-16.17430,145.88660,ocean/pelagic,Tiger,Galeocerdo cuvier,,provoked,spearfishing
+811,December,2004,fatal,SA,"adelaide, west beach",-34.94370,138.49920,coastal,White,Carcharodon carcharias,5.0,unprovoked,surfing
+812,January,2005,uninjured,VIC,"port phillip bay, ricketts point",-37.99730,145.03890,coastal,White,Carcharodon carcharias,3.0,provoked,spearfishing
+813,February,2005,injured,QLD,"brisbane river, karalee",-27.54210,152.84120,river,Bull,Carcharhinus leucas,1.5,unprovoked,swimming
+814,March,2005,uninjured,NSW,"central coast, crackneck point, bateau bay",-33.39390,151.48720,coastal,White,Carcharodon carcharias,4.0,unprovoked,surfing
+815,March,2005,fatal,WA,"houtman abrolhos, pelsaert island, wreck point",-28.98630,113.96010,island open ocean,White,Carcharodon carcharias,6.0,unprovoked,snorkelling
+816,April,2005,injured,NT,"nhulunbuy, bremmer island",-12.06330,136.82140,island open ocean,Whaler,Carcharhinidae,2.0,provoked,spearfishing
+817,April,2005,uninjured,NSW,"sydney, bronte beach",-33.90330,151.26850,coastal,White,Carcharodon carcharias,1.5,unprovoked,surfing
+818,May,2005,injured,QLD,townsville (50km SE),-19.35080,147.36220,coastal,Blacktip Reef,Carcharhinus melanopterus,2.0,provoked,spearfishing
+819,August,2005,fatal,SA,"adelaide, glenelg beach",-34.98040,138.51310,coastal,White,Carcharodon carcharias,5.0,unprovoked,diving
+820,September,2005,uninjured,NSW,"south west rocks, little bay",-30.88750,153.07610,coastal,Tiger,Galeocerdo cuvier,3.0,unprovoked,surfing
+821,September,2005,injured,NSW,"coffs harbour, park beach",-30.28602,153.13640,coastal,Wobbegong,Orectolobidae,,unprovoked,surfing
+822,September,2005,uninjured,WA,"perth, scarborough beach",-31.89080,115.75360,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+823,September,2005,injured,SA,"kangaroo island, cape de couedic",-36.06360,136.70620,coastal,White,Carcharodon carcharias,5.0,unprovoked,surfing
+824,September,2005,injured,SA,"port lincoln, fishery bay",-34.91010,135.68640,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+825,November,2005,injured,VIC,"mornington peninsula, flinders, western port bay",-38.48160,145.03250,coastal,White,Carcharodon carcharias,1.8,unprovoked,surfing
+826,November,2005,uninjured,QLD,"moreton island, hendersons shoal ",-26.97140,153.47320,ocean/pelagic,Bronze Whaler,Carcharhinus brachyurus,2.5,unprovoked,diving
+827,December,2005,injured,QLD,"port douglas, st crispins reef",-16.10480,145.84110,ocean/pelagic,Whitetip Reef,Triaenodon obesus,1.5,provoked,spearfishing
+828,January,2006,fatal,QLD,"north stradbroke island, amity point",-27.40210,153.43740,coastal,Bull,Carcharhinus leucas,2.0,unprovoked,swimming
+829,January,2006,injured,WA,"perth, city beach",-31.93690,115.69650,ocean/pelagic,White,Carcharodon carcharias,3.3,provoked,spearfishing
+830,February,2006,injured,QLD,"sunshine coast, caloundra, golden beach",-26.83090,153.12040,coastal,Wobbegong,Orectolobidae,,unprovoked,standing in water
+831,March,2006,uninjured,NSW,"sydney, south bondi beach",-33.89410,151.27470,coastal,Whaler,Carcharhinidae,2.5,unprovoked,surfing
+832,April,2006,injured,NSW,"newcastle, cowrie hole",-32.92810,151.79140,coastal,Wobbegong,Orectolobidae,,unprovoked,surfing
+833,May,2006,injured,QLD,"sunshine coast, moffat beach",-26.78620,153.14290,coastal,Wobbegong,Orectolobidae,2.0,provoked,diving
+834,August,2006,uninjured,NSW,"sydney, lurline bay",-33.93720,151.25980,coastal,White,Carcharodon carcharias,3.0,provoked,spearfishing
+835,December,2006,injured,WA,"esperance, orleans bay",-33.92240,122.58100,coastal,White,Carcharodon carcharias,5.0,unprovoked,surfing
+836,December,2006,uninjured,WA,"dampier, enderby island",-20.60010,116.56230,island open ocean,Grey Reef,Carcharhinus amblyrhynchos,,provoked,spearfishing
+837,December,2006,injured,VIC,"bells beach, winkipop",-38.36810,144.28580,coastal,White,Carcharodon carcharias,3.0,unprovoked,surfing
+838,January,2007,uninjured,NSW,"sandbar beach, smiths lakes",-32.38760,152.52310,coastal,White,Carcharodon carcharias,2.8,unprovoked,surfing
+839,January,2007,injured,NSW,cape howe ,-37.50220,149.97830,Coastal,White,Carcharodon carcharias,3.0,provoked,diving
+840,February,2007,injured,NSW,"ballina, angels beach ",-28.85010,153.60220,coastal,White,Carcharodon carcharias,2.0,unprovoked,body boarding
+841,March,2007,injured,NSW,"brunswick head, south golden beach",-28.49630,153.55250,coastal,White,Carcharodon carcharias,1.6,unprovoked,surfing
+842,March,2007,injured,QLD,moore park beach,-24.71420,152.27910,coastal,Bull,Carcharhinus leucas,2.3,unprovoked,swimming
+843,April,2007,injured,QLD,mornington island,-16.66770,139.17099,island open ocean,Unknown,Unknown,1.5,unprovoked,swimming
+844,May,2007,injured,WA,"coral bay, warra beach, nr",-23.44870,113.77990,coastal,Whitetip Reef,Triaenodon obesus,2.5,provoked,swimming
+845,June,2007,injured,NSW,"crescent head, shelly beach",-31.18650,152.98090,coastal,Bull,Carcharhinus leucas,,unprovoked,surfing
+846,July,2007,injured,NSW,"sydney, manly, shelly beach",-33.80040,151.29570,coastal,Wobbegong,Orectolobidae,1.0,unprovoked,diving
+847,July,2007,uninjured,WA,"exmouth, dunes surf beach",-21.80130,114.13890,coastal,White,Carcharodon carcharias,2.8,unprovoked,surfing
+848,July,2007,injured,WA,cocos (keeling) islands,-12.15360,96.81920,coastal,Wobbegong,Orectolobidae,1.5,provoked,swimming
+849,October,2007,injured,QLD,"cairns, holmes reef 240 km east",-16.46050,147.98430,ocean/pelagic,Whaler,Carcharhinidae,1.8,provoked,spearfishing
+850,October,2007,injured,NSW,"byron bay, the pass",-28.63710,153.62810,coastal,White,Carcharodon carcharias,2.5,unprovoked,surf ski
+851,November,2007,uninjured,NSW,"byron bay, wategos beach",-28.63570,153.63480,coastal,White,Carcharodon carcharias,1.8,unprovoked,surfing
+852,December,2007,injured,NSW,"sydney, maroubra beach",-33.94950,151.25690,coastal,Wobbegong,Orectolobidae,,unprovoked,surfing
+853,December,2007,injured,QLD,"gold coast, broadwater, currigee camp",-27.90530,153.42080,coastal,Whaler,Carcharhinidae,0.6,unprovoked,swimming
+854,December,2007,injured,NSW,"port stephens, inside headland",-32.68330,152.18520,estuary/harbour,White,Carcharodon carcharias,,unprovoked,surfing
+855,January,2008,uninjured,TAS,"weymouth, pipers river mouth",-41.00810,147.15790,estuary/harbour,White,Carcharodon carcharias,3.0,unprovoked,unmotorised boating
+856,January,2008,injured,NSW,"tweed heads, turtle sanctuary, cook island",-28.19440,153.57910,island open ocean,Wobbegong,Orectolobidae,1.3,unprovoked,diving
+857,January,2008,injured,WA,rottnest island,-32.02380,115.52910,island open ocean,Wobbegong,Orectolobidae,1.0,unprovoked,swimming
+858,February,2008,injured,VIC,"wilsons promontory, shallow inlet",-38.85860,146.19160,estuary/harbour,Wobbegong,Orectolobidae,0.6,unprovoked,swimming
+859,April,2008,injured,QLD,"gold coast, greenmount beach",-28.16520,153.53970,coastal,Wobbegong,Orectolobidae,,unprovoked,standing in water
+860,April,2008,fatal,NSW,"ballina, lighthouse beach",-28.87360,153.59040,coastal,Bull,Carcharhinus leucas,2.8,unprovoked,body boarding
+861,April,2008,injured,WA,"yallingup, south perth",-33.63970,115.02630,coastal,Wobbegong,Orectolobidae,0.8,provoked,swimming
+862,April,2008,injured,NSW,crescent head,-31.18620,152.98130,coastal,Tiger,Galeocerdo cuvier,2.3,unprovoked,surfing
+863,May,2008,injured,WA,"albany, middleton beach",-35.01670,117.92490,coastal,White,Carcharodon carcharias,4.0,unprovoked,swimming
+864,July,2008,uninjured,VIC,"warrnambool, levys beach",-38.37710,142.43120,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+865,August,2008,uninjured,NSW,"byron bay, tallow beach",-28.65470,153.62840,coastal,White,Carcharodon carcharias,4.0,unprovoked,surfing
+866,September,2008,uninjured,NSW,"byron bay, clarkes beach",-28.63920,153.62650,coastal,White,Carcharodon carcharias,2.8,unprovoked,surfing
+867,December,2008,uninjured,NSW,seal rocks,-32.43170,152.52320,estuary/harbour,Whaler,Carcharhinidae,2.0,unprovoked,body boarding
+868,December,2008,fatal,WA,"rockingham, port kennedy beach",-32.34980,115.74250,coastal,White,Carcharodon carcharias,5.5,provoked,snorkelling
+869,December,2008,uninjured,NSW,"sydney, long reef",-33.74550,151.32980,coastal,White,Carcharodon carcharias,5.0,provoked,unmotorised boating
+870,January,2009,injured,NSW,"wollongong, windang, lake illawarra",-34.53360,150.86580,river,Dusky,Carcharhinus obscurus,,provoked,spearfishing
+871,January,2009,injured,QLD,osprey reef,-13.87080,146.57390,island open ocean,Grey Reef,Carcharhinus amblyrhynchos,2.0,provoked,diving
+872,January,2009,injured,NSW,"tweed, dreamtime beach, fingal head",-28.21270,153.56790,coastal,White,Carcharodon carcharias,2.0,unprovoked,surfing
+873,January,2009,injured,TAS,"baileys rock, binalong bay",-41.24320,148.29320,coastal,White,Carcharodon carcharias,5.0,unprovoked,surfing
+874,January,2009,injured,NSW,"batemans bay, surf beach",-35.75910,150.21180,coastal,Unknown,Unknown,,unprovoked,swimming
+875,February,2009,uninjured,NSW,"port macquarie, shelly beach",-31.45380,152.93190,coastal,Unknown,Unknown,3.0,unprovoked,surfing
+876,February,2009,injured,NSW,"sydney harbour, woolloomooloo bay",-33.86050,151.22680,coastal,Bull,Carcharhinus leucas,2.7,unprovoked,diving
+877,February,2009,uninjured,NSW,"minnie waters, sandon beach",-29.71570,153.30470,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+878,February,2009,injured,NSW,"sydney, south bondi beach",-33.89420,151.27460,estuary/harbour,White,Carcharodon carcharias,2.5,unprovoked,surfing
+879,February,2009,uninjured,NSW,"forster, cellito beach",-32.38030,152.52910,coastal,White,Carcharodon carcharias,4.0,unprovoked,surfing
+880,March,2009,injured,NSW,"sydney, avalon beach",-33.63450,151.33550,coastal,White,Carcharodon carcharias,3.0,unprovoked,surfing
+881,March,2009,uninjured,NSW,"batemans bay, broulee beach north",-35.84450,150.17790,coastal,White,Carcharodon carcharias,1.9,unprovoked,surfing
+882,March,2009,injured,NSW,"sydney, maroubra beach",-33.95160,151.25820,coastal,Wobbegong,Orectolobidae,,unprovoked,diving
+883,March,2009,injured,WA,"mandurah, halls head beach",-32.51940,115.70090,coastal,White,Carcharodon carcharias,2.0,unprovoked,surfing
+884,March,2009,injured,WA,"rottnest island, natural jetty",-31.99520,115.54170,island open ocean,Wobbegong,Orectolobidae,0.6,provoked,swimming
+885,April,2009,uninjured,NSW,"port stephens, fingal spit",-32.73830,152.19040,island open ocean,Bull,Carcharhinus leucas,3.0,unprovoked,surf ski
+886,June,2009,injured,NSW,"gerroa, seven mile beach",-34.77290,150.81370,coastal,Wobbegong,Orectolobidae,2.0,unprovoked,surfing
+887,July,2009,injured,NSW,"byron bay, broken head",-28.70380,153.61560,coastal,Whaler,Carcharhinidae,1.5,unprovoked,surfing
+888,August,2009,uninjured,WA,"rottnest island, horse shoe reef",-32.01510,115.45220,island open ocean,White,Carcharodon carcharias,6.0,provoked,spearfishing
+889,September,2009,injured,WA,"cocos (keeling) island, jetty",-12.14050,96.82580,island open ocean,Whaler,Carcharhinidae,1.8,unprovoked,kite surfing
+890,October,2009,uninjured,VIC,portland,-38.32850,141.63160,coastal,White,Carcharodon carcharias,4.0,unprovoked,unmotorised boating
+891,October,2009,uninjured,NSW,lennox head,-28.79040,153.59490,coastal,White,Carcharodon carcharias,,unprovoked,paddleboarding
+892,November,2009,injured,SA,"fleurieu peninsula, second valley ",-35.50950,138.21540,coastal,White,Carcharodon carcharias,3.0,provoked,spearfishing
+893,December,2009,injured,QLD,"heron island, lamont reef",-23.59740,152.04190,island open ocean,Whaler,Carcharhinidae,3.0,provoked,spearfishing
+894,December,2009,injured,NSW,"central coast, avoca beach",-33.46920,151.43590,coastal,Wobbegong,Orectolobidae,,provoked,standing in water
+895,December,2009,injured,NSW,"port stephens, hawks nest ",-32.67760,152.18650,coastal,White,Carcharodon carcharias,,unprovoked,unmotorised boating
+896,December,2009,injured,NSW,evans head,-29.11210,153.43510,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+897,December,2009,uninjured,NSW,"forster, tuncurry beach",-32.15210,152.50530,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+898,January,2010,uninjured,QLD,"bargara, archies beach",-24.82950,152.46870,coastal,White,Carcharodon carcharias,1.9,unprovoked,surfing
+899,January,2010,injured,VIC,"barwon heads, 13th beach, boings",-38.28590,144.46030,coastal,White,Carcharodon carcharias,1.5,unprovoked,surfing
+900,January,2010,injured,QLD,"torres strait, thursday island ",-10.58410,142.22360,island open ocean,Whitetip Reef,Triaenodon obesus,1.0,unprovoked,snorkelling
+901,February,2010,uninjured,NSW,"yamba, turners beach",-29.43060,153.36330,coastal,White,Carcharodon carcharias,2.4,unprovoked,surfing
+902,February,2010,injured,QLD,"whitsunday islands, dent island",-20.34310,148.93650,coastal,Bull,Carcharhinus leucas,1.8,unprovoked,snorkelling
+903,February,2010,injured,NSW,"sydney, mona vale, bongin bongin bay",-33.67780,151.31650,coastal,Wobbegong,Orectolobidae,1.6,unprovoked,standing in water
+904,May,2010,injured,NSW,"crescent head, point plomer",-31.31250,152.97150,coastal,Bull,Carcharhinus leucas,1.8,unprovoked,surfing
+905,June,2010,injured,WA,"conspicuous cliff beach, walpole",-35.03890,116.84320,coastal,White,Carcharodon carcharias,4.0,unprovoked,surfing
+906,August,2010,injured,NSW,crescent head,-31.18650,152.98090,coastal,White,Carcharodon carcharias,2.0,unprovoked,surfing
+907,August,2010,fatal,WA,"gracetown, cowaramup bay, south point beach",-33.86480,114.97540,coastal,White,Carcharodon carcharias,4.0,unprovoked,surfing
+908,September,2010,injured,NSW,"yamba, lluka, frasers reef",-29.38740,153.36910,coastal,Bull,Carcharhinus leucas,2.0,unprovoked,surfing
+909,October,2010,injured,WA,wedge island,-30.82230,115.19960,coastal,White,Carcharodon carcharias,1.7,unprovoked,kite surfing
+910,October,2010,injured,NSW,"coffs harbour, mullawarra beach",-30.06380,153.20330,coastal,Wobbegong,Orectolobidae,1.4,unprovoked,surfing
+911,October,2010,injured,WA,"rockingham, garden island",-32.20560,115.72110,island open ocean,White,Carcharodon carcharias,3.0,unprovoked,snorkelling
+912,February,2011,fatal,SA,"coffin bay, perforated island",-34.71770,135.15270,island open ocean,White,Carcharodon carcharias,,provoked,diving
+913,February,2011,injured,WA,exmouth,-21.95270,114.14070,coastal,Whaler,Carcharhinidae,1.8,unprovoked,snorkelling
+914,March,2011,injured,NSW,"port stephens, jimmys beach",-32.67920,152.17670,coastal,White,Carcharodon carcharias,3.0,unprovoked,wakeboarding
+915,March,2011,injured,NSW,crowdy heads,-31.84640,152.74890,coastal,Bull,Carcharhinus leucas,3.0,unprovoked,surfing
+916,April,2011,injured,WA,"carnarvon, red bluff, nr ",-24.03030,113.44850,coastal,Whaler,Carcharhinidae,1.8,provoked,fishing
+917,May,2011,injured,NSW,"forster, big seal rock",-32.18010,152.52570,coastal,Wobbegong,Orectolobidae,1.0,provoked,diving
+918,August,2011,fatal,QLD,"palm island, challenger bay",-18.71160,146.51710,island open ocean,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+919,September,2011,fatal,WA,"dunsborough, bunker bay, the boneyards",-33.53730,115.03270,coastal,White,Carcharodon carcharias,4.5,unprovoked,body boarding
+920,October,2011,fatal,WA,"rottnest island, little armstrong bay",-31.99037,115.50381,island open ocean,White,Carcharodon carcharias,3.0,unprovoked,diving
+921,October,2011,uninjured,VIC,"port phillip bay, elwood beach",-37.89140,144.98150,coastal,Port Jackson,Heterodontus portusjacksoni,1.0,provoked,diving
+922,October,2011,fatal,WA,"perth, cottesloe beach",-31.99470,115.75050,coastal,White,Carcharodon carcharias,3.0,unprovoked,swimming
+923,November,2011,injured,QLD,"sunshine coast, peregian beach",-26.48290,153.09960,coastal,Wobbegong,Orectolobidae,1.0,provoked,swimming
+924,December,2011,injured,NSW,"byron bay, suffolk park, broken head beach",-28.68640,153.60510,coastal,Whaler,Carcharhinidae,,unprovoked,surfing
+925,December,2011,injured,NSW,"sydney, maroubra beach",-33.95140,151.25810,coastal,Wobbegong,Orectolobidae,,provoked,surfing
+926,December,2011,injured,NSW,"yamba, angourie beach",-29.48510,153.36340,coastal,White,Carcharodon carcharias,2.5,unprovoked,surfing
+927,January,2012,injured,NSW,"central coast, north avoca",-33.45920,151.43980,coastal,White,Carcharodon carcharias,2.2,unprovoked,surfing
+928,January,2012,uninjured,NSW,"tweed river mouth, duranbah",-28.16890,153.55290,estuary/harbour,Tiger,Galeocerdo cuvier,3.5,provoked,spearfishing
+929,January,2012,injured,NSW,"newcastle, redhead beach",-33.01470,151.71980,coastal,White,Carcharodon carcharias,2.6,unprovoked,surfing
+930,January,2012,injured,WA,"coral bay, the lagoon",-23.15650,113.76370,coastal,Tiger,Galeocerdo cuvier,3.0,unprovoked,snorkelling
+931,February,2012,uninjured,NSW,"taree, old bar, wallabi point",-31.99480,152.57240,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+932,February,2012,injured,NSW,"port stephens, broughton island",-32.62570,152.30760,island open ocean,Wobbegong,Orectolobidae,,provoked,fishing
+933,February,2012,uninjured,QLD,"sunshine coast, wurtulla beach",-26.75050,153.13740,coastal,Whaler,Carcharhinidae,,unprovoked,surfing
+934,March,2012,injured,QLD,"gold coast, nobby beach",-28.05260,153.44340,coastal,Bull,Carcharhinus leucas,,provoked,surfing
+935,March,2012,uninjured,NSW,"lion island, hawkesbury river",-33.55720,151.31740,coastal,Unknown,Unknown,,unprovoked,unmotorised boating
+936,March,2012,fatal,WA,"bunbury, stratham beach",-33.46670,115.51670,coastal,White,Carcharodon carcharias,4.0,unprovoked,diving
+937,April,2012,injured,SA,"yorke peninsula, dolphin bay",-35.19460,136.86910,coastal,White,Carcharodon carcharias,6.0,unprovoked,unmotorised boating
+938,May,2012,injured,NSW,"forster, barge wreck",-32.21670,152.60000,ocean/pelagic,Wobbegong,Orectolobidae,1.8,provoked,diving
+939,May,2012,uninjured,NSW,"newcastle, redhead beach",-33.01470,151.71980,coastal,White,Carcharodon carcharias,2.0,unprovoked,unmotorised boating
+940,June,2012,injured,VIC,port campbell,-38.62210,142.99050,coastal,White,Carcharodon carcharias,1.5,unprovoked,surfing
+941,June,2012,injured,TAS,south cape bay,-43.61080,146.82070,coastal,White,Carcharodon carcharias,5.3,unprovoked,surfing
+942,June,2012,uninjured,WA,"perth, pinnaroo point, kallaroo",-31.80390,115.72740,coastal,White,Carcharodon carcharias,3.5,unprovoked,unmotorised boating
+943,July,2012,injured,SA,"streaky bay, back beach",-32.79010,134.12260,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+944,July,2012,fatal,WA,wedge island,-30.82230,115.19960,coastal,White,Carcharodon carcharias,3.6,unprovoked,surfing
+945,August,2012,injured,WA,"carnarvon, red bluff, nr quobba station ",-24.03030,113.44850,coastal,Tiger,Galeocerdo cuvier,3.5,unprovoked,surfing
+946,October,2012,uninjured,WA,"perth, mullaoo beach, joondalup",-31.78310,115.73270,coastal,White,Carcharodon carcharias,1.3,unprovoked,body boarding
+947,December,2012,injured,NSW,"diamond head, kylies beach",-31.73590,152.79580,coastal,Bull,Carcharhinus leucas,3.0,unprovoked,surfing
+948,December,2012,injured,NSW,"south west rocks, fish rock",-30.91090,153.08890,coastal,Grey Nurse,Carcharias taurus,,provoked,spearfishing
+949,December,2012,uninjured,NSW,"sydney, dee why beach",-33.74850,151.30290,coastal,White,Carcharodon carcharias,2.5,unprovoked,surfing
+950,January,2013,injured,WA,"dampier, cape legendre, hauy island",-20.44360,116.96320,island open ocean,Whaler,Carcharhinidae,,provoked,spearfishing
+951,January,2013,injured,QLD,"sunshine coast, noosa heads",-26.38470,153.09160,coastal,Tiger,Galeocerdo cuvier,,unprovoked,surfing
+952,March,2013,injured,WA,"geraldton, african reef",-28.97510,114.56580,ocean/pelagic,Bronze Whaler,Carcharhinus brachyurus,2.5,provoked,spearfishing
+953,April,2013,injured,NSW,"yamba, spooky beach, angourie",-29.47770,153.36060,coastal,Wobbegong,Orectolobidae,,provoked,swimming
+954,May,2013,uninjured,WA,"perth, secret harbour",-32.41020,115.74390,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+955,May,2013,injured,NSW,"byron bay, wategos beach",-28.63570,153.63480,coastal,Wobbegong,Orectolobidae,1.0,provoked,swimming
+956,June,2013,uninjured,NSW,"jervis bay, target beach",-35.07230,150.78260,coastal,White,Carcharodon carcharias,1.8,unprovoked,surfing
+957,July,2013,injured,VIC,"mornington peninsula, flinders",-38.48090,145.01350,coastal,White,Carcharodon carcharias,1.7,unprovoked,swimming
+958,October,2013,injured,NSW,"sydney, narrabeen beach (south)",-33.72210,151.30050,coastal,Wobbegong,Orectolobidae,,provoked,surfing
+959,October,2013,injured,WA,"exmouth, turquoise bay",-22.09740,113.88780,coastal,Grey Reef,Carcharhinus amblyrhynchos,,unprovoked,snorkelling
+960,October,2013,injured,WA,"esperance, poison creek beach, israelite bay",-33.90130,123.37830,ocean/pelagic,White,Carcharodon carcharias,5.0,provoked,diving
+961,November,2013,fatal,NSW,"coffs harbour, campbells beach",-30.23880,153.15080,coastal,Tiger,Galeocerdo cuvier,3.0,unprovoked,surfing
+962,November,2013,fatal,WA,"gracetown, umbies break",-33.88850,114.98370,coastal,White,Carcharodon carcharias,3.0,unprovoked,surfing
+963,December,2013,injured,QLD,gold coast,-27.94720,153.45770,coastal,Wobbegong,Orectolobidae,1.5,unprovoked,diving
+964,December,2013,injured,NSW,"port macquarie, shelly beach",-31.45380,152.93190,coastal,Wobbegong,Orectolobidae,1.7,unprovoked,surfing
+965,February,2014,fatal,SA,"yorke peninsula, goldsmith beach",-35.15310,137.68850,coastal,White,Carcharodon carcharias,,provoked,spearfishing
+966,February,2014,uninjured,WA,rottnest island,-31.98900,115.53600,coastal,White,Carcharodon carcharias,4.0,provoked,spearfishing
+967,March,2014,uninjured,VIC,"bells beach, winkipop",-38.36810,144.28580,coastal,White,Carcharodon carcharias,1.4,unprovoked,surfing
+968,March,2014,injured,NSW,"port macquarie, lighthouse beach",-31.47630,152.93370,coastal,Wobbegong,Orectolobidae,1.8,provoked,swimming
+969,April,2014,fatal,NSW,tathra,-36.72610,149.98270,coastal,White,Carcharodon carcharias,3.5,unprovoked,swimming
+970,April,2014,injured,WA,"coral bay, south passage",-23.19920,113.75540,ocean/pelagic,Whaler,Carcharhinidae,,provoked,spearfishing
+971,May,2014,uninjured,SA,elliston bar,-33.65440,134.87530,coastal,White,Carcharodon carcharias,4.6,unprovoked,surfing
+972,May,2014,injured,QLD,"gold coast, nerang river buds beach (canal)",-27.99610,153.42460,river,Bull,Carcharhinus leucas,1.3,unprovoked,swimming
+973,June,2014,injured,SA,"victor harbour, parsons beach waitpinga",-35.63140,138.46660,coastal,White,Carcharodon carcharias,1.5,unprovoked,body boarding
+974,June,2014,injured,NSW,"gerroa, seven mile beach",-34.77290,150.81370,coastal,Wobbegong,Orectolobidae,,provoked,surfing
+975,June,2014,injured,SA,"victor harbour, middleton beach",-35.51670,138.71840,coastal,White,Carcharodon carcharias,2.8,unprovoked,body boarding
+976,June,2014,injured,SA,"victor harbour, middleton beach",-35.51670,138.71840,coastal,White,Carcharodon carcharias,2.8,unprovoked,boarding
+977,August,2014,injured,WA,"carnarvon, gnaraloo station",-23.76310,113.54350,coastal,Whaler,Carcharhinidae,,provoked,spearfishing
+978,September,2014,fatal,NSW,"byron bay, clarkes beach",-28.63920,153.62650,coastal,White,Carcharodon carcharias,3.7,unprovoked,snorkelling
+979,September,2014,injured,NSW,"port macquarie, town beach",-31.42950,152.91930,coastal,Wobbegong,Orectolobidae,,unprovoked,swimming
+980,October,2014,injured,NSW,"central coast, avoca beach",-33.46920,151.43590,coastal,Wobbegong,Orectolobidae,1.0,provoked,surfing
+981,October,2014,injured,NSW,"taree, old bar, wallabi point",-31.99480,152.57240,coastal,Wobbegong,Orectolobidae,,provoked,surfing
+982,October,2014,injured,WA,"esperance, wylie bay",-33.83460,121.98510,coastal,White,Carcharodon carcharias,3.5,unprovoked,surfing
+983,November,2014,injured,NSW,"coffs harbour, moonee beach",-30.20418,153.16350,coastal,Wobbegong,Orectolobidae,,provoked,swimming
+984,November,2014,injured,NSW,"batemans bay, caseys beach",-35.73820,150.21080,coastal,Wobbegong,Orectolobidae,1.0,provoked,snorkelling
+985,November,2014,injured,NSW,"sydney, dee why beach",-33.75390,151.29780,coastal,Wobbegong,Orectolobidae,1.0,unprovoked,swimming
+986,November,2014,injured,WA,"mandurah, pyramids beach",-32.60440,115.62850,coastal,Bronze Whaler,Carcharhinus brachyurus,2.3,unprovoked,surfing
+987,December,2014,injured,NSW,"jervis bay, booderee national park",-35.13380,150.71670,coastal,Wobbegong,Orectolobidae,,unprovoked,surfing
+988,December,2014,fatal,WA,cheynes beach,-34.88026,118.40292,coastal,White,Carcharodon carcharias,5.0,provoked,spearfishing
+989,December,2014,fatal,QLD,"port douglas, rudder reef",-16.21570,145.67780,island open ocean,Tiger,Galeocerdo cuvier,3.3,provoked,spearfishing
+990,January,2015,uninjured,NSW,"byron bay, wategos beach",-28.63570,153.63480,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+991,January,2015,injured,NSW,"port stephens, piggies beach",-32.68890,152.07260,coastal,Wobbegong,Orectolobidae,,provoked,standing in water
+992,January,2015,uninjured,QLD,"gold coast, nerang river, chevron island",-27.99780,153.41510,river,Bull,Carcharhinus leucas,1.3,unprovoked,unmotorised boating
+993,January,2015,uninjured,NSW,"ballina, flat rock",-28.84420,153.60710,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+994,January,2015,injured,NSW,mollymook,-35.34210,150.47740,coastal,Bronze Whaler,Carcharhinus brachyurus,2.5,provoked,spearfishing
+995,February,2015,injured,NSW,"lennox head, seven mile beach",-28.79880,153.59570,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+996,February,2015,fatal,NSW,"ballina, shelly beach",-28.86340,153.59520,coastal,White,Carcharodon carcharias,3.5,unprovoked,surfing
+997,February,2015,injured,NSW,"newcastle, merewether beach",-32.94680,151.75960,coastal,Wobbegong,Orectolobidae,,unprovoked,swimming
+998,March,2015,injured,NSW,"lord howe island, ned's beach",-31.51810,159.06490,estuary/harbour,Galapagos,Carcharhinus galapagensis,1.3,provoked,swimming
+999,April,2015,injured,NSW,"lord howe island, ned's beach",-31.51810,159.06490,coastal,Galapagos,Carcharhinus galapagensis,1.5,provoked,swimming
+1000,April,2015,injured,NSW,"batemans bay, mackenzies beach",-35.80440,150.22650,coastal,Wobbegong,Orectolobidae,,provoked,paddleboarding
+1001,April,2015,injured,SA,"port lincoln, fishery bay",-34.91010,135.68640,coastal,White,Carcharodon carcharias,6.0,unprovoked,surfing
+1002,May,2015,injured,NSW,"taree, saltwater point",-32.00950,152.56640,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+1003,June,2015,injured,WA,"denmark, ocean beach",-35.02450,117.33670,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+1004,June,2015,injured,WA,"rottnest island, natural jetty",-31.98900,115.53600,island open ocean,Wobbegong,Orectolobidae,1.0,provoked,swimming
+1005,June,2015,uninjured,NSW,"byron bay, belongi beach",-28.63370,153.60030,coastal,White,Carcharodon carcharias,3.0,unprovoked,surf ski
+1006,June,2015,injured,NSW,"south durras, mill point",-35.66750,150.30670,coastal,Tiger,Galeocerdo cuvier,3.0,provoked,spearfishing
+1007,July,2015,uninjured,QLD,"gold coast, burleigh heads",-28.08230,153.45520,coastal,White,Carcharodon carcharias,2.0,unprovoked,surf ski
+1008,July,2015,fatal,TAS,maria island,-42.63040,148.01820,coastal,White,Carcharodon carcharias,4.3,provoked,diving
+1009,July,2015,uninjured,TAS,maria island,-42.63330,147.98330,coastal,White,Carcharodon carcharias,4.3,provoked,diving
+1010,July,2015,injured,NSW,evans head,-29.11210,153.43510,coastal,White,Carcharodon carcharias,3.0,unprovoked,surfing
+1011,July,2015,uninjured,NSW,lennox head,-28.79040,153.59490,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+1012,July,2015,injured,NSW,"yamba, flat rock, pippi beach",-29.44160,153.36810,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+1013,July,2015,injured,VIC,"portland, tyrendarra beach",-38.25810,141.79860,coastal,White,Carcharodon carcharias,1.8,unprovoked,surfing
+1014,July,2015,injured,NSW,"ballina, lighthouse beach",-28.87360,153.59040,coastal,White,Carcharodon carcharias,3.5,unprovoked,body boarding
+1015,August,2015,injured,NSW,"port macquarie, lighthouse beach",-31.47630,152.93370,coastal,White,Carcharodon carcharias,2.7,unprovoked,body boarding
+1016,August,2015,uninjured,QLD,"davies reef, off townsville",-18.83330,147.63330,island open ocean,Tiger,Galeocerdo cuvier,,unprovoked,kite surfing
+1017,September,2015,injured,NSW,"central coast, north shelly beach",-33.36590,152.49730,coastal,Unknown,Unknown,2.0,provoked,surfing
+1018,September,2015,injured,NSW,"forster, black head beach",-32.06660,152.54390,coastal,White,Carcharodon carcharias,2.5,unprovoked,surf ski
+1019,September,2015,injured,QLD,"russell island, frankland islands, gbr",-17.22680,146.09110,island open ocean,Unknown,Unknown,0.9,unprovoked,snorkelling
+1020,October,2015,injured,WA,cheynes beach,-34.88026,118.40292,coastal,White,Carcharodon carcharias,,provoked,spearfishing
+1021,October,2015,injured,WA,"mandurah, pyramids beach",-32.60440,115.62850,coastal,Grey Nurse,Carcharias taurus,,unprovoked,surfing
+1022,November,2015,injured,NSW,"ballina, north wall",-28.87410,153.59030,coastal,Bull,Carcharhinus leucas,3.0,unprovoked,surfing
+1023,January,2016,injured,QLD,"sunshine coast, caloundra, happy valley beach",-26.80790,153.13890,coastal,Wobbegong,Orectolobidae,1.2,provoked,surfing
+1024,January,2016,injured,QLD,heron island,-23.44080,151.91460,island open ocean,Blacktip Reef,Carcharhinus melanopterus,,unprovoked,swimming
+1025,January,2016,injured,QLD,"yeppoon, miall island",-23.15270,150.89970,coastal,Tiger,Galeocerdo cuvier,3.0,provoked,spearfishing
+1026,February,2016,uninjured,NSW,"lake macquarie, hams beach ",-33.09750,151.65810,coastal,White,Carcharodon carcharias,2.6,unprovoked,windsurfing
+1027,February,2016,injured,NSW,"sydney, barrenjoey",-33.56670,151.31670,coastal,Wobbegong,Orectolobidae,,provoked,spearfishing
+1028,February,2016,uninjured,TAS,"marrawah, nettley bay (slaves bay)",-40.91380,144.65150,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+1029,March,2016,uninjured,NSW,crescent head,-31.18630,152.98110,coastal,White,Carcharodon carcharias,,unprovoked,boarding
+1030,March,2016,injured,SA,wrights bay beach,-37.04060,139.74160,coastal,Bronze Whaler,Carcharhinus brachyurus,,provoked,fishing
+1031,March,2016,uninjured,NSW,"sydney, cronulla beach",-34.05570,151.15510,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+1032,March,2016,injured,NSW,"kiama, bombo beach",-34.65590,150.85570,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+1033,April,2016,injured,NSW,"byron bay, main beach",-28.64170,153.61960,coastal,Wobbegong,Orectolobidae,0.8,provoked,swimming
+1034,May,2016,fatal,WA,"mandurah, gearies beach",-32.58390,115.65340,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+1035,May,2016,uninjured,NSW,kingscliff ,-28.25520,153.58770,coastal,Bronze Whaler,Carcharhinus brachyurus,2.5,provoked,spearfishing
+1036,June,2016,fatal,WA,"perth, mindarie, one mile reef",-31.68450,115.68110,ocean/pelagic,White,Carcharodon carcharias,5.0,unprovoked,diving
+1037,June,2016,injured,WA,coral bay coast,-23.02412,113.12940,ocean/pelagic,Grey Reef,Carcharhinus amblyrhynchos,1.8,provoked,spearfishing
+1038,June,2016,uninjured,NSW,"kiama, minnamurra",-34.62150,150.85680,coastal,Unknown,Unknown,,unprovoked,surfing
+1039,May,2016,uninjured,NSW,kingscliff,-28.25520,153.58770,coastal,Bronze Whaler,Carcharhinus brachyurus,,provoked,spearfishing
+1040,July,2016,uninjured,NSW,"port stephens, big rocky",-32.76710,152.14210,coastal,Unknown,Unknown,,provoked,spearfishing
+1041,July,2016,uninjured,NSW,"ballina, sharpes beach",-28.83770,153.60440,coastal,White,Carcharodon carcharias,3.0,unprovoked,surfing
+1042,July,2016,uninjured,NSW,"kingscliff, casuarina beach",-28.30370,153.57420,coastal,White,Carcharodon carcharias,3.0,unprovoked,surfing
+1043,September,2016,injured,NSW,"coffs harbour, woolgoolga beach",-30.09960,153.19840,coastal,Unknown,Unknown,3.0,unprovoked,unknown
+1044,September,2016,uninjured,VIC,"bells beach, winkipop",-38.36810,144.28580,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+1045,September,2016,injured,NSW,"ballina, lighthouse beach",-28.87360,153.59040,coastal,White,Carcharodon carcharias,3.5,unprovoked,surfing
+1046,September,2016,uninjured,WA,"yallingup, injidup beach ",-33.69830,114.98780,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+1047,October,2016,injured,QLD,"sunshine coast, kings beach",-26.80460,153.14210,coastal,White,Carcharodon carcharias,4.0,unprovoked,surfing
+1048,October,2016,injured,NSW,"ballina, sharpes beach",-28.83770,153.60440,coastal,White,Carcharodon carcharias,3.5,unprovoked,surfing
+1049,October,2016,injured,NSW,"byron bay, tallow beach",-28.65470,153.62840,coastal,White,Carcharodon carcharias,2.9,unprovoked,surfing
+1050,October,2016,injured,QLD,"whitsunday islands, whitehaven beach",-20.28050,149.03970,coastal,Lemon,Negaprion acutidens,1.0,provoked,swimming
+1051,December,2016,injured,NSW,"forster, the ruin, booti booti ",-32.31040,152.52210,coastal,White,Carcharodon carcharias,4.0,unprovoked,surfing
+1052,December,2016,uninjured,QLD,lockhart river,-12.45183,143.34442,ocean/pelagic,Bull,Carcharhinus leucas,,provoked,spearfishing
+1053,December,2016,injured,WA,"exmouth, bundegi sanctuary zone",-21.86690,114.15760,coastal,Whaler,Carcharhinidae,,unprovoked,snorkelling
+1054,December,2016,injured,WA,"perth, trigg beach",-31.14532,115.12650,coastal,Unknown,Unknown,,unprovoked,snorkelling
+1055,January,2017,injured,QLD,"torres strait, mer (murray island), (80km east)",-9.86390,144.79080,ocean/pelagic,Whaler,Carcharhinidae,4.0,unprovoked,snorkelling
+1056,January,2017,injured,NSW,merimbula main beach,-36.89760,149.91540,estuary/harbour,Wobbegong,Orectolobidae,,provoked,swimming
+1057,January,2017,injured,QLD,flaggy rock,-21.96676,149.48438,coastal,Unknown,Unknown,,unprovoked,swimming
+1058,January,2017,uninjured,QLD,cape york (unknown location),-10.65407,142.50723,coastal,Whaler,Carcharhinidae,2.8,provoked,spearfishing
+1059,February,2017,uninjured,WA,"mandurah, falcon bay ",-32.57920,115.65510,coastal,Unknown,Unknown,,unprovoked,surfing
+1060,February,2017,injured,QLD,hinchinbrook island,-18.24945,146.18390,island open ocean,Tiger,Galeocerdo cuvier,,unprovoked,snorkelling
+1061,February,2017,injured,WA,"coral bay, point maud ",-23.12060,113.75940,coastal,Bull,Carcharhinus leucas,,unprovoked,snorkelling
+1062,March,2017,injured,NSW,"kiama, the farm, killalea state park",-34.60690,150.86510,coastal,Unknown,Unknown,,unprovoked,body boarding
+1063,April,2017,uninjured,QLD,moreton bay off redcliff,-27.25320,153.11730,coastal,Unknown,Unknown,,unprovoked,unmotorised boating
+1064,April,2017,injured,NSW,"port stephens, one mile beach",-32.77230,152.12010,coastal,Grey Nurse,Carcharias taurus,,provoked,surfing
+1065,April,2017,fatal,WA,"esperance, kelps beds, wylie bay",-33.83020,121.98880,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+1066,June,2017,uninjured,NSW,"central coast, avoca beach",-33.46920,151.43590,coastal,Bull,Carcharhinus leucas,2.5,unprovoked,surfing
+1067,June,2017,uninjured,WA,"bunbury, casuarina point ",-33.31460,115.63500,coastal,White,Carcharodon carcharias,4.0,unprovoked,surfing
+1068,August,2017,injured,VIC,"lorne, cathedral point",-38.50990,144.00510,coastal,White,Carcharodon carcharias,3.0,unprovoked,surfing
+1069,September,2017,injured,NSW,"yamba, iluka, main beach",-29.42160,153.36540,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+1070,September,2017,uninjured,WA,"gracetown, north point beach",-33.85850,114.98430,coastal,White,Carcharodon carcharias,3.5,unprovoked,surfing
+1071,September,2017,injured,WA,"karratha, sams creek",-20.61367,117.18630,estuary/harbour,Whaler,Carcharhinidae,1.0,unprovoked,swimming
+1072,October,2017,uninjured,SA,"normanville, lady bay",-35.45730,138.29860,coastal,White,Carcharodon carcharias,4.0,unprovoked,unmotorised boating
+1073,October,2017,injured,NSW,"port stephens, birubi",-32.78510,152.07460,coastal,Wobbegong,Orectolobidae,,provoked,surfing
+1074,November,2017,injured,NSW,"central coast, avoca beach",-33.46920,151.43590,coastal,White,Carcharodon carcharias,2.6,unprovoked,surfing
+1075,December,2017,uninjured,NSW,"port stephens, birubi",-32.78560,152.07510,coastal,Grey Nurse,Carcharias taurus,1.2,unprovoked,boarding
+1076,January,2018,injured,WA,"kimberley, cone bay",-16.46830,123.53530,fish farm,Bull,Carcharhinus leucas,,provoked,swimming
+1077,January,2018,injured,NSW,"wollongong, five islands",-34.49020,150.92690,coastal,White,Carcharodon carcharias,3.5,unprovoked,snorkelling
+1078,January,2018,injured,WA,gracetown,-33.86270,114.98820,coastal,Wobbegong,Orectolobidae,,unprovoked,surfing
+1079,January,2018,injured,QLD,lizard island,-14.68060,145.44410,island open ocean,Grey Reef,Carcharhinus amblyrhynchos,2.0,provoked,snorkelling
+1080,February,2018,uninjured,WA,"mandurah, avalon point",-32.59310,115.63720,coastal,Whaler,Carcharhinidae,,provoked,spearfishing
+1081,February,2018,injured,NSW,"kiama, surf beach",-34.67670,150.85450,coastal,Whaler,Carcharhinidae,2.0,unprovoked,standing in water
+1082,February,2018,injured,WA,"perth, mullaoo beach, joondalup",-31.77890,115.73260,coastal,Wobbegong,Orectolobidae,0.4,unprovoked,swimming
+1083,February,2018,injured,WA,"rocky point, eagle bay",-33.56380,115.06290,coastal,Wobbegong,Orectolobidae,,provoked,snorkelling
+1084,February,2018,injured,NSW,"sydney, botany bay, congwong beach",-33.98910,151.23510,coastal,White,Carcharodon carcharias,3.0,unprovoked,swimming
+1085,March,2018,uninjured,WA,hamelin bay,-34.22560,115.06090,coastal,Tiger,Galeocerdo cuvier,2.0,provoked,snorkelling
+1086,March,2018,injured,VIC,"bells beach, winkipop",-38.36810,144.28580,coastal,Bronze Whaler,Carcharhinus brachyurus,2.0,unprovoked,surfing
+1087,April,2018,injured,WA,"gracetown, lefthanders",-33.87950,114.98290,coastal,White,Carcharodon carcharias,3.0,unprovoked,surfing
+1088,April,2018,injured,WA,"gracetown, cobblestones beach",-33.87470,114.98080,coastal,White,Carcharodon carcharias,4.0,unprovoked,surfing
+1089,April,2018,uninjured,WA,"margaret river, main break",-33.97610,114.98440,coastal,White,Carcharodon carcharias,3.0,unprovoked,surfing
+1090,May,2018,uninjured,WA,"gracetown, lefthanders",-33.87950,114.98290,coastal,White,Carcharodon carcharias,4.0,unprovoked,surfing
+1091,June,2018,injured,NSW,"coffs harbor, arrawarra beach",-30.05840,153.19870,coastal,Wobbegong,Orectolobidae,,unprovoked,surfing
+1092,June,2018,uninjured,NSW,"ballina, flat rock",-28.84420,153.60710,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+1093,September,2018,injured,QLD,"whitsunday islands, cid harbour",-20.24990,148.93280,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+1094,September,2018,injured,QLD,"whitsunday islands, cid harbour",-20.24990,148.93280,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+1095,September,2018,injured,NT,"groote eylandt, arnhem land (east)",-13.97000,136.59330,island open ocean,Bull,Carcharhinus leucas,,provoked,spearfishing
+1096,October,2018,injured,NSW,"port stephens, samurai beach",-32.76670,152.12670,coastal,Wobbegong,Orectolobidae,,provoked,swimming
+1097,November,2018,fatal,QLD,"whitsunday islands, cid harbour",-20.24990,148.93280,coastal,Unknown,Unknown,,unprovoked,swimming
+1098,November,2018,injured,NSW,"sydney, manly, south steyne",-33.79860,151.29120,coastal,Wobbegong,Orectolobidae,,unprovoked,surfing
+1099,November,2018,injured,NSW,"ballina, shelly beach",-28.86320,153.59440,coastal,White,Carcharodon carcharias,2.6,unprovoked,surfing
+1100,November,2018,uninjured,QLD,"sunshine coast, moffat beach",-26.78730,153.14330,coastal,Tiger,Galeocerdo cuvier,,unprovoked,unmotorised boating
+1101,November,2018,injured,NSW,"gerroa, seven mile beach",-34.77290,150.81370,coastal,Wobbegong,Orectolobidae,,unprovoked,surfing
+1102,November,2018,injured,NT,nhulunbuy,-12.18250,136.78190,coastal,Whaler,Carcharhinidae,,provoked,spearfishing
+1103,November,2018,injured,WA,"mandurah, pyramids beach",-32.60440,115.62850,coastal,Grey Nurse,Carcharias taurus,,unprovoked,body boarding
+1104,December,2018,injured,NSW,"nambucca river entrance, the bar",-30.64940,153.01580,estuary/harbour,Unknown,Unknown,,unprovoked,unknown
+1105,December,2018,injured,NSW,"central coast, the entrance",-33.34820,151.50330,coastal,Wobbegong,Orectolobidae,1.0,provoked,swimming
+1106,January,2019,injured,WA,"perth, north cottesloe beach",-31.98930,115.75260,coastal,Wobbegong,Orectolobidae,,unprovoked,swimming
+1107,February,2019,uninjured,WA,"yallingup, canal rocks",-33.67020,114.99510,coastal,White,Carcharodon carcharias,,provoked,spearfishing
+1108,February,2019,uninjured,NSW,"urunga, river mouth ",-30.50370,153.03240,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+1109,February,2019,injured,NT,umbakumba - 12 km out to sea,-13.86110,136.81160,ocean/pelagic,Whitetip Reef,Triaenodon obesus,,provoked,unknown
+1110,February,2019,injured,NSW,"byron bay, belongi beach",-28.63370,153.60030,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+1111,March,2019,injured,QLD,"whitsunday islands, block reef",-19.74910,149.30630,island open ocean,Grey Reef,Carcharhinus amblyrhynchos,,unprovoked,snorkelling
+1112,April,2019,injured,NSW,"port stephens, tomaree",-32.75010,152.14590,coastal,Grey Nurse,Carcharias taurus,,provoked,spearfishing
+1113,May,2019,injured,QLD,"norval park, bundaberg",-24.60830,152.13140,coastal,Bull,Carcharhinus leucas,,unprovoked,swimming
+1114,June,2019,uninjured,TAS,maatsuyker island,-43.65230,146.27700,island open ocean,White,Carcharodon carcharias,,provoked,diving
+1115,June,2019,injured,NSW,lennox point,-28.80150,153.59780,coastal,Whaler,Carcharhinidae,,unprovoked,unknown
+1116,July,2019,injured,QLD,"cape grenville, far north queensland",-11.96670,143.23330,coastal,Tiger,Galeocerdo cuvier,,provoked,snorkelling
+1117,July,2019,injured,NSW,"sydney, manly, shelly beach",-33.80040,151.29640,coastal,Grey Nurse,Carcharias taurus,,unprovoked,swimming
+1118,July,2019,injured,QLD,"sunshine coast, bells creek",-26.84190,153.11330,coastal,Bull,Carcharhinus leucas,1.0,unprovoked,stand up paddleboarding
+1119,July,2019,injured,NSW,"wooyung beach, far north coast",-28.45710,153.55590,coastal,Bull,Carcharhinus leucas,3.0,unprovoked,surfing
+1120,September,2019,injured,NSW,"kiama, surf beach",-34.67670,150.85450,coastal,Unknown,Unknown,,unprovoked,unknown
+1121,September,2019,uninjured,WA,"perth, burns beach",-31.72470,115.72490,coastal,White,Carcharodon carcharias,4.5,provoked,spearfishing
+1122,October,2019,uninjured,NSW,"seal rocks, lighthouse beach",-32.44360,152.52790,coastal,White,Carcharodon carcharias,2.5,unprovoked,surfing
+1123,October,2019,injured,WA,"cocos (keeling) islands, direction island",-12.09300,96.87830,island open ocean,Reef,Unknown,,unprovoked,swimming
+1124,October,2019,uninjured,QLD,"bribie island, woorim beach",-27.06090,153.20060,coastal,Unknown,Unknown,,,surfing
+1125,October,2019,injured,QLD,"whitsundays, hook passage",-20.16350,148.94920,island open ocean,Unknown,Unknown,,,snorkelling
+1126,October,2019,injured,QLD,"whitsundays, hook passage",-20.16350,148.94920,island open ocean,Unknown,Unknown,,unprovoked,snorkelling
+1127,November,2019,injured,QLD,"bargara, bundaberg",-24.81470,152.46690,coastal,Unknown,Unknown,,unprovoked,snorkelling
+1128,December,2019,injured,WA,exmouth boat harbour,-20.34410,114.14300,coastal,Unknown,Unknown,,,unknown
+1129,December,2019,injured,NSW,"kiama, killalea beach",-34.60380,150.86760,coastal,Wobbegong,Orectolobidae,,unprovoked,surfing
+1130,December,2019,injured,QLD,north west island,-23.29430,151.70170,island open ocean,Lemon,Negaprion acutidens,,,swimming
+1131,January,2020,uninjured,NSW,"coffs harbour, gallows beach",-30.31190,153.14270,coastal,Bull,Carcharhinus leucas,,unprovoked,surfing
+1132,January,2020,fatal,WA,"esperance, cull island ",-33.92220,121.90320,island open ocean,White,Carcharodon carcharias,,unprovoked,diving
+1133,January,2020,injured,QLD,north west island,-23.29410,151.70220,island open ocean,Lemon,Negaprion acutidens,,unprovoked,swimming
+1134,January,2020,injured,NSW,"wollongong, windang beach",-34.53430,150.87460,coastal,Unknown,Unknown,,unprovoked,surfing
+1135,January,2020,uninjured,WA,"rottnest island, geordie bay",-31.99080,115.52150,island open ocean,White,Carcharodon carcharias,,provoked,snorkelling
+1136,February,2020,injured,QLD,"lizard island, research station",-14.67870,145.44830,island open ocean,Lemon,Negaprion acutidens,,unprovoked,swimming
+1137,April,2020,uninjured,NSW,"kiama, surf beach",-34.67670,150.85450,coastal,Bull,Carcharhinus leucas,,unprovoked,Ski/kayak/scull
+1138,April,2020,fatal,QLD,north west island,-23.29070,151.70120,island open ocean,Unknown,Unknown,,unprovoked,swimming
+1139,April,2020,uninjured,WA,"exmouth, steps surf break, lighthouse bay",-21.80650,114.11780,coastal,Bull,Carcharhinus leucas,,unprovoked,surfing
+1140,April,2020,injured,NSW,"crescent head, killick creek",-31.18730,152.97840,estuary/harbour,Wobbegong,Orectolobidae,,unprovoked,swimming
+1141,May,2020,injured,VIC,bells beach,-38.36690,144.28470,coastal,Whaler,Carcharhinidae,,unprovoked,surfing
+1142,June,2020,injured,WA,"ningaloo, tantabiddi beach ",-22.67990,113.69800,coastal,Unknown,Unknown,,unprovoked,surfing
+1143,June,2020,fatal,NSW,"kingscliff, casuarina beach",-28.27780,153.58240,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+1144,June,2020,uninjured,NSW,"central coast, macmasters beach",-33.49990,151.42550,coastal,White,Carcharodon carcharias,3,unprovoked,surfing
+1145,June,2020,uninjured,NSW,"wollongong, bulli",-34.34570,150.92270,coastal,Bronze Whaler,Carcharhinus brachyurus,2.5,provoked,spearfishing
+1146,June,2020,uninjured,NSW,"wollongong, bulli",-34.34570,150.92270,coastal,Bronze Whaler,Carcharhinus brachyurus,2.5,provoked,spearfishing
+1147,June,2020,uninjured,NSW,"wollongong, bulli",-34.34570,150.92270,coastal,Bronze Whaler,Carcharhinus brachyurus,2.5,provoked,spearfishing
+1148,July,2020,fatal,QLD,"fraser island, indian head",-25.00660,153.36110,coastal,Whaler,Carcharhinidae,,provoked,snorkelling
+1149,July,2020,uninjured,NSW,"central coast, terrigal",-33.44820,151.44640,coastal,Dusky,Carcharhinus obscurus,,unprovoked,swimming
+1150,July,2020,fatal,NSW,"wooli beach, wilsons headland",-29.83070,153.28620,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+1151,July,2020,injured,QLD,"cairns, fitzroy island",-16.93090,145.98740,island open ocean,Whaler,Carcharhinidae,,unprovoked,swimming
+1152,July,2020,injured,WA,"dunsborough, bunker bay",-33.54270,115.03920,coastal,White,Carcharodon carcharias,,unprovoked,unknown
+1153,July,2020,injured,TAS,"stanley, north west coast",-40.77860,145.30790,coastal,White,Carcharodon carcharias,,provoked,fishing
+1154,August,2020,injured,NSW,"port macquarie, shelly beach",-31.45380,152.93190,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+1155,September,2020,fatal,QLD,"gold coast, greenmount beach",-28.16320,153.54420,coastal,White,Carcharodon carcharias,,unprovoked,unknown
+1156,September,2020,uninjured,NSW,"tweed, cabarita beach ",-28.32960,153.57240,coastal,White,Carcharodon carcharias,3.5,provoked,foiling
+1157,September,2020,uninjured,NSW,"port stephens, birubi",-32.78520,152.07540,coastal,Whaler,Carcharhinidae,2,unprovoked,standing
+1158,September,2020,injured,NSW,"port stephens, birubi",-32.78510,153.07530,coastal,Wobbegong,Orectolobidae,2,unprovoked,body boarding
+1159,October,2020,fatal,WA,"esperance, kelps beds, wylie bay",-33.83020,121.98880,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+1160,October,2020,injured,NSW,"sydney, magic point, malabar",-33.95850,151.26560,coastal,White,Carcharodon carcharias,4,unprovoked,scuba diving
+1161,October,2020,uninjured,NSW,"sydney, manly, queenscliff ",-33.78810,151.28970,coastal,Whaler,Carcharhinidae,1,unprovoked,surfing
+1162,October,2020,injured,QLD,"hinchinbrook island, britomart reef",-18.25110,146.66680,ocean/pelagic,Bull,Carcharhinus leucas,,provoked,spearfishing
+1163,November,2020,injured,NSW,"port macquarie, town beach",-31.42950,152.91930,coastal,Wobbegong,Orectolobidae,,unprovoked,surfing
+1164,November,2020,fatal,WA,"broome, cable beach",-17.92880,122.20950,coastal,Bull,Carcharhinus leucas,,unprovoked,body boarding
+1165,November,2020,uninjured,QLD,"cape york, magpie reef, princess charlotte bay",-13.73330,143.86670,island open ocean,Hammerhead,Sphyrnidae,,provoked,fishing
+1166,December,2020,injured,SA,"kangaroo island, d'estrees bay ",-35.92980,137.60140,island open ocean,White,Carcharodon carcharias,,unprovoked,surfing
+1167,December,2020,injured,WA,"broome, cable beach",-17.92880,122.20950,coastal,Bull,Carcharhinus leucas,,unprovoked,surfing
+1168,January,2021,injured,WA,"perth, swan river, point walter reserve, bicton",-32.01170,115.78660,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+1169,January,2021,fatal,SA,port macdonnell,-38.05220,140.70180,coastal,White,Carcharodon carcharias,,unprovoked,snorkelling
+1170,January,2021,injured,NSW,lake macquarie,-33.08330,151.58330,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+1171,January,2021,injured,WA,"melaleuca beach, cowaramup bay, gracetown",-33.86400,114.98640,coastal,Wobbegong,Orectolobidae,,unprovoked,swimming
+1172,February,2021,uninjured,SA,"adelaide, glenelg beach",-34.98040,138.51310,coastal,Unknown,Unknown,,unprovoked,surf ski
+1174,February,2021,injured,WA,lancelin back beach,-31.03400,115.33560,coastal,Wobbegong,Orectolobidae,,unprovoked,surfing
+1175,March,2021,uninjured,NSW,"sydney, cronulla beach",-34.05570,151.15510,coastal,Wobbegong,Orectolobidae,,unprovoked,surfing
+1176,March,2021,uninjured,WA,cocos (keeling) islands,-12.19490,96.86270,island open ocean,Blacktip Reef,Carcharhinus melanopterus,,provoked,fishing
+1177,March,2021,injured,NSW,merimbula main beach,-36.89760,149.91540,coastal,Grey Nurse,Carcharias taurus,,unprovoked,swimming
+1178,March,2021,uninjured,WA,yallingup,-33.63970,115.02630,coastal,Blacktip Reef,Carcharhinus melanopterus,2,unprovoked,surfing
+1179,March,2021,uninjured,WA,"hamelin bay, deepene beach, elephant rock ",-34.27630,115.05200,coastal,Wobbegong,Orectolobidae,1,provoked,spearfishing
+1180,March,2021,injured,WA,"coral bay, sandy point, warroora station",-23.32500,113.79100,coastal,Bull,Carcharhinus leucas,,provoked,spearfishing
+1181,April,2021,injured,WA,dampier boat ramp,-20.65640,116.70810,coastal,Blacktip Reef,Carcharhinus melanopterus,0.8,unprovoked,swimming
+1182,May,2021,fatal,NSW,"forster, tuncurry beach",-32.15210,152.50530,coastal,White,Carcharodon carcharias,4.5,unprovoked,surfing
+1183,May,2021,injured,WA,quondong beach,-17.58040,122.15710,coastal,Tiger,Galeocerdo cuvier,3,provoked,spearfishing
+1184,June,2021,injured,WA,"coral bay, five fingers reef",-23.18070,113.76220,coastal,Tiger,Galeocerdo cuvier,2,unprovoked,snorkelling
+1185,June,2021,injured,WA,"leeman, gumtree bay ",-29.94530,114.98240,coastal,White,Carcharodon carcharias,4,provoked,spearfishing
+1186,July,2021,injured,NSW,crescent head,-31.18640,152.98080,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+1188,July,2021,unknown,WA,monkey mia,-25.79350,113.71280,coastal,Bronze Whaler,Carcharhinus brachyurus,,provoked,spearfishing
+1189,July,2021,injured,WA,varanus island,-20.65170,115.57850,island open ocean,Lemon,Negaprion acutidens,,provoked,motorised boating
+1190,September,2021,fatal,NSW,"coffs harbour, emerald beach",-30.17590,153.18990,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+1191,September,2021,injured,NSW,"coffs harbour, park beach",-30.28602,153.13640,coastal,Wobbegong,Orectolobidae,,unprovoked,boarding
+1192,October,2021,injured,NSW,"coffs harbour, moonee beach",-30.20418,153.16350,coastal,Wobbegong,Orectolobidae,,unprovoked,surfing
+1193,October,2021,injured,QLD,"whitsundays, hook passage",-20.26650,148.88190,island open ocean,Bull,Carcharhinus leucas,,unprovoked,swimming
+1194,November,2021,fatal,WA,"fremantle, port beach",-32.05690,115.74389,coastal,White,Carcharodon carcharias,,unprovoked,swimming
+1195,December,2021,injured,VIC,"geelong, ocean grove beach",-38.26760,144.50670,coastal,Unknown,Unknown,,unprovoked,swimming
+1196,December,2021,injured,VIC,"geelong, ocean grove beach",-38.26760,144.50670,coastal,Unknown,Unknown,,unprovoked,swimming
+1197,December,2021,injured,QLD,"yarrabah, rocky island, far north queensland",-16.90621,145.86623,island open ocean,Bull,Carcharhinus leucas,,provoked,spearfishing
+1198,January,2022,injured,NSW,"jervis bay, hyams beach ",-35.10570,150.69510,coastal,Whaler,Carcharhinidae,,unprovoked,swimming
+1199,January,2022,injured,NSW,"batemans bay, depot beach",-35.62880,150.32300,coastal,Wobbegong,Orectolobidae,,unprovoked,unknown
+1200,January,2022,injured,WA,"albany, whalers beach ",-35.09026,117.94246,coastal,Wobbegong,Orectolobidae,,unprovoked,snorkelling
+1201,January,2022,injured,NSW,"sydney, turimetta",-33.69880,151.31020,coastal,Wobbegong,Orectolobidae,,unprovoked,swimming
+1202,February,2022,injured,WA,"esperance, wylie bay",-33.83460,121.98510,coastal,White,Carcharodon carcharias,3.3,unprovoked,floating
+1203,February,2022,fatal,NSW,"sydney, little bay",-33.97805,151.25624,coastal,White,Carcharodon carcharias,4.5,unprovoked,swimming
+1204,February,2022,injured,QLD,"redcliffe, brisbane",-27.23330,153.26666,ocean/pelagic,Tiger,Galeocerdo cuvier,3.5,unprovoked,floating
+1205,February,2022,injured,NSW,"sydney, manly, shelly beach",-33.80060,151.29750,coastal,Wobbegong,Orectolobidae,,unprovoked,scuba diving
+1206,March,2022,uninjured,WA,"mandurah, florida beach ",-32.62280,115.62390,coastal,White,Carcharodon carcharias,3.5,unprovoked,swimming
+1207,March,2022,uninjured,NSW,"sydney, maroubra beach",-33.95160,151.26030,coastal,Unknown,Unknown,,unprovoked,surfing
+1208,March,2022,injured,NSW,crowdy head beach,-31.84020,152.74490,coastal,Wobbegong,Orectolobidae,,unprovoked,wading
+1209,April,2022,injured,TAS,"coles bay, the quarry",-42.14510,148.28050,ocean/pelagic,Broadnose Sevengill,Notorynchus cepedianus,2,provoked,spearfishing
+1210,April,2022,uninjured,WA,chatham island,-35.02620,116.49764,island open ocean,White,Carcharodon carcharias,3.5,provoked,spearfishing
+1211,May,2022,uninjured,WA,"perth, swan river, matilda bay    ",-31.97889,115.82470,estuary/harbour,Bull,Carcharhinus leucas,2.5,provoked,hull scraping
+1212,May,2022,uninjured,WA,"yallingup, mainbreak",-33.63644,115.02379,coastal,Whaler,Carcharhinidae,2,unprovoked,surfing
+1213,June,2022,injured,WA,"exmouth, oyster stacks    ",-22.13101,113.87703,coastal,Whaler Or Tiger,Carcharhinidae or Galeocerdo cuvier,2.5,unprovoked,snorkelling
+1214,August,2022,injured,WA,"albany, mistaken island",-35.05607,117.92543,coastal,White,Carcharodon carcharias,5,provoked,spearfishing
+1215,August,2022,uninjured,NSW,coffs harbour,-30.31250,153.15710,coastal,White,Carcharodon carcharias,3,unprovoked,unmotorised boating
+1216,August,2022,injured,NSW,"central coast, north avoca",-33.45920,151.43980,coastal,Whaler,Carcharhinidae,,unprovoked,surfing
+1217,October,2022,injured,VIC,"portland, nuns beach ",-38.33800,141.60950,coastal,Unknown,Unknown,,unprovoked,surfing
+1218,October,2022,injured,WA,port headland,-20.15755,118.48891,ocean/pelagic,Bull,Carcharhinus leucas,3.5,provoked,spearfishing
+1219,October,2022,injured,NSW,"batemans bay, south rosedale beach",-35.81390,150.22580,coastal,Wobbegong,Orectolobidae,,unprovoked,swimming
+1220,October,2022,uninjured,SA,seacliff beach,-35.03160,152.97740,coastal,White,Carcharodon carcharias,3,unprovoked,unmotorised boating
+1221,December,2022,injured,NSW,"crescent head, killick creek",-31.18760,152.97820,coastal,White,Carcharodon carcharias,1.55-1.75,unprovoked,swimming
+1222,December,2022,uninjured,WA,"mandurah, cosies surf break ",-32.59094,115.63558,coastal,Unknown,Unknown,2,unprovoked,surfing
+1223,January,2023,injured,QLD,lady musgrave island,-23.90491,152.38786,island open ocean,Unknown,Unknown,,provoked,spearfishing
+1224,February,2023,fatal,WA,"perth, swan river",-32.04142,115.75477,river,Bull,Carcharhinus leucas,,unprovoked,swimming
+1225,February,2023,uninjured,WA,"mandurah, fourth groin, silver sands ",-32.59195,115.63756,coastal,Sandbar,Carcharhinus plumbeus,,unprovoked,surf ski
+1226,March,2023,uninjured,WA,cheynes beach,-34.88026,118.40292,coastal,White,Carcharodon carcharias,5,unprovoked,surf ski
+1227,March,2023,injured,WA,"karratha, delta Island",-20.44114,115.54803,island open ocean,Lemon,Negaprion acutidens,,unprovoked,wading
+1228,March,2023,uninjured,WA,yallingup,-33.64636,115.03397,coastal,Whaler,Carcharhinidae,2,unprovoked,stand up paddleboarding
+1229,April,2023,injured,WA,"lucys beach, greenough",-28.98121,114.70037,coastal,Australian Blacktip Or Common Blacktip,Carcharhinus tilstoni or Carcharhinus limbatus,1.5,unprovoked,surfing
+1230,April,2023,injured,WA,"exmouth, cape range national park",-22.17747,113.85800,coastal,Unknown,Unknown,,unprovoked,snorkelling
+1231,April,2023,injured,WA,yallingup,-33.63713,115.02630,coastal,Wobbegong,Orectolobidae,1.5,unprovoked,swimming
+1232,May,2023,fatal,SA,"eyre peninsula, walkers rocks",-33.55622,134.85406,coastal,Whaler,Carcharhinidae,,unprovoked,surfing
+1233,May,2023,uninjured,NSW,"batemans bay, south broulee",-35.86330,150.16670,coastal,Unknown,Unknown,,unprovoked,surfing
+1234,May,2023,uninjured,WA,"geraldton, bluff point ",-28.73885,114.61658,coastal,Tiger,Galeocerdo cuvier,,provoked,scuba diving
+1235,June,2023,uninjured,WA,"denham, bottle bay",-25.51469,113.45178,coastal,Tiger,Galeocerdo cuvier,,,
+1236,July,2023,uninjured,WA,"coral bay, five fingers reef",-23.18070,113.76220,coastal,Tiger,Galeocerdo cuvier,2.5,provoked,spearfishing
+1237,July,2023,injured,WA,"margaret river, gnarabup beach",-33.99029,114.99136,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+1238,July,2023,injured,WA,"yallingup lagoon, yallingup",-33.63982,115.02358,coastal,Wobbegong,Orectolobidae,2,unprovoked,swimming
+1239,August,2023,injured,NSW,"port macquarie, lighthouse beach",-31.47630,152.93370,coastal,White,Carcharodon carcharias,4,unprovoked,surfing
+1240,September,2023,uninjured,NSW,"lord howe island, little island",-31.56720,159.07338,coastal,Galapagos,Carcharhinus galapagensis,1.2-1.6,unprovoked,surfing
+1241,October,2023,fatal,SA,"streaky bay, granites",-32.88120,134.08020,coastal,White,Carcharodon carcharias,4,unprovoked,surfing
+1242,November,2023,injured,WA,"exmouth, peak island",-21.60092,114.50910,coastal,Lemon,Negaprion acutidens,,provoked,spearfishing
+1243,November,2023,injured,QLD,"North Stradbroke Island, Amity Point",-27.40159,153.437456,coastal,Wobbegong,Orectolobidae,,unprovoked,swimming
+1244,November,2023,injured,SA,"adelaide, port noarlunga jetty",-35.14970,138.46670,coastal,White,Carcharodon carcharias,,unprovoked,snorkelling
+1245,October,2023,injured,SA,"beachport jetty, beachport",-37.48190,140.01580,coastal,White,Carcharodon carcharias,1,unprovoked,swimming
+1246,November,2023,injured,QLD,"clack island, gbrmp",-14.06549,144.26335,coastal,Unknown,Unknown,1.8,provoked,snorkelling
+1247,November,2023,injured,NSW,"central coast, avoca beach",-33.46980,151.43704,coastal,Wobbegong,Orectolobidae,,unprovoked,surfing
+1248,December,2023,injured,QLD,1770,-24.15160,151.88720,coastal,Bull,Carcharhinus leucas,,unprovoked,swimming
+1249,December,2023,injured,WA,wedge island,-30.82486,115.19085,coastal,Bronze Whaler,Carcharhinus brachyurus,,unprovoked,windfoiling
+1250,December,2023,injured,NSW,"taree, old bar",-31.97150,152.59220,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+1251,December,2023,fatal,SA,"yorke peninsula, ethel beach",-35.25020,136.82690,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+1252,January,2024,injured,SA,"elliston, blacks",-33.66310,134.89670,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+1253,January,2024,injured,NSW,brunswick heads,-28.54290,153.55820,coastal,Wobbegong,Orectolobidae,,unprovoked,wading
+1254,January,2024,injured,NSW,"sydney harbour, elizabeth bay",-33.86965,151.22900,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+1255,February,2024,injured,WA,jurien bay,-30.21099,114.98928,coastal,Bull,Carcharhinus leucas,,unprovoked,wading
+1256,March,2024,injured,QLD,"bargara, nielson beach",-24.80550,152.45720,coastal,Tiger,Galeocerdo cuvier,,unprovoked,swimming
+1257,April,2024,injured,SA,"adelaide, west beach",-34.94448,138.50025,coastal,White,Carcharodon carcharias,,provoked,fishing
+1258,April,2024,injured,WA,"exmouth, the bombie surfing spot",-21.79984,114.11479,coastal,Tiger,Galeocerdo cuvier,2,unprovoked,surfing
+1259,April,2024,uninjured,WA,"rockingham, mangles bay ",-32.27496,115.71421,coastal,Unknown,Unknown,2,unprovoked,kayaking
+1260,May,2024,uninjured,WA,"esperance, fourth beach ",-33.88799,121.84172,coastal,White,Carcharodon carcharias,3,unprovoked,windsurfing
+1261,June,2024,injured,WA,"broome, cape latouche treville",-18.44458,121.83641,coastal,Unknown,Unknown,2,provoked,spearfishing
+1262,July,2024,injured,WA,"coral bay, fourteen mile camp beach",-23.30441,113.77500,coastal,Bronze Whaler,Carcharhinus brachyurus,1.5,provoked,spearfishing
+1263,July,2024,injured,WA,"perth, trigg beach",-31.87798,115.75070,coastal,Unknown,Unknown,,unprovoked,surfing
+1264,July,2024,injured,NSW,"port macquarie, north shore",-31.42332,152.91530,coastal,White,Carcharodon carcharias,3,unprovoked,surfing
+1265,July,2024,injured,WA,"houtman abrolhos, rat island",-28.71381,113.77736,island open ocean,Dusky,Carcharhinus obscurus,2.5,unprovoked,snorkelling
+1266,October,2024,injured,NSW,south west rocks,-30.87440,153.06320,coastal,Wobbegong,Orectolobidae,1.5,unprovoked,scuba diving
+1267,December,2024,injured,WA,"geraldton, greenough river mouth beach",-28.86376,114.63471,coastal,Wobbegong,Orectolobidae,1,provoked,body boarding
+1268,December,2024,injured,QLD,"rock cod shoal, curtis island",-23.75540,151.31390,coastal,Australian Blacktip,Carcharhinus tilstoni,,provoked,spearfishing
+1269,December,2024,injured,WA,"mandurah, pyramids beach",-32.60436,115.62853,coastal,Unknown,Unknown,2,unprovoked,surfing
+1270,December,2024,fatal,QLD,humpy island,-23.21290,150.96740,island open ocean,Unknown,Unknown,,provoked,spearfishing
+1271,January,2025,fatal,SA,"streaky bay, granites",-32.88120,134.08020,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+1272,January,2025,uninjured,WA,cheynes beach,-34.88026,118.40292,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+1273,February,2025,fatal,QLD,"bribie island, woorim beach",-27.06150,153.20230,coastal,Bull,Carcharhinus leucas,2.5-2.9,unprovoked,swimming
+1274,February,2025,injured,QLD,"moreton island, tangalooma wrecks",-27.16450,153.36990,coastal,Whaler,Carcharhinidae,,unprovoked,snorkelling
+1275,February,2025,uninjured,WA,"perth, swan river, blackwall reach",-32.02110,115.78160,river,Bull,Carcharhinus leucas,,unprovoked,paddling
+1276,February,2025,injured,VIC,"portland, nuns beach ",-38.34320,141.60920,coastal,Wobbegong,Orectolobidae,,unprovoked,swimming
+1277,March,2025,injured,NSW,"byron bay, clarkes beach",-28.63920,153.62650,coastal,Wobbegong,Orectolobidae,,unprovoked,swimming
+1278,March,2025,injured,NSW,"sydney, gunyah beach, bundeena",-34.08090,151.15620,coastal,Bull,Carcharhinus leucas,,unprovoked,swimming
+1279,March,2025,fatal,WA,"esperance, wharton beach",-33.93990,122.55910,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+1280,March,2025,injured,WA,"yallingup, yallingup lagoon",-33.63980,115.02350,coastal,Wobbegong,Orectolobidae,,unprovoked,swimming
+1281,March,2025,injured,WA,"exmouth, bundegi beach",-21.82710,114.17750,coastal,Blacktip Reef,Carcharhinus melanopterus,,provoked,fishing
+1282,March,2025,injured,WA,northwest cape,-21.78560,114.16470,coastal,Bronze Whaler,Carcharhinus brachyurus,,provoked,spearfishing
+1283,March,2025,injured,WA,"fremantle, port beach",-32.03920,115.73890,coastal,Tiger,Galeocerdo cuvier,1,unprovoked,swimming
+1284,April,2025,uninjured,NSW,"sydney harbour, iron cove bridge",-33.86010,151.16310,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,kayaking
+1285,April,2025,injured,NSW,"ballina, shelly beach",-28.86080,153.59770,coastal,Wobbegong,Orectolobidae,,unprovoked,swimming
+1286,May,2025,injured,SA,port noarlunga jetty,-35.15020,138.46590,coastal,White,Carcharodon carcharias,3,unprovoked,swimming
+1287,June,2025,injured,NSW,"tweed, cabarita beach, norries headland ",-28.33550,153.57580,coastal,Whaler,Carcharhinidae,2.5,unprovoked,surfing
+1288,August,2025,injured,NSW,tathra,-36.72520,149.98270,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+1289,August,2025,uninjured,NSW,"tweed, cabarita beach, norries headland ",-28.33540,153.57610,coastal,White,Carcharodon carcharias,4,unprovoked,surfing
+1290,September,2025,fatal,NSW,"sydney, long reef beach",-33.74680,151.30590,coastal,White,Carcharodon carcharias,3.5,unprovoked,surfing
+1291,October,2025,injured,SA,"kangaroo island, the sewer, d'estries bay",-36.00510,137.60670,coastal,Bronze Whaler,Carcharhinus brachyurus,,unprovoked,surfing
+1292,October,2025,injured,Qld,"thursday island, cook esplande",-10.57690,142.20710,coastal,Unknown,Unknown,,provoked,spearfishing
+1293,November,2025,uninjured,WA,"margaret river, prevelly",-33.98070,114.98740,coastal,White,Carcharodon carcharias,3.5,unprovoked,windfoiling
+1294,November,2025,fatal,NSW,"crowdy bay, kylies beach",-31.73560,152.79690,coastal,Bull,Carcharhinus leucas,3,unprovoked,swimming
+1295,November,2025,injured,NSW,"crowdy bay, kylies beach",-31.73560,152.79690,coastal,Bull,Carcharhinus leucas,3,unprovoked,swimming
+1296,January,2026,injured,NSW,"sydney, little avalon",-33.63810,151.33250,coastal,Wobbegong,Orectolobidae,,unprovoked,surfing
+1297,January,2026,injured,NSW,south west rocks,-30.88301,153.04475,coastal,Wobbegong,Orectolobidae,,unprovoked,swimming
+1298,January,2026,uninjured,NSW,"ballina, flat rock",-28.84420,153.60771,coastal,Unknown,Unknown,,unprovoked,surfing
+1299,January,2026,injured,NSW,"central coast, towoon bay",-33.36057,151.50243,coastal,Wobbegong,Orectolobidae,,unprovoked,snorkelling
+1300,January,2026,fatal,NSW,"sydney harbour, nielson park",-33.85060,151.26510,estuary/harbour,Bull,Carcharhinus leucas,,unprovoked,swimming
+1301,January,2026,uninjured,NSW,"sydney, dee why beach",-33.75270,151.29810,coastal,Bull,Carcharhinus leucas,,unprovoked,surfing
+1302,January,2026,injured,NSW,"sydney, manly, north steyne",-33.79140,151.28890,coastal,Bull,Carcharhinus leucas,,unprovoked,surfing
+1303,January,2026,injured,NSW,"crescent head, point plomer",-31.31150,152.97030,coastal,Bull,Carcharhinus leucas,,unprovoked,surfing
+1304,January,2026,injured,TAS,"Cooee beach, Burnie",-41.03911,145.86824,coastal,Sharpnose sevengill,Heptranchias perlo,1.7,unprovoked,swimming
+1305,February,2026,uninjured,NSW,"sydney, dee why beach",-33.75270,151.29810,coastal,Unknown,Unknown,,unprovoked,surfing
+1306,March,2026,uninjured,NSW,"sydney, little avalon",-33.6381,151.3325,coastal,Unknown,Unknown,,unprovoked,surfing
+1307,March,2026,injured,QLD,Lady Elliot Island,-24.11188,152.70996,island open ocean,Tiger,Galeocerdo cuvier,,unprovoked,snorkelling
+1308,March,2026,uninjured,WA,"Exmouth, Wobiri beach",-21.83040,114.05540,coastal,Unknown,Unknown,,unprovoked,foiling
+1309,March,2026,injured,WA,"Exmouth, kurrajong campground beach",-22.17716,113.85763,coastal,Unknown,Unknown,1.5,unprovoked,swimming
+1310,March,2026,uninjured,SA,Cape Jaffa,-36.90322,139.62631,coastal,White,Carcharodon carcharias,3.5,unprovoked,diving
+1311,April,2026,uninjured,VIC,"Crofts Beach, Peterborough",-38.58894,142.84037,coastal,Wobbegong,Orectolobidae,2,unprovoked,surfing
+1312,April,2026,injured,SA,"fleurieu peninsula, middleton beach",-35.51560,138.71030,coastal,White,Carcharodon carcharias,1.5,unprovoked,surfing
+1313,April,2026,uninjured,NSW,"central coast, entrance north",-33.34457,151.50434,coastal,Wobbegong,Orectolobidae,,unprovoked,body boarding
+1314,April,2026,injured,NSW,"midcoast, cape hawke harbours",-32.17480,152.50797,estuary/harbour,Grey Nurse,Carcharias taurus,,provoked,fishing
+1315,April,2026,injured,NSW,"sydney, bronte beach",-33.90330,151.26920,coastal,Wobbegong,Orectolobidae,,unprovoked,swimming
+1316,May,2026,fatal,WA,"rottnest island, horseshoe reef",-31.97220,115.51490,coastal ,White,Carcharodon carcharias,4,provoked,spearfishing
+1317,May,2026,fatal,QLD,"hull heads, kennedy shoals gbr",-18.08150,146.44190,coastal ,Unknown,Unknown,,provoked,spearfishing
+1318,May,2026,uninjured,NSW,"central coast, avoca beach",-33.46921,151.43718,coastal,Grey Nurse,Carcharias taurus,,unprovoked,surfing
+1319,May,2026,injured,NSW,"clarence valley, red cliff beach",-29.57102,153.33875,coastal,Wobbegong,Orectolobidae,,unprovoked,surfing
+1320,June,2026,fatal,WA,"albany, michaelmas island",-35.04160,118.03380,island,White,Carcharodon carcharias,4.5,provoked,spearfishing
+1321,June,2026,injured,NSW,"sydney, coogee beach",-33.92120,151.25840,coastal,White,Carcharodon carcharias,3.5,unprovoked,swimming
+1322,July,2026,Injured,TAS,"Coal Point, Bruny Island",-43.33532,147.32322,island,Broadnose Sevengill,Notorynchus cepedianus,,provoked,scuba diving
+1323,July,2026,uninjured,QLD,"Bundaberg, moore park beach",-24.71393,152.27965,coastal,Unknown,Unknown,,unprovoked,foiling
+1324,September,2026,injured,WA,"Geraldton, glenfield beach",-28.71045,114.61624,coastal,White,Carcharodon carcharias,3,unprovoked,surfing
+1325,September,2026,fatal,WA,"Sorrento Beach, Perth",-31.82752,115.74128,coastal,White,Carcharodon carcharias,2.5,unprovoked,swimming
+1326,September,2026,uninjured,NSW,"tweed, cabarita beach",-28.32897,153.57302,coastal,Unknown,Unknown,,unprovoked,surfing
+1327,October,2026,uninjured,NSW,"port stephens, samurai beach",-32.76478,152.13218,coastal,White,Carcharodon carcharias,,unprovoked,surfing
+1328,November,2026,injured,SA,offshore fleurieu peninsula,-35.68361,138.07306,coastal,School,Galeorhinus galeus,1.2,provoked,fishing

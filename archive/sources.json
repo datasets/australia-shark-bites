@@ -1,0 +1,36 @@
+{
+  "retrieved": "2026-12-22",
+  "userAgent": "datahub-commons-refresh/1.0 (+https://github.com/datasets; hello@datahub.io)",
+  "zenodo": {
+    "record": 24814427,
+    "doi": "10.5281/zenodo.24814427",
+    "published": "2026-12-04",
+    "file": "Australian Shark-Incident Database Public Version - v12.csv"
+  },
+  "files": [
+    {
+      "name": "Zenodo record (not kept)",
+      "url": "https://zenodo.org/api/records/5612260/versions?sort=version&size=1",
+      "bytes": 6011,
+      "sha256": "14461694b870d1be8b0b63b5342918cf83beaccb9f7aa735565dba3ed9e4cce6"
+    },
+    {
+      "name": "incidents-source.csv (extract of this file)",
+      "url": "https://zenodo.org/api/records/24814427/files/Australian%20Shark-Incident%20Database%20Public%20Version%20-%20v12.csv/content",
+      "bytes": 1950266,
+      "sha256": "9a594f9e38c383254c57d134d4ab25db7482bdd923d0b6c2553cc41f48dbcd59"
+    },
+    {
+      "name": "population.csv (years to 1980)",
+      "url": "https://www.abs.gov.au/statistics/people/population/historical-population/2021/HPDC1.xlsx",
+      "bytes": 2104198,
+      "sha256": "af4a92267da1f8a2728ce626fa03d671f1d070e1c327ffaa07fbadb829ef0ba1"
+    },
+    {
+      "name": "population.csv (1981 onwards)",
+      "url": "https://data.api.abs.gov.au/rest/data/ABS,ERP_Q,1.0.0/1.3.TOT.AUS.Q?format=csv&startPeriod=1981",
+      "bytes": 10176,
+      "sha256": "aa908b5f954f9dddcbc76b10f8fc663430d7e5a8e6f4fc2a8f51ffb01e230f5b"
+    }
+  ]
+}
