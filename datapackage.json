@@ -423,7 +423,8 @@
             "axis": {
               "labelAngle": 0,
               "grid": false,
-              "labelFontSize": 11
+              "labelFontSize": 11,
+              "labelExpr": "isArray(datum.value) ? datum.value : toNumber(slice(datum.value, 0, 4)) % 20 === 0 ? datum.value : ''"
             }
           }
         },
