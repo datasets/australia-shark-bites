@@ -42,7 +42,7 @@
     "gate": {
       "minRows": 1300,
       "key": "id",
-      "maxKeyLoss": 5,
+      "maxKeyLoss": 0.0038,
       "dateField": "month",
       "resources": {
         "data/by-year.csv": {
